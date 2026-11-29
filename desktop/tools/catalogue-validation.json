@@ -19513,9 +19513,14 @@
    "at": "2026-11-28T02:30:39.322Z"
   },
   "https://thsconline.github.io/s/d/5338/St%20George%20Girls%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "224abf1608b2b35b6d13ee949430e4ddcd9153a8ebea367bbe326054e524f0d4",
+   "bytes": 7846211,
+   "pages": 47,
+   "text": "Student Number: Teacher:  St George Girls High School  Mathematics Extension 1  2026 Trial HSC Examination  General Instructions  •   Reading time –   10 minutes  •   Working time –   2 hours  •   Write using   black   pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  •   For questions in   Section II : – answer the questions in the writing booklets provided – begin each question in a new booklet – extra writing booklets are available if needed – show relevant mathematical reasoning and/or calculations – marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  •   Diagrams are not to scale  Total Marks: 70 Section I – 10 marks   (pages 1–5)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 6–10)  •   Attempt Questions 11–15  •   Allow about 1 hour 45 minutes for this section Q1 - 10   /10 Q11   /12 Q12   /12 Q13   /12 Q14   /12 Q15   /12  Total   /70 Percentage   %",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/St%20George%20Girls%202026%20w.%20sol",
+   "at": "2026-11-29T01:02:41.136Z"
   },
   "https://thsconline.github.io/s/d/5338/Stella%20Maris%202008": {
    "state": "review",
@@ -19563,34 +19568,64 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "9839be9756e8baebbb8a5dfad32066550e79eee92a354af35e8806fc2f1d5dab",
+   "bytes": 1044936,
+   "pages": 30,
+   "text": "\u0001  \u0001 \u0001  2017  SYDNEY BOYS HIGH SCHOOL TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 1  General Instructions  •   Reading time – 5 minutes •   Working time – 2 hours •   Write using black pen •   Board-approved calculators may be used •   A reference sheet is provided with this paper •   Leave your answers in the simplest exact form, unless otherwise stated •   All necessary working should be shown in every question if full marks are to be awarded •   Marks may   NOT   be awarded for messy or badly arranged work •   In Questions 11–14, show relevant mathematical reasoning and/or calculations  Total marks – 70  Pages 2–5  10 marks  •   Attempt Questions 1–10 •   Allow about 15 minutes for this section Pages 6–12  60 marks  •   Attempt Questions 11–14 •   Allow about 1 hour and 45 minutes for this section  \u0001 \u0001 \u0001 \u0001  Examiner:   E.C.  \u0001  Section I  Section II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202017%20w.%20sol",
+   "at": "2026-11-29T01:02:54.851Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "699afd058ce3e6819f9f7caabd6ac45bc856cecbc109e1f57172915b98aaf336",
+   "bytes": 2982665,
+   "pages": 37,
+   "text": "2018  SYDNEY BOYS HIGH SCHOOL  YEAR 12 THSC ASSESSMENT TASK #4  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided with this paper     Leave your answers in the simplest exact form, unless otherwise stated     Marks may   NOT   be awarded for messy or badly arranged work     In Questions 11–14, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70 Section I – 10 marks   (pages 3 - 7)     Attempt Questions 1–10     Allow about 15 minutes for this section  Section II – 60 marks   (pages 8 - 16)     Attempt Questions 11–14     Allow about 1 hours and 45 minutes for this section  Examiner: J. Chan",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202018%20w.%20sol",
+   "at": "2026-11-29T01:02:57.261Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "853025695df3768004e014b55b5c4ad5f6aacd8a9e4a2004b6e675fceea43eaf",
+   "bytes": 4055358,
+   "pages": 36,
+   "text": "SYDNEY BOYS HIGH SCHOOL  YEAR 12 TRIAL HSC ASSESSMENT TASK  Mathematics Extension 1  General Instructions  •   Reading time – 5 minutes  •   Working time – 2 hours  •   Write using   black   pen  •   NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   Marks may   NOT   be awarded for messy or badly arranged work  •   In Questions 11 - 14, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70 Section I – 10 marks   (pages 3 - 7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 9 - 15)  •   Attempt Questions 11–14  •   Allow about 1 hours and 45 minutes for this section  Examiner:   J.C.  2019",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202019%20w.%20sol",
+   "at": "2026-11-29T01:02:59.347Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "b70c8c476e91e201d82746b6c025a2d71c4c6d9c80a08e1b9cbfb162e77616fa",
+   "bytes": 7097772,
+   "pages": 47,
+   "text": "SYDNEY BOYS HIGH SCHOOL  YEAR 12 TASK 4 TRIAL HSC  Mathematics Extension 1  General Instructions  Reading time – 10 minutes Working time – 2 hours Write using black pen NESA approved calculators may be used A reference sheet is provided with this paper Marks may   NOT   be awarded for messy or badly arranged work Solutions that rely totally on calculator technology may not necessarily be awarded full marks Unless otherwise stated, all answers should be left in simplified exact form For questions in Section II, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70   Section I – 10 marks   (pages 2 – 5) Attempt Questions 1 – 10 Allow about 15 minutes for this section  Section II – 60 marks   (pages 6 – 13) Attempt all Questions in Section II  Allow about 1 hour and 45 minutes for this section  Examiner:  AW  2024  NESA Number:  Name:  Maths Class:   Circle  A   B   1   2 S   U   M",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202024%20w.%20sol",
+   "at": "2026-11-29T01:03:01.467Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "86c55c560a8c972846c4ae2bf14b21d84fe38ad90eecc4224f6f1e0949878502",
+   "bytes": 5602766,
+   "pages": 56,
+   "text": "SYDNEY BOYS HIGH SCHOOL NESA Number: Name: Tick next to your teacher’s name AF   PSP JM   JT JJ   MZ WB  2025   YEAR 12 HSC TASK 4 TRIAL HSC  Mathematics Extension 1 General Instructions  •   Reading time   −   10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Only NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   All answers, unless otherwise stated, should be left in simplified, exact form  •   Marks may   NOT   be awarded for messy or badly arranged work  •   For questions in Section II, show ALL relevant mathematical reasoning and/or calculations as answers that rely totally on calculator technology may not necessarily receive full marks.  Total Marks: 70   Section I   −   10 marks   (pages 2   −   7)  •   Attempt Questions 1   −   10  •   Allow about 15 minutes for this section  Section II   −   60 marks   (pages 8   −   16)  •   Attempt all Questions in Section II  •   Allow about 1 hour and 45 minutes for this section  Examiner:  External Examiner",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202025%20w.%20sol",
+   "at": "2026-11-29T01:03:03.599Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "8752fe7f1ab7e52208c44c9f176d45cb5d621d782d67ea21cf0a8d9fb4fd28ba",
+   "bytes": 9265650,
+   "pages": 61,
+   "text": "SYDNEY BOYS HIGH SCHOOL  Name: NESA Number:  Tick next to your teacher’s name AF   PSP JJ   AYW RCW   JT MZ  2026   YEAR 12 TASK 4 TRIAL HSC  Mathematics Extension 1  General Instructions  •   Reading time   −   10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Only NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   All answers, unless otherwise stated, should be left in simplified, exact form  •   Marks may   NOT   be awarded for messy or badly arranged work  •   For questions in Section II, show ALL relevant mathematical reasoning and/or calculations as answers that rely totally on calculator technology may not necessarily receive full marks.  Total Marks: 70   Section I   −   10 marks   (pages 2   −   8)  •   Attempt Questions 1   −   10  •   Allow about 15 minutes for this section  Section II   −   60 marks   (pages 9   −   16)  •   Attempt all Questions in Section II  •   Allow about 1 hour and 45 minutes for this section  Examiner:  External Examiner",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202026%20w.%20sol",
+   "at": "2026-11-29T01:03:05.721Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%201993%20w.%20sol": {
    "state": "review",
@@ -152956,6 +152991,76 @@
    "transport": "thsc-fragments",
    "at": "2026-11-28T02:30:39.322Z",
    "proofSource": "https://thsconline.github.io/s/d/5338/St%20George%20Girls%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/St%20George%20Girls%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "224abf1608b2b35b6d13ee949430e4ddcd9153a8ebea367bbe326054e524f0d4",
+   "bytes": 7846211,
+   "pages": 47,
+   "text": "Student Number: Teacher:  St George Girls High School  Mathematics Extension 1  2026 Trial HSC Examination  General Instructions  •   Reading time –   10 minutes  •   Working time –   2 hours  •   Write using   black   pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  •   For questions in   Section II : – answer the questions in the writing booklets provided – begin each question in a new booklet – extra writing booklets are available if needed – show relevant mathematical reasoning and/or calculations – marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  •   Diagrams are not to scale  Total Marks: 70 Section I – 10 marks   (pages 1–5)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 6–10)  •   Attempt Questions 11–15  •   Allow about 1 hour 45 minutes for this section Q1 - 10   /10 Q11   /12 Q12   /12 Q13   /12 Q14   /12 Q15   /12  Total   /70 Percentage   %",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:02:41.136Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/St%20George%20Girls%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "9839be9756e8baebbb8a5dfad32066550e79eee92a354af35e8806fc2f1d5dab",
+   "bytes": 1044936,
+   "pages": 30,
+   "text": "\u0001  \u0001 \u0001  2017  SYDNEY BOYS HIGH SCHOOL TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 1  General Instructions  •   Reading time – 5 minutes •   Working time – 2 hours •   Write using black pen •   Board-approved calculators may be used •   A reference sheet is provided with this paper •   Leave your answers in the simplest exact form, unless otherwise stated •   All necessary working should be shown in every question if full marks are to be awarded •   Marks may   NOT   be awarded for messy or badly arranged work •   In Questions 11–14, show relevant mathematical reasoning and/or calculations  Total marks – 70  Pages 2–5  10 marks  •   Attempt Questions 1–10 •   Allow about 15 minutes for this section Pages 6–12  60 marks  •   Attempt Questions 11–14 •   Allow about 1 hour and 45 minutes for this section  \u0001 \u0001 \u0001 \u0001  Examiner:   E.C.  \u0001  Section I  Section II",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:02:54.851Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "699afd058ce3e6819f9f7caabd6ac45bc856cecbc109e1f57172915b98aaf336",
+   "bytes": 2982665,
+   "pages": 37,
+   "text": "2018  SYDNEY BOYS HIGH SCHOOL  YEAR 12 THSC ASSESSMENT TASK #4  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided with this paper     Leave your answers in the simplest exact form, unless otherwise stated     Marks may   NOT   be awarded for messy or badly arranged work     In Questions 11–14, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70 Section I – 10 marks   (pages 3 - 7)     Attempt Questions 1–10     Allow about 15 minutes for this section  Section II – 60 marks   (pages 8 - 16)     Attempt Questions 11–14     Allow about 1 hours and 45 minutes for this section  Examiner: J. Chan",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:02:57.261Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "853025695df3768004e014b55b5c4ad5f6aacd8a9e4a2004b6e675fceea43eaf",
+   "bytes": 4055358,
+   "pages": 36,
+   "text": "SYDNEY BOYS HIGH SCHOOL  YEAR 12 TRIAL HSC ASSESSMENT TASK  Mathematics Extension 1  General Instructions  •   Reading time – 5 minutes  •   Working time – 2 hours  •   Write using   black   pen  •   NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   Marks may   NOT   be awarded for messy or badly arranged work  •   In Questions 11 - 14, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70 Section I – 10 marks   (pages 3 - 7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 9 - 15)  •   Attempt Questions 11–14  •   Allow about 1 hours and 45 minutes for this section  Examiner:   J.C.  2019",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:02:59.347Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "b70c8c476e91e201d82746b6c025a2d71c4c6d9c80a08e1b9cbfb162e77616fa",
+   "bytes": 7097772,
+   "pages": 47,
+   "text": "SYDNEY BOYS HIGH SCHOOL  YEAR 12 TASK 4 TRIAL HSC  Mathematics Extension 1  General Instructions  Reading time – 10 minutes Working time – 2 hours Write using black pen NESA approved calculators may be used A reference sheet is provided with this paper Marks may   NOT   be awarded for messy or badly arranged work Solutions that rely totally on calculator technology may not necessarily be awarded full marks Unless otherwise stated, all answers should be left in simplified exact form For questions in Section II, show ALL relevant mathematical reasoning and/or calculations  Total Marks: 70   Section I – 10 marks   (pages 2 – 5) Attempt Questions 1 – 10 Allow about 15 minutes for this section  Section II – 60 marks   (pages 6 – 13) Attempt all Questions in Section II  Allow about 1 hour and 45 minutes for this section  Examiner:  AW  2024  NESA Number:  Name:  Maths Class:   Circle  A   B   1   2 S   U   M",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:03:01.467Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "86c55c560a8c972846c4ae2bf14b21d84fe38ad90eecc4224f6f1e0949878502",
+   "bytes": 5602766,
+   "pages": 56,
+   "text": "SYDNEY BOYS HIGH SCHOOL NESA Number: Name: Tick next to your teacher’s name AF   PSP JM   JT JJ   MZ WB  2025   YEAR 12 HSC TASK 4 TRIAL HSC  Mathematics Extension 1 General Instructions  •   Reading time   −   10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Only NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   All answers, unless otherwise stated, should be left in simplified, exact form  •   Marks may   NOT   be awarded for messy or badly arranged work  •   For questions in Section II, show ALL relevant mathematical reasoning and/or calculations as answers that rely totally on calculator technology may not necessarily receive full marks.  Total Marks: 70   Section I   −   10 marks   (pages 2   −   7)  •   Attempt Questions 1   −   10  •   Allow about 15 minutes for this section  Section II   −   60 marks   (pages 8   −   16)  •   Attempt all Questions in Section II  •   Allow about 1 hour and 45 minutes for this section  Examiner:  External Examiner",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:03:03.599Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Boys%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "8752fe7f1ab7e52208c44c9f176d45cb5d621d782d67ea21cf0a8d9fb4fd28ba",
+   "bytes": 9265650,
+   "pages": 61,
+   "text": "SYDNEY BOYS HIGH SCHOOL  Name: NESA Number:  Tick next to your teacher’s name AF   PSP JJ   AYW RCW   JT MZ  2026   YEAR 12 TASK 4 TRIAL HSC  Mathematics Extension 1  General Instructions  •   Reading time   −   10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Only NESA approved calculators may be used  •   A reference sheet is provided with this paper  •   All answers, unless otherwise stated, should be left in simplified, exact form  •   Marks may   NOT   be awarded for messy or badly arranged work  •   For questions in Section II, show ALL relevant mathematical reasoning and/or calculations as answers that rely totally on calculator technology may not necessarily receive full marks.  Total Marks: 70   Section I   −   10 marks   (pages 2   −   8)  •   Attempt Questions 1   −   10  •   Allow about 15 minutes for this section  Section II   −   60 marks   (pages 9   −   16)  •   Attempt all Questions in Section II  •   Allow about 1 hour and 45 minutes for this section  Examiner:  External Examiner",
+   "transport": "thsc-fragments",
+   "at": "2026-11-29T01:03:05.721Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202026%20w.%20sol"
   }
  },
  "releaseRefresh": {
