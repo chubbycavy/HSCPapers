@@ -19688,44 +19688,84 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202013%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "c642681b9634e9a127222f3948fa2081338cf05a73161c854dcb903208bb7bf3",
+   "bytes": 445619,
+   "pages": 23,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202013%20w.%20sol",
+   "at": "2026-11-30T01:48:42.230Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202016%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "1ab473f2b0748b8608dc5974e8bf820c73f1c4db4576bc973b04a50805e8044a",
+   "bytes": 1895531,
+   "pages": 25,
+   "text": "Sydney Girls High School 2016 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions  x   Reading Time – 5 minutes  x   Working time – 2 hours  x   Write using black or blue pen Black pen is preferred  x   Board-approved calculators may be used  x   In Questions 11 – 14, show relevant mathematical reasoning and/or calculations.  x   A mathematics exam reference sheet is provided.  Total marks – 70 SECTION 1 – 10 marks  x   Attempt questions 1 – 10  x   Answer on the Multiple Choice sheet provided  x   Allow about 15 minutes for this section  SECTION II – 60 marks  x   Attempt questions 11 – 14  x   Answer on the blank paper provided  x   Begin a new page for each question  x   Allow about 1 hours 45 minutes for this section Name: ________________________________ Teacher: ______________________________  This is a trial paper ONLY.   It does not necessarily reflect the format or the contents of the 2016 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202016%20w.%20sol",
+   "at": "2026-11-30T01:48:44.178Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "41e2c54fc515e0895e4a2ebd8e50996b1a8ee526da53c2e36d1edb6d86766b5f",
+   "bytes": 2010123,
+   "pages": 29,
+   "text": "Sydney Girls High School 2017 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions     Reading Time – 5 minutes     Working time – 2 hours     Write using black or blue pen Black pen is preferred     Board-approved calculators may be used     In Questions 11- 14, show all relevant mathematical reasoning and/or calculations     A mathematics exam reference sheet is provided.  Total marks – 70  SECTION 1 –  10 marks     Attempt questions 1 – 10     Answer on the Multiple Choice sheet provided     Allow about 15 minutes for this section  SECTION II –  60 marks     Attempt questions 11 – 14     Answer on the blank paper provided     Allow about 1 hours 45 minutes for this section Name: ________________________________ Teacher: ______________________________ This is a trial paper ONLY.   It does not necessarily reflect the format or the contents of the 2017 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202017%20w.%20sol",
+   "at": "2026-11-30T01:48:46.369Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "8d10acb29394b923a0f7ed92ffa68714bcb4394cff8ce3764ee2434ffd7a3bd9",
+   "bytes": 2162964,
+   "pages": 37,
+   "text": "Sydney Girls High School  2018  TRIAL HIGHER SCHOOL CERTIFICATE  EXAMINATION  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided     In Questions   11 – 16 , show relevant mathematical reasoning and/or calculations  Total marks : 70  Section 1 – 10 marks   (pages   3 െ 6 )     Attempt Questions   1 – 10     Answer on the Multiple Choice answer sheet provided     Allow about 15 minutes for this section  Section II – 60 marks   (pages   ૠ – ૚૝ )     Attempt Questions   ૚૚ – ૚૝     Answer on the blank paper provided     Begin a new page for each question     Allow about 1 hour and 45 minutes for this section Name: ……………………………………………………... Teacher: ……………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2018 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202018%20w.%20sol",
+   "at": "2026-11-30T01:48:48.471Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "1074b9a2adbb94278293e4c70d546f97bde2d162e9835e820cb5596d7fef3e6f",
+   "bytes": 3264539,
+   "pages": 31,
+   "text": "1  Sydney Girls High School  2019   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black or blue pen     NESA approved calculators may be used     A reference sheet is provided     In Questions   11 – 14 , show relevant mathematical reasoning and/or calculations.   A correct answer without working will be awarded a maximum of 1 mark.  Total marks: 70   Section 1 – 10 marks   (pages   𝟑 െ 𝟔 )     Attempt Questions   1 – 10     Answer on the Multiple Choice answer sheet provided     Allow about 15 minutes for this section  Section II – 60 marks   (pages   𝟕 – 𝟏𝟑 )     Attempt Questions   11 – 14     Answer on the blank paper provided     Begin a new page for each question     Allow about 1 hour and 45 minutes for this section Name: ……………………………………………………... Teacher: ……………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2018 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202019%20w.%20sol",
+   "at": "2026-11-30T01:48:51.047Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "07d4518362fd521fa997c7b873cd860ed9173ec98922580c8936b23a7785440d",
+   "bytes": 2970869,
+   "pages": 31,
+   "text": "Sydney Girls High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions  x   Reading time – 10 minutes  x   Working time – 2 hours  x   Write using a black pen  x   Calculators approved by NESA may be used  x   A reference sheet is provided  x   In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks (pages 2-5)  x   Attempt Questions 1-10  x   Allow about 15 minutes for this section  Section II – 60 marks (pages 6-13)  x   Attempt Questions 11-14  x   Allow about 1 hour and 45 minutes for this section  Name: ……………………………………………………… Teacher: ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2020 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202020%20w.%20sol",
+   "at": "2026-11-30T01:48:52.855Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "41c5d0c6dcb395f65e992fe7bacae647adb3eea0902f34487577032b7ae896dd",
+   "bytes": 5432119,
+   "pages": 35,
+   "text": "Sydney Girls High School 2025 Trial Higher School Certificate Examination  Mathematics Extension 1  General Instructions     Reading time – 10 minutes     Working time – 2 hours     Write using a black pen     Calculators approved by NESA may be used     A reference sheet is provided     In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II – 60 marks     Attempt Questions 11-14     Allow about 1 hour and 45 minutes for this section  Name:  ……………………………………………………… Teacher: ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2025 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202025%20w.%20sol",
+   "at": "2026-11-30T01:48:55.124Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "6a89dd71d5056f86ab0fd51de3184c9d159c2ce69f52e763a8bab9ff14c37ca0",
+   "bytes": 5917373,
+   "pages": 37,
+   "text": "Sydney Girls High School  2026  Trial Higher School Certificate  Examination  Mathematics Extension 1  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   2 hours  •   Write using a black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70  Section I   –   10 marks  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II   –   60 marks  •   Attempt Questions 11-14  •   Allow about 1 hours and 45 minutes for this section  Name:  ………………………………………………………  Teacher:  ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2026 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202026%20w.%20sol",
+   "at": "2026-11-30T01:48:57.203Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%201990": {
    "state": "review",
@@ -153061,6 +153101,86 @@
    "transport": "thsc-fragments",
    "at": "2026-11-29T01:03:05.721Z",
    "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Boys%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202013%20w.%20sol": {
+   "state": "verified",
+   "sha256": "c642681b9634e9a127222f3948fa2081338cf05a73161c854dcb903208bb7bf3",
+   "bytes": 445619,
+   "pages": 23,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:42.230Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202013%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202016%20w.%20sol": {
+   "state": "verified",
+   "sha256": "1ab473f2b0748b8608dc5974e8bf820c73f1c4db4576bc973b04a50805e8044a",
+   "bytes": 1895531,
+   "pages": 25,
+   "text": "Sydney Girls High School 2016 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions  x   Reading Time – 5 minutes  x   Working time – 2 hours  x   Write using black or blue pen Black pen is preferred  x   Board-approved calculators may be used  x   In Questions 11 – 14, show relevant mathematical reasoning and/or calculations.  x   A mathematics exam reference sheet is provided.  Total marks – 70 SECTION 1 – 10 marks  x   Attempt questions 1 – 10  x   Answer on the Multiple Choice sheet provided  x   Allow about 15 minutes for this section  SECTION II – 60 marks  x   Attempt questions 11 – 14  x   Answer on the blank paper provided  x   Begin a new page for each question  x   Allow about 1 hours 45 minutes for this section Name: ________________________________ Teacher: ______________________________  This is a trial paper ONLY.   It does not necessarily reflect the format or the contents of the 2016 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:44.178Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202016%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "41e2c54fc515e0895e4a2ebd8e50996b1a8ee526da53c2e36d1edb6d86766b5f",
+   "bytes": 2010123,
+   "pages": 29,
+   "text": "Sydney Girls High School 2017 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions     Reading Time – 5 minutes     Working time – 2 hours     Write using black or blue pen Black pen is preferred     Board-approved calculators may be used     In Questions 11- 14, show all relevant mathematical reasoning and/or calculations     A mathematics exam reference sheet is provided.  Total marks – 70  SECTION 1 –  10 marks     Attempt questions 1 – 10     Answer on the Multiple Choice sheet provided     Allow about 15 minutes for this section  SECTION II –  60 marks     Attempt questions 11 – 14     Answer on the blank paper provided     Allow about 1 hours 45 minutes for this section Name: ________________________________ Teacher: ______________________________ This is a trial paper ONLY.   It does not necessarily reflect the format or the contents of the 2017 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:46.369Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "8d10acb29394b923a0f7ed92ffa68714bcb4394cff8ce3764ee2434ffd7a3bd9",
+   "bytes": 2162964,
+   "pages": 37,
+   "text": "Sydney Girls High School  2018  TRIAL HIGHER SCHOOL CERTIFICATE  EXAMINATION  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided     In Questions   11 – 16 , show relevant mathematical reasoning and/or calculations  Total marks : 70  Section 1 – 10 marks   (pages   3 െ 6 )     Attempt Questions   1 – 10     Answer on the Multiple Choice answer sheet provided     Allow about 15 minutes for this section  Section II – 60 marks   (pages   ૠ – ૚૝ )     Attempt Questions   ૚૚ – ૚૝     Answer on the blank paper provided     Begin a new page for each question     Allow about 1 hour and 45 minutes for this section Name: ……………………………………………………... Teacher: ……………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2018 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:48.471Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "1074b9a2adbb94278293e4c70d546f97bde2d162e9835e820cb5596d7fef3e6f",
+   "bytes": 3264539,
+   "pages": 31,
+   "text": "1  Sydney Girls High School  2019   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black or blue pen     NESA approved calculators may be used     A reference sheet is provided     In Questions   11 – 14 , show relevant mathematical reasoning and/or calculations.   A correct answer without working will be awarded a maximum of 1 mark.  Total marks: 70   Section 1 – 10 marks   (pages   𝟑 െ 𝟔 )     Attempt Questions   1 – 10     Answer on the Multiple Choice answer sheet provided     Allow about 15 minutes for this section  Section II – 60 marks   (pages   𝟕 – 𝟏𝟑 )     Attempt Questions   11 – 14     Answer on the blank paper provided     Begin a new page for each question     Allow about 1 hour and 45 minutes for this section Name: ……………………………………………………... Teacher: ……………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2018 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:51.047Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "07d4518362fd521fa997c7b873cd860ed9173ec98922580c8936b23a7785440d",
+   "bytes": 2970869,
+   "pages": 31,
+   "text": "Sydney Girls High School 2020 Trial Higher School Certificate Examination Mathematics Extension 1 General Instructions  x   Reading time – 10 minutes  x   Working time – 2 hours  x   Write using a black pen  x   Calculators approved by NESA may be used  x   A reference sheet is provided  x   In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks (pages 2-5)  x   Attempt Questions 1-10  x   Allow about 15 minutes for this section  Section II – 60 marks (pages 6-13)  x   Attempt Questions 11-14  x   Allow about 1 hour and 45 minutes for this section  Name: ……………………………………………………… Teacher: ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2020 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:52.855Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "41c5d0c6dcb395f65e992fe7bacae647adb3eea0902f34487577032b7ae896dd",
+   "bytes": 5432119,
+   "pages": 35,
+   "text": "Sydney Girls High School 2025 Trial Higher School Certificate Examination  Mathematics Extension 1  General Instructions     Reading time – 10 minutes     Working time – 2 hours     Write using a black pen     Calculators approved by NESA may be used     A reference sheet is provided     In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II – 60 marks     Attempt Questions 11-14     Allow about 1 hour and 45 minutes for this section  Name:  ……………………………………………………… Teacher: ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2025 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:55.124Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Girls%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "6a89dd71d5056f86ab0fd51de3184c9d159c2ce69f52e763a8bab9ff14c37ca0",
+   "bytes": 5917373,
+   "pages": 37,
+   "text": "Sydney Girls High School  2026  Trial Higher School Certificate  Examination  Mathematics Extension 1  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   2 hours  •   Write using a black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   In Questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70  Section I   –   10 marks  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II   –   60 marks  •   Attempt Questions 11-14  •   Allow about 1 hours and 45 minutes for this section  Name:  ………………………………………………………  Teacher:  ………………………………………………………  THIS IS A TRIAL PAPER ONLY  It does not necessarily reflect the format or the content of the 2026 HSC Examination Paper in this subject.",
+   "transport": "thsc-fragments",
+   "at": "2026-11-30T01:48:57.203Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202026%20w.%20sol"
   }
  },
  "releaseRefresh": {
