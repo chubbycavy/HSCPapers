@@ -19858,54 +19858,104 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "04488873c06b1cfbcff4ca77e676ac431084d20557de6d6b60cc980f13244a7a",
+   "bytes": 717435,
+   "pages": 20,
+   "text": "CANDIDATE NUMBER  S YDNEY   G RAMMAR   S CHOOL  2017 Trial Examination  FORM VI MATHEMATICS EXTENSION 1  Friday 4th August 2017 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   Board-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   –   10 Marks  •   Questions 1 – 10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   –   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference sheet  •   Candidature   —   125 boys  Examiner  FMW",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202017%20w.%20sol",
+   "at": "2026-12-01T09:16:10.899Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "53aa04956ccc78469fb0fb3652d51ca95ace9f25784c9a88f05b864637bca316",
+   "bytes": 1694447,
+   "pages": 30,
+   "text": "CANDIDATE NUMBER  S YDNEY   G RAMMAR   S CHOOL  2018 Trial Examination  FORM VI MATHEMATICS EXTENSION 1  Friday 17th August 2018 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   Board-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   –   10 Marks  •   Questions 1 – 10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   –   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference Sheet  •   Candidature   —   122 boys  Examiner  WJM",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202018%20w.%20sol",
+   "at": "2026-12-01T09:16:13.059Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "5a4bfd82ff7acf7bc166e78f39842a6b4b5beba303fbab07f23388a25bc3e408",
+   "bytes": 259427,
+   "pages": 21,
+   "text": "CANDIDATE NUMBER SYDNEY GRAMMAR SCHOOL 2019 Trial Examination  FORM VI MATHEMATICS EXTENSION 1 Monday 19th August 2019 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   NESA-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   —   10 Marks  •   Questions 1   –   10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   —   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference Sheet  •   Candidature   —   143 boys  Examiner  SDP",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202019%20w.%20sol",
+   "at": "2026-12-01T09:16:15.288Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "0451037dcc20e8444916cbfb1955da75e0833e5b49d10e3662601fb12cac6f8c",
+   "bytes": 455819,
+   "pages": 15,
+   "text": "CANDIDATE NUMBER  2020   Trial Examination  Form VI Mathematics Extension 1  Monday 17th August 2020 General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1–10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11–14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection   •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Write your candidate number on this page, on the start of the sep- arate section and on the multiple choice sheet.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 128 pupils  Writer:   RCF  SYDNEY GRAMMAR SCHOOL",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202020%20w.%20sol",
+   "at": "2026-12-01T09:16:16.921Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "c8b34fdee40ed9ee660be329b01c8bffa832e31bff94c671c42801cb1a30e079",
+   "bytes": 6695338,
+   "pages": 34,
+   "text": "NAME   MATHEMATICS MASTER  2021   Trial Examination  Form VI Mathematics Extension 1  Wednesday 18th August 2021 8:40am  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  •   Write your name and master on each page.  Section II (60 marks)   Questions 11 – 14  •   Because of the nature of this task, greater weight than normal will be placed on working.   Clear reasoning and full calculations are required.  •   Record your answers on the writing paper provided.  •   Start each question on a new page.  •   Write your name and master on each page. Your sheets must be ORDERED then scanned and uploaded in a SINGLE PDF FILE to the Schoology page of your Mathematics class  Checklist  •   Reference sheet  •   Writing paper and multiple-choice answer sheet.   Writer:   NJL",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202021%20w.%20sol",
+   "at": "2026-12-01T09:16:18.669Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "64124dd8c2bc637e36d854717d8200d7b4ce5580753de0a6a338d155b59cbc81",
+   "bytes": 343035,
+   "pages": 31,
+   "text": "CANDIDATE NUMBER  2022   Trial Examination  Form VI Mathematics Extension 1  Monday 15th August 2022 12:50pm  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils  Writer:   CWG",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202022%20w.%20sol",
+   "at": "2026-12-01T09:16:20.695Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "adba6d7333273d430f154f1987f8fa8c2778603dc15ce5d8880e162c5ca47f78",
+   "bytes": 4000531,
+   "pages": 21,
+   "text": "NAME MATHS MASTER CANDIDATE NUMBER  2023   Trial Examination  Form VI Mathematics Extension 1  Thursday 10th August 2023 12:50pm  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils   Writer:   GMC",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202023%20w.%20sol",
+   "at": "2026-12-01T09:16:22.391Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "645249b48e532e65aec9ab8cda0415ff0f59f793f574ab3fba82ba0cd6521ea7",
+   "bytes": 9130708,
+   "pages": 32,
+   "text": "NAME MATHS MASTER  CANDIDATE NUMBER  2024 Trial Examination  Form VI Mathematics Extension 1  Friday 16 th   August, 2024 12.50 pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks  Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 126 pupils   Writer:   NJL",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202024%20w.%20sol",
+   "at": "2026-12-01T09:16:24.306Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "76778b3ad9c89377ae83c4f308de98e6438412e1ebe51cac673fd3cd73ad56fb",
+   "bytes": 4201804,
+   "pages": 23,
+   "text": "NAME MATHS MASTER CANDIDATE NUMBER  2025 Trial Examination Form VI Mathematics Extension 1 Monday 18 th  August, 2025 12:50pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 143 pupils   Writer:   BLR",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202025%20w.%20sol",
+   "at": "2026-12-01T09:16:26.154Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "0763954314e6c5cbb26b186b9539642448164000989b7903555b6faee080f98d",
+   "bytes": 363018,
+   "pages": 28,
+   "text": "NAME MATHS MASTER  CANDIDATE NUMBER  2026 Trial Examination  Form VI Mathematics Extension 1  Wednesday 19 th   August, 2026 12:50pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks  Section I (10 marks)   Questions 1 – 10  •   This section is multiple choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple- choice answer sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils   Writer:   OMD",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202026%20w.%20sol",
+   "at": "2026-12-01T09:16:27.634Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%201991%20w.%20sol": {
    "state": "review",
@@ -19913,54 +19963,104 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "d5866a5b137dd082b17a6be197f0c07c11204fd159ecdaf125a9fee07ad1ce8d",
+   "bytes": 316617,
+   "pages": 19,
+   "text": "Sydney Technical High School Name: ...................................................   . Maths Class: .....................   . Year 12 Mathematics Extension   1  TrialHSC August   2017  Time allowed:   120   minutes (plus 5 minutes reading time) General Instructions:  •   Marks for each question are indicated on the question.  •   Approved calculators may be used  •   All necessary working should be shown  •   Full marks may not be awarded for careless work or illegible writing  •   Begin each question on a new page  •   Write using black or blue pen  •   All answers are to be in the writing booklet provided  •   A reference sheet is provided at the rear of this Question Booklet, and may be removed at any time.  Section   1   Multiple Choice Questions   1-10  10   Marks  Section   II   Questions   11-14  60Marks Total=   70   marks",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202017%20w.%20sol",
+   "at": "2026-12-01T09:16:31.142Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "e3c54dd349f660bbd4a746fef8bbd2019ef07ab5f24d7b4eee16edc3cfd71e43",
+   "bytes": 362255,
+   "pages": 17,
+   "text": "Name: ...................................................   .   Sydney··.·  Technical   [il High   School   \"'~\"'\"   ~  Maths   Class:   .................... ..  Year   12  Mathematics Extension 1  HSC   Course  (Assessment 4)  TRIAL   HSC  August,   2018  Time allowed: 120 minutes+ 5 minutes reading time General Instructions:   Section 1   Multiple   Choice  Questions   1-10  10   Marks  •   Marks for each question are indicated on   Allow   approximately   15 minutes the question.  •   Approved   calculators   may be used  •   All   necessary working   should   be shown  •   Full   marks may not be awarded for  careless   work or   illegible   writing  •   Begin each question on a new page  e   Write using   black   or   blue   pen  e   All   answers are to be in the writing  booklet   provided  •   A NESA reference sheet is provided for use in this examination  llPage  Section   II   Questions 11- 14   60   Marks  Allow   1hour45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202018%20w.%20sol",
+   "at": "2026-12-01T09:16:32.700Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "af7bb57358560e06e98d1ce1636331be3bfc3f8e0b0b2457ebe4171ebe579a39",
+   "bytes": 4012878,
+   "pages": 27,
+   "text": "Student Name   _________________________________  Teacher’s Name:   _________________________________  Extension 1 Mathematics  TRIAL HSC  August 2022  General  Instructions     Reading time   –   10 minutes     Working time   –   120 minutes     Write using black pen     NESA approved calculators may be used     A reference sheet is provided at the back of this paper     In questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks:  70  Section I   –   10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II   –   60 marks     Attempt questions 11-14     Allow about 1 hour and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202022%20w.%20sol",
+   "at": "2026-12-01T09:16:34.730Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "11017781ea3abd1d46170fe3527e948b9e171f9a064759252a5f16fc67549747",
+   "bytes": 1875296,
+   "pages": 28,
+   "text": "Student Name   _________________________________  Teacher’s Name:   _________________________________  Extension 1 Mathematics  TRIAL HSC August 2023  General Instructions     Reading time – 10 minutes     Working time – 120 minutes     Write using black pen     NESA approved calculators may be used     A NESA reference sheet is provided with this paper     In questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II – 60 marks     Attempt questions 11-14     Allow about 1 hour and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202023%20w.%20sol",
+   "at": "2026-12-01T09:16:36.285Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "acaa140cc374fdeb036baf3956a31479869b4fbd86c658e9cea653262b1cfe30",
+   "bytes": 4878799,
+   "pages": 25,
+   "text": "Mathematics Extension 1  General  Instructions  •   Reading Time – 10 minutes  •   Working Time – 2 hours  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A reference sheet is provided.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  •   Marks may not be awarded for careless work or illegible writing.  •   Begin each question on a new page.  Total marks:  70  Section I — 10 marks   (pages 2-5)  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section.  Section II   — 60 marks   (pages 6-14)  •   Attempt Questions 11 - 14  •   Allow about 1 hour and 45 minutes for this section.  2024  HIGHER  SCHOOL  CERTIFICATE  TRIAL   EXAMINATION  Student Name: _____________________  Teacher: __________________________  Sydney Technical  High School",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202024%20w.%20sol",
+   "at": "2026-12-01T09:16:37.974Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "7ddf61faf4f55d581a30aa8957ca676542cfb60709354a5ee8ea5b7a7dd31541",
+   "bytes": 2870898,
+   "pages": 23,
+   "text": "1  Mathematics   Extension 1  General Instructions   •   Working Time – 2 hours  •   Write using black pen  Total marks: 70 Section I – MULTIPLE CHOICE – 10 marks   (pages 2-6)  •   Attempt Questions 1-10  •   Use the multiple-choice answer sheet provided.  •   Allow about 15 minutes for this section.  Section II   –   60 marks   (page 7-11)  •   Attempt Questions 11-14  •   Allow about 1 hour 45 minutes for this section.  •   Answer each question in the writing booklet and begin each question on a new page.  2025  Name: ________________________________ Teacher: _______________________________  Sydney Technical High School  HIGHER SCHOOL CERTIFICATE  TRIAL   EXAMINATION",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202025%20w.%20sol",
+   "at": "2026-12-01T09:16:39.595Z"
   },
   "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "2d8d74d258a3600689ad5325912417f73a7710138b103fd2abbe61e0026cfec2",
+   "bytes": 11591289,
+   "pages": 27,
+   "text": "Mathematics Extension 1  General  Instructions  •   Reading Time – 10 minutes  •   Working Time – 2 hours  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A reference sheet is provided.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  •   Marks may not be awarded for careless work or illegible writing.  •   Begin each question on a new page.  Total marks:  70  Section I — 10 marks   (pages 2-5)  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section.  Section II   — 60 marks   (pages 6-12)  •   Attempt Questions 11 - 14  •   Allow about 1 hour and 45 minutes for this section.  2026  HIGHER  SCHOOL  CERTIFICATE  TRIAL   EXAMINATION  Student Name: _____________________  Teacher: __________________________  Sydney Technical  High School",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202026%20w.%20sol",
+   "at": "2026-12-01T09:16:41.807Z"
   },
   "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "efbd8062f1b8582c6643c55473cf6b3fcd64cd152f07eb78717c2a54a35107d9",
+   "bytes": 2359962,
+   "pages": 26,
+   "text": "Trinity Grammar School  Mathematics Department  2014  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Year 12  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black or blue pen     Only approved calculators for this course are allowed in this task     A table of Standard Integrals is supplied     Show all necessary working     Write your Board of Studies Student Number and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted     If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating   N/A  and your Student Number or Name.     HSC Assessment Weighting:   40%  Board of Studies Student Number  (Year 12 only)  Class Teacher:  ……………………………………………………………………  Name:  (Year 11 only)  ……………………………………………………………………  Do NOT write solutions on this question paper. Any working on this question paper will NOT be marked.  Date of examination:  Friday, 15 August 2014  Total marks – 70  Section I  10 marks     Attempt Questions 1-10     Allow about   15   minutes for this section  Section II  60 marks     Attempt Questions 11-14     Allow about   1   hour   45   minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202014%20w.%20sol",
+   "at": "2026-12-01T09:16:43.759Z"
   },
   "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "3ad66191b024091775e83d2b5f0327b13f9d4fa3b5fe39ba8968ab22a7881889",
+   "bytes": 2562454,
+   "pages": 27,
+   "text": "TRINITY GRAMMAR SCHOOL Mathematics Department (NESA Student Number | Year 12 only) 2020 Year 12 Mathematics Extension 1  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Date of Assessment Task:   Monday, 24 August 2020  General Instructions     Reading time – 10 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided     In Questions 11 – 14, show relevant mathematical reasoning and/or calculations     Write your NESA Student Number (Year 12 HSC) and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted     If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating N/A and your NESA Student Number or Name  Total marks: 70 Section I – 10 marks   (pages 2 – 5)     Attempt Questions 1 – 10     Allow about 15 minutes for this section  Section II – 60 marks   (pages 6 – 12)     Attempt Questions 11 – 14     Allow about 1 hour and 45 minutes for this section     HSC Assessment Weighting:   30%",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202020%20w.%20sol",
+   "at": "2026-12-01T09:16:45.398Z"
   },
   "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "001f129b4f95150d855b9d493dbc2e234d5d20bc5a5919f14b7be7374c6c4f9f",
+   "bytes": 2437261,
+   "pages": 32,
+   "text": "TRINITY GRAMMAR SCHOOL  Mathematics Department  (NESA Student Number | Year 12 only)  2022  Year 12  Mathematics Extension 1  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Date of Assessment Task:   Friday, 26 August 2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Erasable pens and all electronic devices (or timekeepers), unless otherwise advised, are not permitted in this Assessment  •   NESA approved calculators may be used  •   A formula and data sheet is provided  •   In Questions 11 – 14, show relevant mathematical reasoning and/or calculations  •   Write your NESA Student Number and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted  •   If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating N/A and your NESA Student Number or Name  Total marks:  70  Section I – 10 marks   (pages 2 – 7)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 8 – 15)  •   Attempt Questions 11 – 14  •   Allow about 1 hour and 45 minutes for this section  •   HSC Assessment Weighting:   30%",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202022%20w.%20sol",
+   "at": "2026-12-01T09:16:47.246Z"
   },
   "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202023%20w.%20sol": {
    "state": "review",
@@ -153181,6 +153281,206 @@
    "transport": "thsc-fragments",
    "at": "2026-11-30T01:48:57.203Z",
    "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Girls%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "04488873c06b1cfbcff4ca77e676ac431084d20557de6d6b60cc980f13244a7a",
+   "bytes": 717435,
+   "pages": 20,
+   "text": "CANDIDATE NUMBER  S YDNEY   G RAMMAR   S CHOOL  2017 Trial Examination  FORM VI MATHEMATICS EXTENSION 1  Friday 4th August 2017 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   Board-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   –   10 Marks  •   Questions 1 – 10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   –   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference sheet  •   Candidature   —   125 boys  Examiner  FMW",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:10.899Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "53aa04956ccc78469fb0fb3652d51ca95ace9f25784c9a88f05b864637bca316",
+   "bytes": 1694447,
+   "pages": 30,
+   "text": "CANDIDATE NUMBER  S YDNEY   G RAMMAR   S CHOOL  2018 Trial Examination  FORM VI MATHEMATICS EXTENSION 1  Friday 17th August 2018 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   Board-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   –   10 Marks  •   Questions 1 – 10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   –   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference Sheet  •   Candidature   —   122 boys  Examiner  WJM",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:13.059Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "5a4bfd82ff7acf7bc166e78f39842a6b4b5beba303fbab07f23388a25bc3e408",
+   "bytes": 259427,
+   "pages": 21,
+   "text": "CANDIDATE NUMBER SYDNEY GRAMMAR SCHOOL 2019 Trial Examination  FORM VI MATHEMATICS EXTENSION 1 Monday 19th August 2019 General Instructions  •   Reading time   —   5 minutes  •   Writing time   —   2 hours  •   Write using black pen.  •   NESA-approved calculators and templates may be used.  Total   —   70 Marks  •   All questions may be attempted.  Section I   —   10 Marks  •   Questions 1   –   10 are of equal value.  •   Record your answers to the multiple choice on the sheet provided.  Section II   —   60 Marks  •   Questions 11 – 14 are of equal value.  •   All necessary working should be shown.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on each answer booklet and on your multiple choice answer sheet.  •   Hand in the booklets in a single well- ordered pile.  •   Hand in a booklet for each question in Section II, even if it has not been attempted.  •   If you use a second booklet for a question, place it inside the first.  •   Write your candidate number on this question paper and hand it in with your answers.  •   Place everything inside the answer booklet for Question Eleven.  Checklist  •   SGS booklets   —   4 per boy  •   Multiple choice answer sheet  •   Reference Sheet  •   Candidature   —   143 boys  Examiner  SDP",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:15.288Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0451037dcc20e8444916cbfb1955da75e0833e5b49d10e3662601fb12cac6f8c",
+   "bytes": 455819,
+   "pages": 15,
+   "text": "CANDIDATE NUMBER  2020   Trial Examination  Form VI Mathematics Extension 1  Monday 17th August 2020 General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1–10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11–14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection   •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Write your candidate number on this page, on the start of the sep- arate section and on the multiple choice sheet.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 128 pupils  Writer:   RCF  SYDNEY GRAMMAR SCHOOL",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:16.921Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "c8b34fdee40ed9ee660be329b01c8bffa832e31bff94c671c42801cb1a30e079",
+   "bytes": 6695338,
+   "pages": 34,
+   "text": "NAME   MATHEMATICS MASTER  2021   Trial Examination  Form VI Mathematics Extension 1  Wednesday 18th August 2021 8:40am  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  •   Write your name and master on each page.  Section II (60 marks)   Questions 11 – 14  •   Because of the nature of this task, greater weight than normal will be placed on working.   Clear reasoning and full calculations are required.  •   Record your answers on the writing paper provided.  •   Start each question on a new page.  •   Write your name and master on each page. Your sheets must be ORDERED then scanned and uploaded in a SINGLE PDF FILE to the Schoology page of your Mathematics class  Checklist  •   Reference sheet  •   Writing paper and multiple-choice answer sheet.   Writer:   NJL",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:18.669Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "64124dd8c2bc637e36d854717d8200d7b4ce5580753de0a6a338d155b59cbc81",
+   "bytes": 343035,
+   "pages": 31,
+   "text": "CANDIDATE NUMBER  2022   Trial Examination  Form VI Mathematics Extension 1  Monday 15th August 2022 12:50pm  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils  Writer:   CWG",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:20.695Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "adba6d7333273d430f154f1987f8fa8c2778603dc15ce5d8880e162c5ca47f78",
+   "bytes": 4000531,
+   "pages": 21,
+   "text": "NAME MATHS MASTER CANDIDATE NUMBER  2023   Trial Examination  Form VI Mathematics Extension 1  Thursday 10th August 2023 12:50pm  General Instructions   •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Total Marks: 70 Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  •   Place everything inside this question booklet.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils   Writer:   GMC",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:22.391Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "645249b48e532e65aec9ab8cda0415ff0f59f793f574ab3fba82ba0cd6521ea7",
+   "bytes": 9130708,
+   "pages": 32,
+   "text": "NAME MATHS MASTER  CANDIDATE NUMBER  2024 Trial Examination  Form VI Mathematics Extension 1  Friday 16 th   August, 2024 12.50 pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks  Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 126 pupils   Writer:   NJL",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:24.306Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "76778b3ad9c89377ae83c4f308de98e6438412e1ebe51cac673fd3cd73ad56fb",
+   "bytes": 4201804,
+   "pages": 23,
+   "text": "NAME MATHS MASTER CANDIDATE NUMBER  2025 Trial Examination Form VI Mathematics Extension 1 Monday 18 th  August, 2025 12:50pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks Section I (10 marks)   Questions 1 – 10  •   This section is multiple-choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple choice sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 143 pupils   Writer:   BLR",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:26.154Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Grammar%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0763954314e6c5cbb26b186b9539642448164000989b7903555b6faee080f98d",
+   "bytes": 363018,
+   "pages": 28,
+   "text": "NAME MATHS MASTER  CANDIDATE NUMBER  2026 Trial Examination  Form VI Mathematics Extension 1  Wednesday 19 th   August, 2026 12:50pm General Instructions  •   Reading time — 10 minutes  •   Working time — 2 hours  •   Attempt all questions.  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A loose reference sheet is provided separate to this paper.  Fourteen Questions — 70 Marks  Section I (10 marks)   Questions 1 – 10  •   This section is multiple choice. Each question is worth 1 mark.  •   Record your answers on the provided answer sheet.  Section II (60 marks)   Questions 11 – 14  •   Each question is worth 15 marks.  •   Relevant mathematical reasoning and calculations are required.  •   Start each question in a new booklet.  Collection  •   Your name and master should only be written on this page.  •   Write your candidate number on this page, on each booklet and on the multiple- choice answer sheet.  •   If you use multiple booklets for a question, place them inside the first booklet for the question.  •   Arrange your solutions in order.  Checklist  •   Reference sheet  •   Multiple-choice answer sheet  •   4 booklets per boy  •   Candidature: 131 pupils   Writer:   OMD",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:27.634Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Grammar%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "d5866a5b137dd082b17a6be197f0c07c11204fd159ecdaf125a9fee07ad1ce8d",
+   "bytes": 316617,
+   "pages": 19,
+   "text": "Sydney Technical High School Name: ...................................................   . Maths Class: .....................   . Year 12 Mathematics Extension   1  TrialHSC August   2017  Time allowed:   120   minutes (plus 5 minutes reading time) General Instructions:  •   Marks for each question are indicated on the question.  •   Approved calculators may be used  •   All necessary working should be shown  •   Full marks may not be awarded for careless work or illegible writing  •   Begin each question on a new page  •   Write using black or blue pen  •   All answers are to be in the writing booklet provided  •   A reference sheet is provided at the rear of this Question Booklet, and may be removed at any time.  Section   1   Multiple Choice Questions   1-10  10   Marks  Section   II   Questions   11-14  60Marks Total=   70   marks",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:31.142Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "e3c54dd349f660bbd4a746fef8bbd2019ef07ab5f24d7b4eee16edc3cfd71e43",
+   "bytes": 362255,
+   "pages": 17,
+   "text": "Name: ...................................................   .   Sydney··.·  Technical   [il High   School   \"'~\"'\"   ~  Maths   Class:   .................... ..  Year   12  Mathematics Extension 1  HSC   Course  (Assessment 4)  TRIAL   HSC  August,   2018  Time allowed: 120 minutes+ 5 minutes reading time General Instructions:   Section 1   Multiple   Choice  Questions   1-10  10   Marks  •   Marks for each question are indicated on   Allow   approximately   15 minutes the question.  •   Approved   calculators   may be used  •   All   necessary working   should   be shown  •   Full   marks may not be awarded for  careless   work or   illegible   writing  •   Begin each question on a new page  e   Write using   black   or   blue   pen  e   All   answers are to be in the writing  booklet   provided  •   A NESA reference sheet is provided for use in this examination  llPage  Section   II   Questions 11- 14   60   Marks  Allow   1hour45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:32.700Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "af7bb57358560e06e98d1ce1636331be3bfc3f8e0b0b2457ebe4171ebe579a39",
+   "bytes": 4012878,
+   "pages": 27,
+   "text": "Student Name   _________________________________  Teacher’s Name:   _________________________________  Extension 1 Mathematics  TRIAL HSC  August 2022  General  Instructions     Reading time   –   10 minutes     Working time   –   120 minutes     Write using black pen     NESA approved calculators may be used     A reference sheet is provided at the back of this paper     In questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks:  70  Section I   –   10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II   –   60 marks     Attempt questions 11-14     Allow about 1 hour and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:34.730Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "11017781ea3abd1d46170fe3527e948b9e171f9a064759252a5f16fc67549747",
+   "bytes": 1875296,
+   "pages": 28,
+   "text": "Student Name   _________________________________  Teacher’s Name:   _________________________________  Extension 1 Mathematics  TRIAL HSC August 2023  General Instructions     Reading time – 10 minutes     Working time – 120 minutes     Write using black pen     NESA approved calculators may be used     A NESA reference sheet is provided with this paper     In questions 11-14, show relevant mathematical reasoning and/or calculations  Total marks: 70 Section I – 10 marks     Attempt Questions 1-10     Allow about 15 minutes for this section  Section II – 60 marks     Attempt questions 11-14     Allow about 1 hour and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:36.285Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "acaa140cc374fdeb036baf3956a31479869b4fbd86c658e9cea653262b1cfe30",
+   "bytes": 4878799,
+   "pages": 25,
+   "text": "Mathematics Extension 1  General  Instructions  •   Reading Time – 10 minutes  •   Working Time – 2 hours  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A reference sheet is provided.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  •   Marks may not be awarded for careless work or illegible writing.  •   Begin each question on a new page.  Total marks:  70  Section I — 10 marks   (pages 2-5)  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section.  Section II   — 60 marks   (pages 6-14)  •   Attempt Questions 11 - 14  •   Allow about 1 hour and 45 minutes for this section.  2024  HIGHER  SCHOOL  CERTIFICATE  TRIAL   EXAMINATION  Student Name: _____________________  Teacher: __________________________  Sydney Technical  High School",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:37.974Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "7ddf61faf4f55d581a30aa8957ca676542cfb60709354a5ee8ea5b7a7dd31541",
+   "bytes": 2870898,
+   "pages": 23,
+   "text": "1  Mathematics   Extension 1  General Instructions   •   Working Time – 2 hours  •   Write using black pen  Total marks: 70 Section I – MULTIPLE CHOICE – 10 marks   (pages 2-6)  •   Attempt Questions 1-10  •   Use the multiple-choice answer sheet provided.  •   Allow about 15 minutes for this section.  Section II   –   60 marks   (page 7-11)  •   Attempt Questions 11-14  •   Allow about 1 hour 45 minutes for this section.  •   Answer each question in the writing booklet and begin each question on a new page.  2025  Name: ________________________________ Teacher: _______________________________  Sydney Technical High School  HIGHER SCHOOL CERTIFICATE  TRIAL   EXAMINATION",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:39.595Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Sydney%20Tech%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2d8d74d258a3600689ad5325912417f73a7710138b103fd2abbe61e0026cfec2",
+   "bytes": 11591289,
+   "pages": 27,
+   "text": "Mathematics Extension 1  General  Instructions  •   Reading Time – 10 minutes  •   Working Time – 2 hours  •   Write using black pen.  •   Calculators approved by NESA may be used.  •   A reference sheet is provided.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  •   Marks may not be awarded for careless work or illegible writing.  •   Begin each question on a new page.  Total marks:  70  Section I — 10 marks   (pages 2-5)  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section.  Section II   — 60 marks   (pages 6-12)  •   Attempt Questions 11 - 14  •   Allow about 1 hour and 45 minutes for this section.  2026  HIGHER  SCHOOL  CERTIFICATE  TRIAL   EXAMINATION  Student Name: _____________________  Teacher: __________________________  Sydney Technical  High School",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:41.807Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Sydney%20Tech%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "efbd8062f1b8582c6643c55473cf6b3fcd64cd152f07eb78717c2a54a35107d9",
+   "bytes": 2359962,
+   "pages": 26,
+   "text": "Trinity Grammar School  Mathematics Department  2014  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Year 12  Mathematics Extension 1  General Instructions     Reading time – 5 minutes     Working time – 2 hours     Write using black or blue pen     Only approved calculators for this course are allowed in this task     A table of Standard Integrals is supplied     Show all necessary working     Write your Board of Studies Student Number and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted     If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating   N/A  and your Student Number or Name.     HSC Assessment Weighting:   40%  Board of Studies Student Number  (Year 12 only)  Class Teacher:  ……………………………………………………………………  Name:  (Year 11 only)  ……………………………………………………………………  Do NOT write solutions on this question paper. Any working on this question paper will NOT be marked.  Date of examination:  Friday, 15 August 2014  Total marks – 70  Section I  10 marks     Attempt Questions 1-10     Allow about   15   minutes for this section  Section II  60 marks     Attempt Questions 11-14     Allow about   1   hour   45   minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:43.759Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "3ad66191b024091775e83d2b5f0327b13f9d4fa3b5fe39ba8968ab22a7881889",
+   "bytes": 2562454,
+   "pages": 27,
+   "text": "TRINITY GRAMMAR SCHOOL Mathematics Department (NESA Student Number | Year 12 only) 2020 Year 12 Mathematics Extension 1  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Date of Assessment Task:   Monday, 24 August 2020  General Instructions     Reading time – 10 minutes     Working time – 2 hours     Write using black pen     NESA approved calculators may be used     A reference sheet is provided     In Questions 11 – 14, show relevant mathematical reasoning and/or calculations     Write your NESA Student Number (Year 12 HSC) and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted     If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating N/A and your NESA Student Number or Name  Total marks: 70 Section I – 10 marks   (pages 2 – 5)     Attempt Questions 1 – 10     Allow about 15 minutes for this section  Section II – 60 marks   (pages 6 – 12)     Attempt Questions 11 – 14     Allow about 1 hour and 45 minutes for this section     HSC Assessment Weighting:   30%",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:45.398Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5338/Trinity%20Grammar%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "001f129b4f95150d855b9d493dbc2e234d5d20bc5a5919f14b7be7374c6c4f9f",
+   "bytes": 2437261,
+   "pages": 32,
+   "text": "TRINITY GRAMMAR SCHOOL  Mathematics Department  (NESA Student Number | Year 12 only)  2022  Year 12  Mathematics Extension 1  TRIAL EXAMINATION  HSC ASSESSMENT TASK 4  Date of Assessment Task:   Friday, 26 August 2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours  •   Write using black pen  •   Erasable pens and all electronic devices (or timekeepers), unless otherwise advised, are not permitted in this Assessment  •   NESA approved calculators may be used  •   A formula and data sheet is provided  •   In Questions 11 – 14, show relevant mathematical reasoning and/or calculations  •   Write your NESA Student Number and your Class teacher on the question paper and on any answer sheets or writing booklets used to write your responses to the questions submitted  •   If you do not attempt a question you must submit an answer sheet or writing booklet for that question clearly indicating N/A and your NESA Student Number or Name  Total marks:  70  Section I – 10 marks   (pages 2 – 7)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II – 60 marks   (pages 8 – 15)  •   Attempt Questions 11 – 14  •   Allow about 1 hour and 45 minutes for this section  •   HSC Assessment Weighting:   30%",
+   "transport": "thsc-fragments",
+   "at": "2026-12-01T09:16:47.246Z",
+   "proofSource": "https://thsconline.github.io/s/d/5338/Trinity%20Grammar%202022%20w.%20sol"
   }
  },
  "releaseRefresh": {
