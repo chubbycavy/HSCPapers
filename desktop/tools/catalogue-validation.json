@@ -20238,59 +20238,114 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202013": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "a139f2a5468fe4cec598fc9c10947d2057f1315347c1262ab6b87d0b20fe9cc7",
+   "bytes": 298848,
+   "pages": 8,
+   "text": "ASCHAM SCHOOL MATHEMATICS EXTENSION 2 TRIAL EXAMINATION 2013 Time : 3 hours + 5 minutes reading time General Instructions:  Write using a black or blue pen. Black pen is preferred. Board-approved calculators may be used A Table of Standard Integrals is provided on page 2. In questions 11-16, show relevant mathematical reasoning and/or calculations. Total marks   –   100  Section I   Pages 3-4. 10 marks. Attempt questions 1-10. Allow about 15 minutes for this section. Use the multiple choice answer sheet for Questions 1-10  Section II   Pages 5-10. 90 marks Attempt questions 11-16. Allow about 2 hours and 45 minutes for this section. Each question from this section should be answered in a separate booklet. Extra booklets are available. Full marks may not be awarded for careless or badly arranged work. Do not use whiteout, marks may be awarded for scored out work if it is legible.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202013",
+   "at": "2026-12-03T20:33:49.173Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "cfab0a07e0485d2e8f2ba1c3e24db1340cf7a809c811079c19cc66a270e97561",
+   "bytes": 547215,
+   "pages": 19,
+   "text": "1  Student Number___________________  ASCHAM SCHOOL  2014  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions     Reading time – 5 minutes.     Working time – 3 hours.     Write using blue or black pen.     Board-approved calculators may be used.     A table of standard integrals is provided.     All necessary working should be shown in every question.  Total marks – 100     Attempt Sections A and B.     Section A is worth 10 marks.     Answer Section A on the multiple choice answer sheet.     Detach the multiple choice answer sheet from the back of the examination paper.     Section B contains 6 questions worth 15 marks each.     Answer each question in a new booklet.     Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202014%20w.%20sol",
+   "at": "2026-12-03T20:33:50.993Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202015%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "2ddf5f21fea102e152844fa90f0136052ae78abd22684bee0001efd19f0faa04",
+   "bytes": 395515,
+   "pages": 21,
+   "text": "1  Student Number___________________  ASCHAM SCHOOL  2015  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 5 minutes.  •   Working time – 3 hours.  •   Write using blue or black pen.  •   Board-approved calculators may be used.  •   A table of standard integrals is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections I and II.  •   Section I is worth 10 marks.  •   Answer Section I on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section II contains 6 questions worth 15 marks each.  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202015%20w.%20sol",
+   "at": "2026-12-03T20:33:52.839Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202016%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "6ac8f7acbd5365c5824105bb0d38e793af7392769a0ee5d33e3b179d9e6fe9d1",
+   "bytes": 540331,
+   "pages": 24,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202016%20w.%20sol",
+   "at": "2026-12-03T20:33:54.678Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "63cc8383ca989b5197744109bd3bce4b5ca2b43b650b9dbbc643ce6c51050509",
+   "bytes": 1567595,
+   "pages": 24,
+   "text": "1  ASCHAM SCHOOL 2019 YEAR 12 MATHEMATICS EXTENSION 2 TRIAL EXAM GENERAL INSTRUCTIONS Reading time – 5 minutes Working time – 180 minutes Use black pen, non-erasable NESA-approved calculators may be used Reference Sheet is provided Total Marks - 40 Section A – Multiple Choice   (1 mark each) Attempt Questions 1 to 10. Select answers on the separate multiple choice sheet provided. Write your NESA number on the multiple choice sheet. Section B – Questions 11 – 16   (15 marks each) Start each question in a new booklet. If you use a second booklet for a question, place it inside the first. Label extra booklets for the same question as, for example, Q11-2 etc. Write your NESA number and question number on each booklet.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202019%20w.%20sol",
+   "at": "2026-12-03T20:33:57.045Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "2b49c6ca8133395fc7c7df9acc5654ff4eb72d3561ec768bde9996d7e3b9d120",
+   "bytes": 1055147,
+   "pages": 27,
+   "text": "1  Ascham School 2020 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2020  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time   –   10 minutes.  •   Working time   –   3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks   –   100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202020%20w.%20sol",
+   "at": "2026-12-03T20:33:58.812Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "f4a9df6b9e1dad1f69d41b8338cb8fab4284282b23f2d7a2e74a23c789387bbb",
+   "bytes": 1355665,
+   "pages": 31,
+   "text": "1  Ascham School 2021 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2021  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 10 minutes.  •   Working time – 3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202021%20w.%20sol",
+   "at": "2026-12-03T20:34:00.923Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "e8c1a13bbbe859c25b5926950542faaab6eab516a59a402082f367de273d84cb",
+   "bytes": 1221423,
+   "pages": 24,
+   "text": "1  Ascham School 2022 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2022  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time   –   10 minutes.  •   Working time   –   3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks   –   100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202022%20w.%20sol",
+   "at": "2026-12-03T20:34:03.002Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "44dd52292e01b05c0c38c86f01fdc5b521b05b2c9ffc3ae6d2f729e6a39679ff",
+   "bytes": 2652866,
+   "pages": 36,
+   "text": "2023 HSC Trial Examination  Mathematics Extension 2  Reading time - 10 minutes  Working time - 3 hours  General Instructions     Write using black pen.     Diagrams drawn using dark pencil.     A NESA-approved calculator may be used.     For questions in   Section   II, All relevant working should be shown for each question in the answer booklets provided.  Additional Materials Needed     Reference Sheet  Structure & Suggested Time Spent     Section I   (Multiple Choice)   10 Marks  Attempt Questions 1-10  Allow about 15 minutes for this section.     Section II   (Extended Response) 9 0   Marks  Attempt Questions 11-16  Answer in the booklets provided.  Allow about 2 hours 45 minutes for this section.  Student Number   _____________________  Teacher   AF",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202023%20w.%20sol",
+   "at": "2026-12-03T20:34:04.721Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "5a454392bfe8c63dcf6f762d4aeea17459df695ae01f638ff39e9dba87cc2e0b",
+   "bytes": 975331,
+   "pages": 24,
+   "text": "1  Ascham School 2024 Year 12 Trial Mathematics Extension 2 Examination  Student Name______________ Number___________________  ASCHAM SCHOOL  2024  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 10 minutes.  •   Working time – 3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202024%20w.%20sol",
+   "at": "2026-12-03T20:34:06.546Z"
   },
   "https://thsconline.github.io/s/d/5348/Ascham%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "beb7557c6cd2e6e7c05dd0948021ce2bff11e97285fe4db0a4d9ced119383279",
+   "bytes": 9694284,
+   "pages": 23,
+   "text": "Ascham School Mathematics Extension 2 Trial Exam 2025 © 1  ASCHAM SCHOOL 2025 YEAR 12 MATHEMATICS EXTENSION 2 TRIAL EXAM GENERAL INSTRUCTIONS Reading time – 10 minutes Working time – 180 minutes Use black pen, non-erasable NESA-approved calculators may be used Reference Sheet is provided Total Marks - 100 Section A – Multiple Choice   (1 mark each) Attempt Questions 1 to 10. Select answers on the separate multiple-choice sheet provided. Write your NESA number on the multiple-choice sheet. Section B – Questions 11 – 16   (15 marks each) Start each question in a new booklet. If you use a second booklet for a question, place it inside the first. Label extra booklets for the same question as, for example, Q11-2 etc. Write your NESA number and question number on each booklet.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Ascham%202025%20w.%20sol",
+   "at": "2026-12-03T20:34:08.701Z"
   },
   "https://thsconline.github.io/s/d/5348/Barker%201999%20w.%20sol": {
    "state": "review",
@@ -20348,9 +20403,14 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/Barker%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "747364f6bca480c829bb61175fd302008a4b400d5e299450a5bcb0e3cbccbbf6",
+   "bytes": 1410799,
+   "pages": 26,
+   "text": "Student Number   .................................................  Mathematics Extension 2   PM Thursday 1 st  August  Section I   –   Multiple Choice  Select the alternative A, B, C or D that best answers the question. Fill in the response oval completely.  Sample   2 + 4 =   (A)   2   (B)   6   (C)   8   (D)   9 If you think you have made a mistake, put a cross through the incorrect answer and fill in the new answer. If you change your mind and have crossed out what you consider to be the correct answer, then indicate this by writing the word   correct   and drawing an arrow as follows.  ________________________________________________________________________________  (A)   (B)   (C)   (D) (A)   (B)   (C)   (D)  correct  (A)   (B)   (C)   (D)  1.   A   B   C   D  2.   A   B   C   D  3.   A   B   C   D  4.   A   B   C   D  5.   A   B   C   D  6.   A   B   C   D  7.   A   B   C   D  8.   A   B   C   D  9.   A   B   C   D  10.   A   B   C   D  2014 TRIAL HIGHER SCHOOL CERTIFICATE  Start Here",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Barker%202014%20w.%20sol",
+   "at": "2026-12-03T20:34:25.689Z"
   },
   "https://thsconline.github.io/s/d/5348/Barker%202015%20w.%20sol": {
    "state": "review",
@@ -153601,6 +153661,126 @@
    "transport": "thsc-fragments",
    "at": "2026-12-02T16:01:52.250Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Abbotsleigh%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202013": {
+   "state": "verified",
+   "sha256": "a139f2a5468fe4cec598fc9c10947d2057f1315347c1262ab6b87d0b20fe9cc7",
+   "bytes": 298848,
+   "pages": 8,
+   "text": "ASCHAM SCHOOL MATHEMATICS EXTENSION 2 TRIAL EXAMINATION 2013 Time : 3 hours + 5 minutes reading time General Instructions:  Write using a black or blue pen. Black pen is preferred. Board-approved calculators may be used A Table of Standard Integrals is provided on page 2. In questions 11-16, show relevant mathematical reasoning and/or calculations. Total marks   –   100  Section I   Pages 3-4. 10 marks. Attempt questions 1-10. Allow about 15 minutes for this section. Use the multiple choice answer sheet for Questions 1-10  Section II   Pages 5-10. 90 marks Attempt questions 11-16. Allow about 2 hours and 45 minutes for this section. Each question from this section should be answered in a separate booklet. Extra booklets are available. Full marks may not be awarded for careless or badly arranged work. Do not use whiteout, marks may be awarded for scored out work if it is legible.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:49.173Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202013"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "cfab0a07e0485d2e8f2ba1c3e24db1340cf7a809c811079c19cc66a270e97561",
+   "bytes": 547215,
+   "pages": 19,
+   "text": "1  Student Number___________________  ASCHAM SCHOOL  2014  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions     Reading time – 5 minutes.     Working time – 3 hours.     Write using blue or black pen.     Board-approved calculators may be used.     A table of standard integrals is provided.     All necessary working should be shown in every question.  Total marks – 100     Attempt Sections A and B.     Section A is worth 10 marks.     Answer Section A on the multiple choice answer sheet.     Detach the multiple choice answer sheet from the back of the examination paper.     Section B contains 6 questions worth 15 marks each.     Answer each question in a new booklet.     Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:50.993Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202015%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2ddf5f21fea102e152844fa90f0136052ae78abd22684bee0001efd19f0faa04",
+   "bytes": 395515,
+   "pages": 21,
+   "text": "1  Student Number___________________  ASCHAM SCHOOL  2015  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 5 minutes.  •   Working time – 3 hours.  •   Write using blue or black pen.  •   Board-approved calculators may be used.  •   A table of standard integrals is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections I and II.  •   Section I is worth 10 marks.  •   Answer Section I on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section II contains 6 questions worth 15 marks each.  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:52.839Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202016%20w.%20sol": {
+   "state": "verified",
+   "sha256": "6ac8f7acbd5365c5824105bb0d38e793af7392769a0ee5d33e3b179d9e6fe9d1",
+   "bytes": 540331,
+   "pages": 24,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:54.678Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202016%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "63cc8383ca989b5197744109bd3bce4b5ca2b43b650b9dbbc643ce6c51050509",
+   "bytes": 1567595,
+   "pages": 24,
+   "text": "1  ASCHAM SCHOOL 2019 YEAR 12 MATHEMATICS EXTENSION 2 TRIAL EXAM GENERAL INSTRUCTIONS Reading time – 5 minutes Working time – 180 minutes Use black pen, non-erasable NESA-approved calculators may be used Reference Sheet is provided Total Marks - 40 Section A – Multiple Choice   (1 mark each) Attempt Questions 1 to 10. Select answers on the separate multiple choice sheet provided. Write your NESA number on the multiple choice sheet. Section B – Questions 11 – 16   (15 marks each) Start each question in a new booklet. If you use a second booklet for a question, place it inside the first. Label extra booklets for the same question as, for example, Q11-2 etc. Write your NESA number and question number on each booklet.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:57.045Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2b49c6ca8133395fc7c7df9acc5654ff4eb72d3561ec768bde9996d7e3b9d120",
+   "bytes": 1055147,
+   "pages": 27,
+   "text": "1  Ascham School 2020 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2020  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time   –   10 minutes.  •   Working time   –   3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks   –   100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:33:58.812Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f4a9df6b9e1dad1f69d41b8338cb8fab4284282b23f2d7a2e74a23c789387bbb",
+   "bytes": 1355665,
+   "pages": 31,
+   "text": "1  Ascham School 2021 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2021  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 10 minutes.  •   Working time – 3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:00.923Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "e8c1a13bbbe859c25b5926950542faaab6eab516a59a402082f367de273d84cb",
+   "bytes": 1221423,
+   "pages": 24,
+   "text": "1  Ascham School 2022 Year 12 Trial Mathematics Extension 2 Examination  Student Number___________________  ASCHAM SCHOOL  2022  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time   –   10 minutes.  •   Working time   –   3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks   –   100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:03.002Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "44dd52292e01b05c0c38c86f01fdc5b521b05b2c9ffc3ae6d2f729e6a39679ff",
+   "bytes": 2652866,
+   "pages": 36,
+   "text": "2023 HSC Trial Examination  Mathematics Extension 2  Reading time - 10 minutes  Working time - 3 hours  General Instructions     Write using black pen.     Diagrams drawn using dark pencil.     A NESA-approved calculator may be used.     For questions in   Section   II, All relevant working should be shown for each question in the answer booklets provided.  Additional Materials Needed     Reference Sheet  Structure & Suggested Time Spent     Section I   (Multiple Choice)   10 Marks  Attempt Questions 1-10  Allow about 15 minutes for this section.     Section II   (Extended Response) 9 0   Marks  Attempt Questions 11-16  Answer in the booklets provided.  Allow about 2 hours 45 minutes for this section.  Student Number   _____________________  Teacher   AF",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:04.721Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "5a454392bfe8c63dcf6f762d4aeea17459df695ae01f638ff39e9dba87cc2e0b",
+   "bytes": 975331,
+   "pages": 24,
+   "text": "1  Ascham School 2024 Year 12 Trial Mathematics Extension 2 Examination  Student Name______________ Number___________________  ASCHAM SCHOOL  2024  YEAR 12  TRIAL  EXAMINATION  Mathematics  Extension 2  General Instructions  •   Reading time – 10 minutes.  •   Working time – 3 hours.  •   Write using black non-erasable pen.  •   NESA-approved calculators may be used.  •   A NESA Reference Sheet is provided.  •   All necessary working should be shown in every question.  Total marks – 100  •   Attempt Sections A and B.  •   Section A is worth 10 marks.  •   Recommended time on Section A:  15 minutes  •   Answer Section A on the multiple choice answer sheet.  •   Detach the multiple choice answer sheet from the back of the examination paper.  •   Section B contains 6 questions worth 15 marks each.  •   Recommended time on Section B:  2 hours 45 minutes  •   Answer each question in a new booklet.  •   Label all sections clearly with your name/number and teacher.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:06.546Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Ascham%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "beb7557c6cd2e6e7c05dd0948021ce2bff11e97285fe4db0a4d9ced119383279",
+   "bytes": 9694284,
+   "pages": 23,
+   "text": "Ascham School Mathematics Extension 2 Trial Exam 2025 © 1  ASCHAM SCHOOL 2025 YEAR 12 MATHEMATICS EXTENSION 2 TRIAL EXAM GENERAL INSTRUCTIONS Reading time – 10 minutes Working time – 180 minutes Use black pen, non-erasable NESA-approved calculators may be used Reference Sheet is provided Total Marks - 100 Section A – Multiple Choice   (1 mark each) Attempt Questions 1 to 10. Select answers on the separate multiple-choice sheet provided. Write your NESA number on the multiple-choice sheet. Section B – Questions 11 – 16   (15 marks each) Start each question in a new booklet. If you use a second booklet for a question, place it inside the first. Label extra booklets for the same question as, for example, Q11-2 etc. Write your NESA number and question number on each booklet.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:08.701Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Ascham%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Barker%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "747364f6bca480c829bb61175fd302008a4b400d5e299450a5bcb0e3cbccbbf6",
+   "bytes": 1410799,
+   "pages": 26,
+   "text": "Student Number   .................................................  Mathematics Extension 2   PM Thursday 1 st  August  Section I   –   Multiple Choice  Select the alternative A, B, C or D that best answers the question. Fill in the response oval completely.  Sample   2 + 4 =   (A)   2   (B)   6   (C)   8   (D)   9 If you think you have made a mistake, put a cross through the incorrect answer and fill in the new answer. If you change your mind and have crossed out what you consider to be the correct answer, then indicate this by writing the word   correct   and drawing an arrow as follows.  ________________________________________________________________________________  (A)   (B)   (C)   (D) (A)   (B)   (C)   (D)  correct  (A)   (B)   (C)   (D)  1.   A   B   C   D  2.   A   B   C   D  3.   A   B   C   D  4.   A   B   C   D  5.   A   B   C   D  6.   A   B   C   D  7.   A   B   C   D  8.   A   B   C   D  9.   A   B   C   D  10.   A   B   C   D  2014 TRIAL HIGHER SCHOOL CERTIFICATE  Start Here",
+   "transport": "thsc-fragments",
+   "at": "2026-12-03T20:34:25.689Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Barker%202014%20w.%20sol"
   }
  },
  "releaseRefresh": {
