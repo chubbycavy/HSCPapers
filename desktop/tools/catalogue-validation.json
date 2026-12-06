@@ -20753,14 +20753,24 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/Cranbrook%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "25358f327349ffabc5de73459eb89a37ba3928e88dd0ffb1f4338e719bbe45f0",
+   "bytes": 4637456,
+   "pages": 41,
+   "text": "Page 1  2020  HSC Examination  Assessment Task 3  Extension 2 Mathematics  Trial Examination  General Instructions     Write using blue or black pen     Diagrams drawn using pencil     A Board-approved calculator may be used     Section 1 : Use the   Multiple Choice   Answer sheet for questions 1 to 10.     Section 2:   Please write each question in a new booklet.     All relevant working should be shown for each question.  This paper must not be removed from the examination room  Disclaimer  The content and format of this paper does not necessarily reflect the content and format of the HSC examination paper.  1   2   5 Centre Number  Student Number",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Cranbrook%202020%20w.%20sol",
+   "at": "2026-12-06T01:29:58.925Z"
   },
   "https://thsconline.github.io/s/d/5348/Cranbrook%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "eafa0eeb495d3b4b34df4bf15f66e69dba5b498ccd9ecbc87c599056c833e859",
+   "bytes": 2953339,
+   "pages": 34,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Cranbrook%202021%20w.%20sol",
+   "at": "2026-12-06T01:30:00.600Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%201986": {
    "state": "review",
@@ -20818,29 +20828,54 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202013%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "836ddbe725cb61b763f2fa27c9fb263c0998caa1709358486610f4d079e72915",
+   "bytes": 553977,
+   "pages": 45,
+   "text": "Name:   ........................................................... Teacher:   ...........................................................  Fort   Street   High   School  2013  Trial   HSC   Examination  Assessment   Task   3  Mathematics   Extension   2  Time   allowed:   3   hours   (plus   5   minutes   reading   time)  Syllabus   Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐10 13b E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 11c 12c 13c E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 11a,b,d 14b E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 12a,b 13a 14a,c E5   Synthesises mathematical solutions to harder problems and communicates them in an appropriate form 15 16  Total   Marks   100  Section   I   10   marks  Multiple   Choice,   attempt   all   questions,  Allow   about   15   minutes   for   this   section  Section   II   90   Marks  Attempt   Questions   11 ‐ 16,  Allow   about   2   hours   45   minutes   for   this   section  General   Instructions:     Questions   11 ‐ 16   are   to   b",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Fort%20St%202013%20w.%20sol",
+   "at": "2026-12-06T01:30:15.666Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "46dd5f262b3f3415896a3640bb16a3bacce02bddb27a18d134e2f13355df455e",
+   "bytes": 446009,
+   "pages": 37,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2014  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics Extension 2  Time   allowed:   3   hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐11 E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 12 E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14 E5   Uses ideas and techniques of calculus to solve problems in mechanics involving resolution of forces, resisted motion and circular motion  15 E2‐E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total   Marks   100  Section   I   10   marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section   II   90   Marks  Attempt Questions 11‐16. Allow about 2 hours 45 minutes for th",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Fort%20St%202014%20w.%20sol",
+   "at": "2026-12-06T01:30:17.585Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202015%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "e42ba92a127cd4f7a548787eb18e159b531f36f3c4e78f53d6666a9b1a8408e9",
+   "bytes": 690022,
+   "pages": 33,
+   "text": "Name:   ________________________________  Teacher:   _______________________________  Class:   _______________________________  FORT   STREET   HIGH   SCHOOL  2015  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics   Extension   2  Time   allowed:   3   hours  (plus   5   minutes   reading   time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses   and   applies   appropriate   mathematical   techniques   in  order   to   solve   problems   effectively  1-11  E2,   E3   Applies   appropriate   strategies   to   construct   arguments   and  proofs   in   the   areas   of   complex   numbers   and   polynomials  12  E4,   E6   Uses   efficient   techniques   for   the   algebraic   manipulation   of   conic  sections   and   determining   features   of   a   wide   variety   of   graphs  13  E7,   E8   Applies   further   techniques   of   integration,   such   as   slicing   and  cylindrical   shells,   integration   by   parts   and   recurrence   formulae,  to   problems  14  E5   Uses ideas and techniques of calculus to solve problems in mechanics involving resolution of forces, resisted motion and circular motion  15  E2-E8   Synthesises   mathematical   processes   to   solve   harder   problems  and   communicates   solutions   in   an   appropriate   form  16  Total Marks 100 Section   I   10",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Fort%20St%202015%20w.%20sol",
+   "at": "2026-12-06T01:30:19.297Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202016%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "57100917d4a49c06fa44557eee9380e520394e8b8494ee1d1a39642839246d4c",
+   "bytes": 497960,
+   "pages": 43,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2016  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics Extension 2  Time   allowed:   3   hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐10 E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 11, 12 E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14 E5   Uses   ideas   and   techniques   of   calculus   to   solve   problems   in   mechanics  involving   resolution   of   forces,   resisted   motion   and   circular   motion  15 E2‐E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total   Marks   100  Section   I   10   marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section   II   90   Marks  Attempt Questions 11‐",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Fort%20St%202016%20w.%20sol",
+   "at": "2026-12-06T01:30:21.015Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "e606e064d95bf616e94eaa5632c167ce6a9f0c0cdd2368c72edcd0b562a09440",
+   "bytes": 532406,
+   "pages": 41,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2017 HIGHER SCHOOL CERTIFICATE COURSE ASSESSMENT TASK 3: TRIAL HSC Mathematics Extension 2 Time allowed: 3 hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  E1   Chooses and applies appropriate mathematical techniques in order to solve a broad range of problems effectively 1-10 E3   Uses the relationship between algebraic and geometric representations of complex numbers 11 E6   Combines the ideas of algebra and calculus to determine the important features of the graphs of a wide variety of functions 12 E4   Uses efficient techniques for the algebraic manipulation required in dealing with questions such as those involving conic sections and polynomials 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14,15 E2-E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total Marks 100 Section I   10 marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section II   90 Marks  Attempt Questions 11-16. Allow about 2 hours 45 minutes for this section.  General Instructions:  x  ",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Fort%20St%202017%20w.%20sol",
+   "at": "2026-12-06T01:30:22.583Z"
   },
   "https://thsconline.github.io/s/d/5348/Fort%20St%202018%20w.%20sol": {
    "state": "review",
@@ -153946,6 +153981,76 @@
    "transport": "thsc-fragments",
    "at": "2026-12-05T02:16:53.852Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Cherrybrook%20Tech%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Cranbrook%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "25358f327349ffabc5de73459eb89a37ba3928e88dd0ffb1f4338e719bbe45f0",
+   "bytes": 4637456,
+   "pages": 41,
+   "text": "Page 1  2020  HSC Examination  Assessment Task 3  Extension 2 Mathematics  Trial Examination  General Instructions     Write using blue or black pen     Diagrams drawn using pencil     A Board-approved calculator may be used     Section 1 : Use the   Multiple Choice   Answer sheet for questions 1 to 10.     Section 2:   Please write each question in a new booklet.     All relevant working should be shown for each question.  This paper must not be removed from the examination room  Disclaimer  The content and format of this paper does not necessarily reflect the content and format of the HSC examination paper.  1   2   5 Centre Number  Student Number",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:29:58.925Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Cranbrook%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Cranbrook%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "eafa0eeb495d3b4b34df4bf15f66e69dba5b498ccd9ecbc87c599056c833e859",
+   "bytes": 2953339,
+   "pages": 34,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:00.600Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Cranbrook%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Fort%20St%202013%20w.%20sol": {
+   "state": "verified",
+   "sha256": "836ddbe725cb61b763f2fa27c9fb263c0998caa1709358486610f4d079e72915",
+   "bytes": 553977,
+   "pages": 45,
+   "text": "Name:   ........................................................... Teacher:   ...........................................................  Fort   Street   High   School  2013  Trial   HSC   Examination  Assessment   Task   3  Mathematics   Extension   2  Time   allowed:   3   hours   (plus   5   minutes   reading   time)  Syllabus   Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐10 13b E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 11c 12c 13c E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 11a,b,d 14b E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 12a,b 13a 14a,c E5   Synthesises mathematical solutions to harder problems and communicates them in an appropriate form 15 16  Total   Marks   100  Section   I   10   marks  Multiple   Choice,   attempt   all   questions,  Allow   about   15   minutes   for   this   section  Section   II   90   Marks  Attempt   Questions   11 ‐ 16,  Allow   about   2   hours   45   minutes   for   this   section  General   Instructions:     Questions   11 ‐ 16   are   to   b",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:15.666Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Fort%20St%202013%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Fort%20St%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "46dd5f262b3f3415896a3640bb16a3bacce02bddb27a18d134e2f13355df455e",
+   "bytes": 446009,
+   "pages": 37,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2014  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics Extension 2  Time   allowed:   3   hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐11 E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 12 E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14 E5   Uses ideas and techniques of calculus to solve problems in mechanics involving resolution of forces, resisted motion and circular motion  15 E2‐E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total   Marks   100  Section   I   10   marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section   II   90   Marks  Attempt Questions 11‐16. Allow about 2 hours 45 minutes for th",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:17.585Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Fort%20St%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Fort%20St%202015%20w.%20sol": {
+   "state": "verified",
+   "sha256": "e42ba92a127cd4f7a548787eb18e159b531f36f3c4e78f53d6666a9b1a8408e9",
+   "bytes": 690022,
+   "pages": 33,
+   "text": "Name:   ________________________________  Teacher:   _______________________________  Class:   _______________________________  FORT   STREET   HIGH   SCHOOL  2015  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics   Extension   2  Time   allowed:   3   hours  (plus   5   minutes   reading   time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses   and   applies   appropriate   mathematical   techniques   in  order   to   solve   problems   effectively  1-11  E2,   E3   Applies   appropriate   strategies   to   construct   arguments   and  proofs   in   the   areas   of   complex   numbers   and   polynomials  12  E4,   E6   Uses   efficient   techniques   for   the   algebraic   manipulation   of   conic  sections   and   determining   features   of   a   wide   variety   of   graphs  13  E7,   E8   Applies   further   techniques   of   integration,   such   as   slicing   and  cylindrical   shells,   integration   by   parts   and   recurrence   formulae,  to   problems  14  E5   Uses ideas and techniques of calculus to solve problems in mechanics involving resolution of forces, resisted motion and circular motion  15  E2-E8   Synthesises   mathematical   processes   to   solve   harder   problems  and   communicates   solutions   in   an   appropriate   form  16  Total Marks 100 Section   I   10",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:19.297Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Fort%20St%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Fort%20St%202016%20w.%20sol": {
+   "state": "verified",
+   "sha256": "57100917d4a49c06fa44557eee9380e520394e8b8494ee1d1a39642839246d4c",
+   "bytes": 497960,
+   "pages": 43,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2016  HIGHER   SCHOOL   CERTIFICATE   COURSE  ASSESSMENT   TASK   3:   TRIAL   HSC  Mathematics Extension 2  Time   allowed:   3   hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  Chooses and applies appropriate mathematical techniques in order to solve problems effectively 1‐10 E2, E3   Applies appropriate strategies to construct arguments and proofs in the areas of complex numbers and polynomials 11, 12 E4, E6   Uses efficient techniques for the algebraic manipulation of conic sections and determining features of a wide variety of graphs 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14 E5   Uses   ideas   and   techniques   of   calculus   to   solve   problems   in   mechanics  involving   resolution   of   forces,   resisted   motion   and   circular   motion  15 E2‐E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total   Marks   100  Section   I   10   marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section   II   90   Marks  Attempt Questions 11‐",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:21.015Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Fort%20St%202016%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Fort%20St%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "e606e064d95bf616e94eaa5632c167ce6a9f0c0cdd2368c72edcd0b562a09440",
+   "bytes": 532406,
+   "pages": 41,
+   "text": "Name: ________________________________ Teacher: _______________________________ Class: _______________________________  FORT STREET HIGH SCHOOL  2017 HIGHER SCHOOL CERTIFICATE COURSE ASSESSMENT TASK 3: TRIAL HSC Mathematics Extension 2 Time allowed: 3 hours  (plus 5 minutes reading time)  Syllabus Outcomes Assessment Area Description and Marking Guidelines   Questions  E1   Chooses and applies appropriate mathematical techniques in order to solve a broad range of problems effectively 1-10 E3   Uses the relationship between algebraic and geometric representations of complex numbers 11 E6   Combines the ideas of algebra and calculus to determine the important features of the graphs of a wide variety of functions 12 E4   Uses efficient techniques for the algebraic manipulation required in dealing with questions such as those involving conic sections and polynomials 13 E7, E8   Applies further techniques of integration, such as slicing and cylindrical shells, integration by parts and recurrence formulae, to problems 14,15 E2-E8   Synthesises mathematical processes to solve harder problems and communicates solutions in an appropriate form 16  Total Marks 100 Section I   10 marks  Multiple Choice, attempt all questions. Allow about 15 minutes for this section.  Section II   90 Marks  Attempt Questions 11-16. Allow about 2 hours 45 minutes for this section.  General Instructions:  x  ",
+   "transport": "thsc-fragments",
+   "at": "2026-12-06T01:30:22.583Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Fort%20St%202017%20w.%20sol"
   }
  },
  "releaseRefresh": {
