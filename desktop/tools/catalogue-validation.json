@@ -21308,14 +21308,24 @@
    "at": "2026-12-08T06:48:02.015Z"
   },
   "https://thsconline.github.io/s/d/5348/Hunters%20Hill%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "8d234b67de45c2cb82a9032ca14cd5c6fd4acbddd47c5678c504c75d88fb267e",
+   "bytes": 1860024,
+   "pages": 28,
+   "text": "Student Number  2023   TRIAL EXAMINATION  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Total marks:  100  Section I – 10 marks (pages 3–7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 8–13)  •   Attempt Questions 11–16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hunters%20Hill%202023%20w.%20sol",
+   "at": "2026-12-09T04:42:54.577Z"
   },
   "https://thsconline.github.io/s/d/5348/Hunters%20Hill%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "8f0d46bd5ae01f7b2d7f6dbd1caec33d74360c16f798382ad25ef5855baf3310",
+   "bytes": 3260270,
+   "pages": 31,
+   "text": "Student Number  2024   TRIAL EXAMINATION  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Total marks:  100  Section I – 10 marks (pages 3–7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 8–15)  •   Attempt Questions 11–16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hunters%20Hill%202024%20w.%20sol",
+   "at": "2026-12-09T04:42:56.928Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202008": {
    "state": "review",
@@ -21333,49 +21343,94 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "958693a7be58b52c5a4889ea7f8a4b7ddaaade52848c4b1e0f3fe4269a510849",
+   "bytes": 788309,
+   "pages": 23,
+   "text": "llll  \\1!,1   '   '   .   ,   '·I ·'~€·\"'·'\"   J·   0'   )'')'' j::~   JJ   I   .   1   •   ,   •  .   l   Dillon,   J'v1r.   S.  Reading   Time   -   5   rninutes  I '  I ',i  i(HW)  (:W)  o   '\\1\\{orking   Time   -   3   hours   o   ,61lttemprt   Qtwstions   1   I   0  a blue   or  0  15   minutes   f~x  ()   m  11-   16  mnhiple   choio.::   ans1Ner   sheet.   ()   Ansvver   the  Boctklets   provided.  0  I   ::nrmber   at  I  ()   45   minutes   -Dor  Teacher:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202014%20w.%20sol",
+   "at": "2026-12-09T04:43:02.881Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202015%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "11ebc4156c2b61ac47173795d4a6bcfafa90c6c23443ae3dcb39f84e9855c827",
+   "bytes": 695033,
+   "pages": 28,
+   "text": "2015 HSC ASSESSMENT TASK 4  Trial HSC Examination  Mathematics Extension 2  Examiners ~ Mr. J. Dillon, Mr. G. Huxley, Mr. G. Rawson  Name: __________________________________________ Teacher: __________________________________________  Total marks   ( 100 )  Section I  Total marks ( 10 )  o   Attempt Questions 1 – 10  o   Answer on the Multiple Choice answer sheet provided.  o   Allow 15 minutes for this section.  Section II  Total marks ( 90 )  o   Attempt questions 11 – 16  o   Answer each question in the Writing Booklets provided.  o   Start a new booklet for each question with your name and question number at the top of the page.  o   All necessary working should be shown for every question.  o   Allow 2 hours 45 minutes for this section.  General Instructions  o   Reading Time – 5 minutes  o   Working Time – 3 hours  o   Write using a blue or black pen.  o   Board approved calculators and mathematical templates and instruments may be used.  o   Show all necessary working in Questions 11 – 16.  o   This examination booklet consists of 21 pages including a standard integral page and multiple choice answer sheet.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202015%20w.%20sol",
+   "at": "2026-12-09T04:43:04.891Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202016%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "401ace4e07288ecba6028599dfe0b14c3b19b8d172bed5f6f4d015696bcf23e5",
+   "bytes": 940448,
+   "pages": 31,
+   "text": "2016 HSC ASSESSMENT TASK4 ~ TRIAL HSC  Student Name: _______________________ Teacher:   _______________________  Mathematics Extension 2 Examiners Mr J. Dillon, Mr G. Huxley and Mr G. Rawson  General Instructions  \u0001   Reading time - 5 minutes.  \u0001   Working time – 3 hours.  \u0001   Write using black or blue pen.  \u0001   Diagrams may be drawn in pencil.  \u0001   Board-approved calculators and mathematical templates may be used.  \u0001   Answer Section 1 on the separate answer sheet provided.  \u0001   Show all necessary working in Questions 11 – 16.  \u0001   Start each of Questions 11 – 16 in a separate answer booklet.  \u0001   Put your name on each booklet.  \u0001   This question booklet is not to be removed from the examination room  Total marks - 100 Section I 10 marks  \u0001   Attempt Questions 1 – 10.  \u0001   Allow about 15 minutes for this section.  Section II 90 marks  \u0001   Attempt Questions 11 – 16. Each of these six questions are worth 15 marks.  \u0001   Allow about 2 hours 45 minutes for this section.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202016%20w.%20sol",
+   "at": "2026-12-09T04:43:06.859Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "cd81ec6b1ca117612fbb298520b07483c7770c4059fe9d92ab3e6f4d20ec5952",
+   "bytes": 685075,
+   "pages": 28,
+   "text": "HIGHER SCHOOL CERTIFICATE  TRIAL HSC EXAMINATION  Mathematics Extension 2  Examiners   Mr J. Dillon, Mr G. Huxley, Mr G. Rawson and Mrs D. Crancher  General Instructions  •   Reading time – 5 minutes •   Working time – 3 hours •   Write using black pen •   NESA approved calculators may be used •   A reference sheet is provided for your use •   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 10 marks (pages 2 – 5)  •   Attempt Questions 1 – 10 •   Allow about 15 minutes for this section  Section II – 90 marks (pages 6 – 14)  •   Attempt Questions 11 – 16 •   Allow about 2 hours and 45 minutes for this section Name: ____________________________ Teacher: __________________________  2017",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202017%20w.%20sol",
+   "at": "2026-12-09T04:43:08.952Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "0abc3c0c94230148049bd710dde65b499b91cf3014ed434197604646d0a28348",
+   "bytes": 958868,
+   "pages": 30,
+   "text": "STUDENT’S NAME:  TEACHER’S NAME:  HIGHER  SCHOOL  CERTIFICATE  EXAMINATION  Mathematics Extension 2  Assessment Task 4  Trial Examination  Examiners~ G. Huxley, G.Rawson, P. Biczo  General  Instructions   •   Reading time – 5 minutes  •   Working time – 3 hours  •   Write using black pen  •   Board-approved calculators may be used  •   A reference sheet is provided.  •   In Questions 11–16, show relevant mathematical reasoning and/or calculations  •   This test paper must   NOT   be removed from the examination  Total marks:  100  Section I – 10 marks (pages 2–4)  •   Attempt Questions 1–10  •   Allow about 20 minutes for this section  Section II – 90 marks (pages 5–14)  •   Attempt Questions 11–16  •   Allow about 1 hour 40 minutes for this section  2018",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202018%20w.%20sol",
+   "at": "2026-12-09T04:43:11.416Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "43dcfd36959fe3c3f998799b95a3db820ffedb460d6a21b04f3d414d920d8afb",
+   "bytes": 3087383,
+   "pages": 27,
+   "text": "STUDENT’S NAME: TEACHER’S NAME: HIGHER SCHOOL CERTIFICATE  EXAMINATION  Mathematics Extension 2 Assessment Task 4 Trial Examination  Examiners~ G. Huxley, G. Rawson General Instructions   •   Reading time – 5 minutes •   Working time – 3 hours •   Write using black pen •   Board-approved calculators may be used •   A reference sheet is provided. •   In Questions 11–16, show relevant mathematical reasoning and/or calculations •   This test paper must   NOT   be removed from the examination  Total marks: 100 Section I – 10 marks (pages 2–4)  •   Attempt Questions 1–10 •   Allow about 20 minutes for this section  Section II – 90 marks (pages 5–13)  •   Attempt Questions 11–16 •   Allow about 2 hour 40 minutes for this section  \u0004\u0002\u0003\u0005\u0001  +85/6721(\u0003 $*5,&8/785$/\u0003 +,*+\u00036&+22/",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202019%20w.%20sol",
+   "at": "2026-12-09T04:43:13.793Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "5d313125a2c720f3c05a31b3311484f976f00b4e98bd9a6057647796ec0b35ec",
+   "bytes": 1484312,
+   "pages": 46,
+   "text": "S TUDENT ’ S   N AME :  T EACHER ’ S   N AME :  HURLSTONE AGRICULTURAL HIGH SCHOOL  2020   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics -Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided at the back of this paper  •   In Questions in Section II, show all relevant mathematical reasoning and/or calculations  Total marks: 100  Section I – 10 marks   (pages 2 – 5)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 6 – 12)  •   Attempt Questions 11 – 16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202020%20w.%20sol",
+   "at": "2026-12-09T04:43:15.928Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "11554fb71daa7386f6b81d0f16018072c71bc64ca2053fa30aad1a089e5637c1",
+   "bytes": 3443892,
+   "pages": 35,
+   "text": "- 1 - STUDENT’S NAME:  TEACHER’S NAME:  2022   HURLSTONE AGRICULTURAL HIGH SCHOOL HIGHER SCHOOL CERTIFICATE ASSESSMENT TASK 4 Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using a black or blue pen  •   NESA approved calculators may be used  •   A reference sheet is provided in the Section I booklet  •   For questions in Section II, show all relevant mathematical reasoning and/or calculations  •   This examination paper is not to be removed from the examination centre  Total marks: 100 Section I – 10 marks   (pages 2 – 5)  •   Attempt Questions 1 – 10. The multiple-choice answer sheet has been provided  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 6 – 11)  •   Attempt Questions 11 – 16, write your solutions in the spaces provided.  •   There are 6 separate question/answer booklets. Extra working pages are available if required.  •   Allow about 2 hours and 45 minutes for this section.  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2022 HSC Mathematics Advanced Examination.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202022%20w.%20sol",
+   "at": "2026-12-09T04:43:18.367Z"
   },
   "https://thsconline.github.io/s/d/5348/Hurlstone%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "669bfefb760fcfec98463fff78158cb185f2dd82307989c24c35316b5b32dd80",
+   "bytes": 2024151,
+   "pages": 38,
+   "text": "- 1 -  STUDENT’S NAME:  TEACHER’S NAME:  2026  HURLSTONE AGRICULTURAL HIGH SCHOOL  HIGHER SCHOOL CERTIFICATE ASSESSMENT TASK 4  TRIAL EXAMINATION  Mathematics Extension 2  General Instructions   •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using a black or blue pen.  •   NESA approved calculators may be used.  •   A reference sheet is provided at the end of this question booklet.  •   For questions in Section II, show all relevant mathematical reasoning and/or calculations.  •   This examination paper is not to be removed from the examination centre.  Total marks: 100  Section I – 10 marks   (pages 2 to 5)  •   Attempt Questions 1 – 10. The multiple-choice answer sheet has been provided at the end of this question booklet.  •   Allow about 15 minutes for this section.  Section II – 90 marks   (pages 6 to 13)  •   Attempt Questions 11 – 16, write your solutions in the answer booklets provided. Extra working pages are available if required.  •   Allow about 2 hours and 45 minutes for this section.  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2026 HSC Mathematics Extension 2 Examination.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Hurlstone%202026%20w.%20sol",
+   "at": "2026-12-09T04:43:20.276Z"
   },
   "https://thsconline.github.io/s/d/5348/International%20Grammar%201999": {
    "state": "review",
@@ -21408,14 +21463,24 @@
    "at": "2026-10-11T14:15:26.275Z"
   },
   "https://thsconline.github.io/s/d/5348/International%20Grammar%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "f36a164730b9b0928e0416d029ec96f5c99606196c5891b772626ee2a14ce429",
+   "bytes": 709658,
+   "pages": 31,
+   "text": "Year 12 Mathematics Extension 2 HSC Trial Examination 2014 General Instructions  x   Reading time   í   5 minutes  x   Working time   í   3 hours  x   Write using black or blue pen. Black pen is preferred.  x   Board-approved calculators may be used  x   A table of standard integrals is provided on the back page of this paper  x   In questions 11 – 16, show all relevant reasoning and/or calculations  .  Total marks   í   100  10 marks  x   Attempt Questions 1 í 10  x   Allow about 15 minutes for this section  90 marks  x   Attempt Questions 11-16  x   Allow about 2 hours and 45 minutes for this section  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I Section II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/International%20Grammar%202014%20w.%20sol",
+   "at": "2026-12-09T04:43:29.765Z"
   },
   "https://thsconline.github.io/s/d/5348/International%20Grammar%202015%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.275Z"
+   "state": "verified",
+   "sha256": "4b44ec504c35a610883a798eaf80b64111527be3d9d55e55e65391f046fc3c1e",
+   "bytes": 545538,
+   "pages": 39,
+   "text": "Year 12 Mathematics Extension 2 HSC Trial Examination 2015 General Instructions     Reading time   −   5 minutes     Working time   −   3 hours     Write using black or blue pen. Black pen is preferred.     Board-approved calculators may be used     A table of standard integrals is provided on the back page of this paper     In questions 11 – 16, show all relevant reasoning and/or calculations  .  Total marks   −   100  10 marks     Attempt Questions 1 − 10     Allow about 15 minutes for this section  90 marks     Attempt Questions 11-16     Allow about 2 hours and 45 minutes for this section  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section   I Section   II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/International%20Grammar%202015%20w.%20sol",
+   "at": "2026-12-09T04:43:31.676Z"
   },
   "https://thsconline.github.io/s/d/5348/James%20Ruse%201989": {
    "state": "review",
@@ -154591,6 +154656,136 @@
    "transport": "thsc-fragments",
    "at": "2026-12-08T06:48:02.015Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Hunters%20Hill%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hunters%20Hill%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "8d234b67de45c2cb82a9032ca14cd5c6fd4acbddd47c5678c504c75d88fb267e",
+   "bytes": 1860024,
+   "pages": 28,
+   "text": "Student Number  2023   TRIAL EXAMINATION  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Total marks:  100  Section I – 10 marks (pages 3–7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 8–13)  •   Attempt Questions 11–16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:42:54.577Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hunters%20Hill%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hunters%20Hill%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "8f0d46bd5ae01f7b2d7f6dbd1caec33d74360c16f798382ad25ef5855baf3310",
+   "bytes": 3260270,
+   "pages": 31,
+   "text": "Student Number  2024   TRIAL EXAMINATION  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Total marks:  100  Section I – 10 marks (pages 3–7)  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 8–15)  •   Attempt Questions 11–16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:42:56.928Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hunters%20Hill%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "958693a7be58b52c5a4889ea7f8a4b7ddaaade52848c4b1e0f3fe4269a510849",
+   "bytes": 788309,
+   "pages": 23,
+   "text": "llll  \\1!,1   '   '   .   ,   '·I ·'~€·\"'·'\"   J·   0'   )'')'' j::~   JJ   I   .   1   •   ,   •  .   l   Dillon,   J'v1r.   S.  Reading   Time   -   5   rninutes  I '  I ',i  i(HW)  (:W)  o   '\\1\\{orking   Time   -   3   hours   o   ,61lttemprt   Qtwstions   1   I   0  a blue   or  0  15   minutes   f~x  ()   m  11-   16  mnhiple   choio.::   ans1Ner   sheet.   ()   Ansvver   the  Boctklets   provided.  0  I   ::nrmber   at  I  ()   45   minutes   -Dor  Teacher:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:02.881Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202015%20w.%20sol": {
+   "state": "verified",
+   "sha256": "11ebc4156c2b61ac47173795d4a6bcfafa90c6c23443ae3dcb39f84e9855c827",
+   "bytes": 695033,
+   "pages": 28,
+   "text": "2015 HSC ASSESSMENT TASK 4  Trial HSC Examination  Mathematics Extension 2  Examiners ~ Mr. J. Dillon, Mr. G. Huxley, Mr. G. Rawson  Name: __________________________________________ Teacher: __________________________________________  Total marks   ( 100 )  Section I  Total marks ( 10 )  o   Attempt Questions 1 – 10  o   Answer on the Multiple Choice answer sheet provided.  o   Allow 15 minutes for this section.  Section II  Total marks ( 90 )  o   Attempt questions 11 – 16  o   Answer each question in the Writing Booklets provided.  o   Start a new booklet for each question with your name and question number at the top of the page.  o   All necessary working should be shown for every question.  o   Allow 2 hours 45 minutes for this section.  General Instructions  o   Reading Time – 5 minutes  o   Working Time – 3 hours  o   Write using a blue or black pen.  o   Board approved calculators and mathematical templates and instruments may be used.  o   Show all necessary working in Questions 11 – 16.  o   This examination booklet consists of 21 pages including a standard integral page and multiple choice answer sheet.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:04.891Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202016%20w.%20sol": {
+   "state": "verified",
+   "sha256": "401ace4e07288ecba6028599dfe0b14c3b19b8d172bed5f6f4d015696bcf23e5",
+   "bytes": 940448,
+   "pages": 31,
+   "text": "2016 HSC ASSESSMENT TASK4 ~ TRIAL HSC  Student Name: _______________________ Teacher:   _______________________  Mathematics Extension 2 Examiners Mr J. Dillon, Mr G. Huxley and Mr G. Rawson  General Instructions  \u0001   Reading time - 5 minutes.  \u0001   Working time – 3 hours.  \u0001   Write using black or blue pen.  \u0001   Diagrams may be drawn in pencil.  \u0001   Board-approved calculators and mathematical templates may be used.  \u0001   Answer Section 1 on the separate answer sheet provided.  \u0001   Show all necessary working in Questions 11 – 16.  \u0001   Start each of Questions 11 – 16 in a separate answer booklet.  \u0001   Put your name on each booklet.  \u0001   This question booklet is not to be removed from the examination room  Total marks - 100 Section I 10 marks  \u0001   Attempt Questions 1 – 10.  \u0001   Allow about 15 minutes for this section.  Section II 90 marks  \u0001   Attempt Questions 11 – 16. Each of these six questions are worth 15 marks.  \u0001   Allow about 2 hours 45 minutes for this section.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:06.859Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202016%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "cd81ec6b1ca117612fbb298520b07483c7770c4059fe9d92ab3e6f4d20ec5952",
+   "bytes": 685075,
+   "pages": 28,
+   "text": "HIGHER SCHOOL CERTIFICATE  TRIAL HSC EXAMINATION  Mathematics Extension 2  Examiners   Mr J. Dillon, Mr G. Huxley, Mr G. Rawson and Mrs D. Crancher  General Instructions  •   Reading time – 5 minutes •   Working time – 3 hours •   Write using black pen •   NESA approved calculators may be used •   A reference sheet is provided for your use •   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 10 marks (pages 2 – 5)  •   Attempt Questions 1 – 10 •   Allow about 15 minutes for this section  Section II – 90 marks (pages 6 – 14)  •   Attempt Questions 11 – 16 •   Allow about 2 hours and 45 minutes for this section Name: ____________________________ Teacher: __________________________  2017",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:08.952Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0abc3c0c94230148049bd710dde65b499b91cf3014ed434197604646d0a28348",
+   "bytes": 958868,
+   "pages": 30,
+   "text": "STUDENT’S NAME:  TEACHER’S NAME:  HIGHER  SCHOOL  CERTIFICATE  EXAMINATION  Mathematics Extension 2  Assessment Task 4  Trial Examination  Examiners~ G. Huxley, G.Rawson, P. Biczo  General  Instructions   •   Reading time – 5 minutes  •   Working time – 3 hours  •   Write using black pen  •   Board-approved calculators may be used  •   A reference sheet is provided.  •   In Questions 11–16, show relevant mathematical reasoning and/or calculations  •   This test paper must   NOT   be removed from the examination  Total marks:  100  Section I – 10 marks (pages 2–4)  •   Attempt Questions 1–10  •   Allow about 20 minutes for this section  Section II – 90 marks (pages 5–14)  •   Attempt Questions 11–16  •   Allow about 1 hour 40 minutes for this section  2018",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:11.416Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "43dcfd36959fe3c3f998799b95a3db820ffedb460d6a21b04f3d414d920d8afb",
+   "bytes": 3087383,
+   "pages": 27,
+   "text": "STUDENT’S NAME: TEACHER’S NAME: HIGHER SCHOOL CERTIFICATE  EXAMINATION  Mathematics Extension 2 Assessment Task 4 Trial Examination  Examiners~ G. Huxley, G. Rawson General Instructions   •   Reading time – 5 minutes •   Working time – 3 hours •   Write using black pen •   Board-approved calculators may be used •   A reference sheet is provided. •   In Questions 11–16, show relevant mathematical reasoning and/or calculations •   This test paper must   NOT   be removed from the examination  Total marks: 100 Section I – 10 marks (pages 2–4)  •   Attempt Questions 1–10 •   Allow about 20 minutes for this section  Section II – 90 marks (pages 5–13)  •   Attempt Questions 11–16 •   Allow about 2 hour 40 minutes for this section  \u0004\u0002\u0003\u0005\u0001  +85/6721(\u0003 $*5,&8/785$/\u0003 +,*+\u00036&+22/",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:13.793Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "5d313125a2c720f3c05a31b3311484f976f00b4e98bd9a6057647796ec0b35ec",
+   "bytes": 1484312,
+   "pages": 46,
+   "text": "S TUDENT ’ S   N AME :  T EACHER ’ S   N AME :  HURLSTONE AGRICULTURAL HIGH SCHOOL  2020   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics -Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided at the back of this paper  •   In Questions in Section II, show all relevant mathematical reasoning and/or calculations  Total marks: 100  Section I – 10 marks   (pages 2 – 5)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 6 – 12)  •   Attempt Questions 11 – 16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:15.928Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "11554fb71daa7386f6b81d0f16018072c71bc64ca2053fa30aad1a089e5637c1",
+   "bytes": 3443892,
+   "pages": 35,
+   "text": "- 1 - STUDENT’S NAME:  TEACHER’S NAME:  2022   HURLSTONE AGRICULTURAL HIGH SCHOOL HIGHER SCHOOL CERTIFICATE ASSESSMENT TASK 4 Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using a black or blue pen  •   NESA approved calculators may be used  •   A reference sheet is provided in the Section I booklet  •   For questions in Section II, show all relevant mathematical reasoning and/or calculations  •   This examination paper is not to be removed from the examination centre  Total marks: 100 Section I – 10 marks   (pages 2 – 5)  •   Attempt Questions 1 – 10. The multiple-choice answer sheet has been provided  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 6 – 11)  •   Attempt Questions 11 – 16, write your solutions in the spaces provided.  •   There are 6 separate question/answer booklets. Extra working pages are available if required.  •   Allow about 2 hours and 45 minutes for this section.  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2022 HSC Mathematics Advanced Examination.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:18.367Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Hurlstone%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "669bfefb760fcfec98463fff78158cb185f2dd82307989c24c35316b5b32dd80",
+   "bytes": 2024151,
+   "pages": 38,
+   "text": "- 1 -  STUDENT’S NAME:  TEACHER’S NAME:  2026  HURLSTONE AGRICULTURAL HIGH SCHOOL  HIGHER SCHOOL CERTIFICATE ASSESSMENT TASK 4  TRIAL EXAMINATION  Mathematics Extension 2  General Instructions   •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using a black or blue pen.  •   NESA approved calculators may be used.  •   A reference sheet is provided at the end of this question booklet.  •   For questions in Section II, show all relevant mathematical reasoning and/or calculations.  •   This examination paper is not to be removed from the examination centre.  Total marks: 100  Section I – 10 marks   (pages 2 to 5)  •   Attempt Questions 1 – 10. The multiple-choice answer sheet has been provided at the end of this question booklet.  •   Allow about 15 minutes for this section.  Section II – 90 marks   (pages 6 to 13)  •   Attempt Questions 11 – 16, write your solutions in the answer booklets provided. Extra working pages are available if required.  •   Allow about 2 hours and 45 minutes for this section.  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2026 HSC Mathematics Extension 2 Examination.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:20.276Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Hurlstone%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/International%20Grammar%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f36a164730b9b0928e0416d029ec96f5c99606196c5891b772626ee2a14ce429",
+   "bytes": 709658,
+   "pages": 31,
+   "text": "Year 12 Mathematics Extension 2 HSC Trial Examination 2014 General Instructions  x   Reading time   í   5 minutes  x   Working time   í   3 hours  x   Write using black or blue pen. Black pen is preferred.  x   Board-approved calculators may be used  x   A table of standard integrals is provided on the back page of this paper  x   In questions 11 – 16, show all relevant reasoning and/or calculations  .  Total marks   í   100  10 marks  x   Attempt Questions 1 í 10  x   Allow about 15 minutes for this section  90 marks  x   Attempt Questions 11-16  x   Allow about 2 hours and 45 minutes for this section  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I Section II",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:29.765Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/International%20Grammar%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/International%20Grammar%202015%20w.%20sol": {
+   "state": "verified",
+   "sha256": "4b44ec504c35a610883a798eaf80b64111527be3d9d55e55e65391f046fc3c1e",
+   "bytes": 545538,
+   "pages": 39,
+   "text": "Year 12 Mathematics Extension 2 HSC Trial Examination 2015 General Instructions     Reading time   −   5 minutes     Working time   −   3 hours     Write using black or blue pen. Black pen is preferred.     Board-approved calculators may be used     A table of standard integrals is provided on the back page of this paper     In questions 11 – 16, show all relevant reasoning and/or calculations  .  Total marks   −   100  10 marks     Attempt Questions 1 − 10     Allow about 15 minutes for this section  90 marks     Attempt Questions 11-16     Allow about 2 hours and 45 minutes for this section  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section   I Section   II",
+   "transport": "thsc-fragments",
+   "at": "2026-12-09T04:43:31.676Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/International%20Grammar%202015%20w.%20sol"
   }
  },
  "releaseRefresh": {
