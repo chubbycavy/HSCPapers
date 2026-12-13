@@ -22033,9 +22033,14 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Moriah%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "0b5b153ec7761b1c45d71bc4ce93b45233be81404d12b177bf90383544695862",
+   "bytes": 1620630,
+   "pages": 30,
+   "text": "Moriah College  General  Instructions  Total marks:  100  2023   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  •   Reading time - 10 minutes  •   Working time - 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I - 10 marks (pages 2-6)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II - 90 marks (pages 7-17)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Moriah%202023%20w.%20sol",
+   "at": "2026-12-13T08:34:41.939Z"
   },
   "https://thsconline.github.io/s/d/5348/Newcastle%20Grammar%202004%20w.%20sol": {
    "state": "review",
@@ -22078,24 +22083,44 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Newington%202025": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "862264744f16992cf244ddfe5b43b245d6bf7b24ca98ec62280ad6cd8fc89ecb",
+   "bytes": 863272,
+   "pages": 12,
+   "text": "Newington College Mathematics Extension 2 Trial Examination 2025  1  Teacher   TNK   VMA  Mathematics Extension 2 Trial Examination 2025  General Instructions   •   Reading time: 10 minutes  •   Working time: 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  •   Write your student number on the front of each exam writing booklet.  Total marks:  100  Section I - 10 marks  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section Section II - 90 marks  •   Attempt Questions 11–16  •   Allow about 2 hour and 45 minutes for this section  Name: _____________________________ Student number:  lOMoARcPSD|35984220",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Newington%202025",
+   "at": "2026-12-13T08:34:53.658Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202013%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "b837ce7fc35826a40f3d937f01c0e8437e7b7d1f1c6482cac7867ca10f102fa2",
+   "bytes": 399955,
+   "pages": 21,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202013%20w.%20sol",
+   "at": "2026-12-13T08:34:55.514Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "b50a2e0353c8cf64ad3a1b8a3fd8deadf145aa289861c688985e3c72f701a275",
+   "bytes": 371316,
+   "pages": 48,
+   "text": "1  2014 HSC Trial E X A M I N AT I O N  Mathematics Extension 2 General Instructions     Reading time – 5 minutes   Total Marks   –   100     Working time – 3 hours   Section I   Questions 1 – 10   10 marks     Write using blue or black pen   Allow about 15 minutes for this section     Board-approved Calculators may   Section II   Questions 11 – 16   90 marks  be used   Allow about 2 hour and 45 minutes for     A table of standard integrals is   this section provided     In Questions 11 – 16 show relevant mathematical reasoning and/or calculations  Student Number  Class (Please circle) M1   M2",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202014%20w.%20sol",
+   "at": "2026-12-13T08:34:57.544Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202015%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "01d57d0ecb0df173ccb567633154a217c869de3ccc90b9c2d118634bb42414ec",
+   "bytes": 935933,
+   "pages": 18,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202015%20w.%20sol",
+   "at": "2026-12-13T08:34:59.934Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202016%20w.%20sol": {
    "state": "review",
@@ -22103,29 +22128,54 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "f99276bb87f5d2fc7b6e443f7109f5c2e9f79a26cc04006124064cca81ca295f",
+   "bytes": 303778,
+   "pages": 24,
+   "text": "MATHEMATICS EXTENSION 2  2017 HSC Course Assessment Task 4 (Trial HSC) Thursday August 3, 2017  General instructions  •   Working time – 3 hours. (plus 5 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the booklets used in the correct order after this   paper,   tie   into   one   bundle   with   the string   provided   and   hand to   examination supervisors.  •   A NESA Reference Sheet is provided.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 13)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED :   . . . . .  Class   (please   ✔ )  ©   12MAT.1 – Mrs Bhamra   ©   12MAT.2 – Mr Lam Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   Total MARKS   10   15   15   15   15   15   15   100",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202017%20w.%20sol",
+   "at": "2026-12-13T08:35:03.106Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "fd56f2b49029506818de09395910edb918f365455af0f52dacf1801da2f23719",
+   "bytes": 1595440,
+   "pages": 18,
+   "text": "MATHEMATICS EXTENSION 2  2018 Trial HSC Examination  Monday, 13 August 2018  General instructions  •   Working time – 3 hours. (plus 5 minutes reading time)  •   Write using blue or black pen. Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt all questions.  •   At the conclusion of the examination, bundle the booklets used in the correct order within this paper and hand to examination supervisors.  SECTION I  •   Mark your answers on the answer grid provided  SECTION II  •   Commence each new question on a new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #: ..........................................................   # BOOKLETS USED: ................................  Class: (please    )  Marker’s use only  QUESTION   1-10   11   12   13   14   15   16   Total   %  MARKS   10   15   15   15   15   15   15   100     12MAT1- Mr Sekaran      12MAT2- Mrs Bhamra",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202018%20w.%20sol",
+   "at": "2026-12-13T08:35:05.354Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "62371251efe05082e68dfd3beaa4bcaff5efd2932449c8ed977a71fe5243865e",
+   "bytes": 336240,
+   "pages": 28,
+   "text": "MATHEMATICS EXTENSION 2  2024 Year 12 Course Assessment Task 4 (Trial Examination) Monday, 19 August 2024  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the   booklets   used   in   the   correct   order within this paper and hand to examination supervisors.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 13)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho   ©   12MXX.3 – Mr Lam Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   16   14   16   16   15   13   100",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202024%20w.%20sol",
+   "at": "2026-12-13T08:35:06.817Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "ced12920d9e8b02dc4b41d806071098a8c6ab01ccfcecf151b366bf585b5c4c7",
+   "bytes": 407128,
+   "pages": 46,
+   "text": "MATHEMATICS EXTENSION 2  2025 Year 12 Course Assessment Task 4 (Trial Examination) Friday, 1 August 2025  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the   booklets   used   in   the   correct   order within this paper and hand to examination supervisors.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 17)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   17   15   14   14   16   14   100",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202025%20w.%20sol",
+   "at": "2026-12-13T08:35:08.740Z"
   },
   "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "69a2c4bb3466718fd350d9bf8d2f62676821423e9ddde37280d17ba7999e08d4",
+   "bytes": 336471,
+   "pages": 39,
+   "text": "MATHEMATICS EXTENSION 2  2026 Year 12 Course Assessment Task 4 (Trial Examination) Friday, 31 July 2026  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  SECTION I  •   Attempt Questions 1- 10  •   Allow about 15 minutes for this section  SECTION II  •   Attempt Questions 11 - 16  •   Allow about 2 hour and 45 minutes for this section  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   15   15   17   14   16   13   100",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202026%20w.%20sol",
+   "at": "2026-12-13T08:35:10.586Z"
   },
   "https://thsconline.github.io/s/d/5348/North%20Sydney%20Boys%202002%20w.%20sol": {
    "state": "review",
@@ -155236,6 +155286,106 @@
    "transport": "thsc-fragments",
    "at": "2026-12-12T10:37:52.565Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Masada%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Moriah%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0b5b153ec7761b1c45d71bc4ce93b45233be81404d12b177bf90383544695862",
+   "bytes": 1620630,
+   "pages": 30,
+   "text": "Moriah College  General  Instructions  Total marks:  100  2023   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  •   Reading time - 10 minutes  •   Working time - 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I - 10 marks (pages 2-6)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II - 90 marks (pages 7-17)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:34:41.939Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Moriah%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Newington%202025": {
+   "state": "verified",
+   "sha256": "862264744f16992cf244ddfe5b43b245d6bf7b24ca98ec62280ad6cd8fc89ecb",
+   "bytes": 863272,
+   "pages": 12,
+   "text": "Newington College Mathematics Extension 2 Trial Examination 2025  1  Teacher   TNK   VMA  Mathematics Extension 2 Trial Examination 2025  General Instructions   •   Reading time: 10 minutes  •   Working time: 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  •   Write your student number on the front of each exam writing booklet.  Total marks:  100  Section I - 10 marks  •   Attempt Questions 1–10  •   Allow about 15 minutes for this section Section II - 90 marks  •   Attempt Questions 11–16  •   Allow about 2 hour and 45 minutes for this section  Name: _____________________________ Student number:  lOMoARcPSD|35984220",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:34:53.658Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Newington%202025"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202013%20w.%20sol": {
+   "state": "verified",
+   "sha256": "b837ce7fc35826a40f3d937f01c0e8437e7b7d1f1c6482cac7867ca10f102fa2",
+   "bytes": 399955,
+   "pages": 21,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:34:55.514Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202013%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "b50a2e0353c8cf64ad3a1b8a3fd8deadf145aa289861c688985e3c72f701a275",
+   "bytes": 371316,
+   "pages": 48,
+   "text": "1  2014 HSC Trial E X A M I N AT I O N  Mathematics Extension 2 General Instructions     Reading time – 5 minutes   Total Marks   –   100     Working time – 3 hours   Section I   Questions 1 – 10   10 marks     Write using blue or black pen   Allow about 15 minutes for this section     Board-approved Calculators may   Section II   Questions 11 – 16   90 marks  be used   Allow about 2 hour and 45 minutes for     A table of standard integrals is   this section provided     In Questions 11 – 16 show relevant mathematical reasoning and/or calculations  Student Number  Class (Please circle) M1   M2",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:34:57.544Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202015%20w.%20sol": {
+   "state": "verified",
+   "sha256": "01d57d0ecb0df173ccb567633154a217c869de3ccc90b9c2d118634bb42414ec",
+   "bytes": 935933,
+   "pages": 18,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:34:59.934Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202015%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f99276bb87f5d2fc7b6e443f7109f5c2e9f79a26cc04006124064cca81ca295f",
+   "bytes": 303778,
+   "pages": 24,
+   "text": "MATHEMATICS EXTENSION 2  2017 HSC Course Assessment Task 4 (Trial HSC) Thursday August 3, 2017  General instructions  •   Working time – 3 hours. (plus 5 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the booklets used in the correct order after this   paper,   tie   into   one   bundle   with   the string   provided   and   hand to   examination supervisors.  •   A NESA Reference Sheet is provided.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 13)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED :   . . . . .  Class   (please   ✔ )  ©   12MAT.1 – Mrs Bhamra   ©   12MAT.2 – Mr Lam Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   Total MARKS   10   15   15   15   15   15   15   100",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:35:03.106Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "fd56f2b49029506818de09395910edb918f365455af0f52dacf1801da2f23719",
+   "bytes": 1595440,
+   "pages": 18,
+   "text": "MATHEMATICS EXTENSION 2  2018 Trial HSC Examination  Monday, 13 August 2018  General instructions  •   Working time – 3 hours. (plus 5 minutes reading time)  •   Write using blue or black pen. Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt all questions.  •   At the conclusion of the examination, bundle the booklets used in the correct order within this paper and hand to examination supervisors.  SECTION I  •   Mark your answers on the answer grid provided  SECTION II  •   Commence each new question on a new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #: ..........................................................   # BOOKLETS USED: ................................  Class: (please    )  Marker’s use only  QUESTION   1-10   11   12   13   14   15   16   Total   %  MARKS   10   15   15   15   15   15   15   100     12MAT1- Mr Sekaran      12MAT2- Mrs Bhamra",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:35:05.354Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "62371251efe05082e68dfd3beaa4bcaff5efd2932449c8ed977a71fe5243865e",
+   "bytes": 336240,
+   "pages": 28,
+   "text": "MATHEMATICS EXTENSION 2  2024 Year 12 Course Assessment Task 4 (Trial Examination) Monday, 19 August 2024  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the   booklets   used   in   the   correct   order within this paper and hand to examination supervisors.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 13)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho   ©   12MXX.3 – Mr Lam Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   16   14   16   16   15   13   100",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:35:06.817Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "ced12920d9e8b02dc4b41d806071098a8c6ab01ccfcecf151b366bf585b5c4c7",
+   "bytes": 407128,
+   "pages": 46,
+   "text": "MATHEMATICS EXTENSION 2  2025 Year 12 Course Assessment Task 4 (Trial Examination) Friday, 1 August 2025  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   At the conclusion of the examination, bundle the   booklets   used   in   the   correct   order within this paper and hand to examination supervisors.  SECTION I  •   Mark   your   answers   on   the   answer   grid provided (on page 17)  SECTION II  •   Commence   each   new   question   on   a   new booklet. Write on both sides of the paper.  •   All necessary working should be shown in every question. Marks may be deducted for illegible or incomplete working.  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   17   15   14   14   16   14   100",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:35:08.740Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Normanhurst%20Boys%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "69a2c4bb3466718fd350d9bf8d2f62676821423e9ddde37280d17ba7999e08d4",
+   "bytes": 336471,
+   "pages": 39,
+   "text": "MATHEMATICS EXTENSION 2  2026 Year 12 Course Assessment Task 4 (Trial Examination) Friday, 31 July 2026  General instructions  •   Working time – 3 hours. (plus 10 minutes reading time)  •   Write   using   blue   or   black   pen.   Where diagrams are to be sketched, these may be done in pencil.  •   NESA approved calculators may be used.  •   Attempt   all   questions.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  SECTION I  •   Attempt Questions 1- 10  •   Allow about 15 minutes for this section  SECTION II  •   Attempt Questions 11 - 16  •   Allow about 2 hour and 45 minutes for this section  NESA STUDENT #:   . . . . . . . . . . . . . . . . . . . . . . . . . .   # BOOKLETS USED : . . . . .  Class   (please   ✔ )  ©   12MXX.1 – Ms Ham   ©   12MXX.2 – Mr Ho Marker’s use only.  QUESTION   1-10   11   12   13   14   15   16   % MARKS   10   15   15   17   14   16   13   100",
+   "transport": "thsc-fragments",
+   "at": "2026-12-13T08:35:10.586Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Normanhurst%20Boys%202026%20w.%20sol"
   }
  },
  "releaseRefresh": {
