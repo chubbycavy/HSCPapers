@@ -22403,9 +22403,14 @@
    "at": "2026-12-14T09:05:22.611Z"
   },
   "https://thsconline.github.io/s/d/5348/Penrith%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "2f784b6ecdda0bd7451b071d895f8c4f17ae4003b36b06f98ab84fe8bfbf655f",
+   "bytes": 9212241,
+   "pages": 36,
+   "text": "–   0   –  Penrith Selective High School  2026   HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  M athematics   Extension 2  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   Reference sheets are provided with this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I   –   10 marks   (pages 1 – 4)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II   –   90 marks   (pages 5 – 11)  • Attempt Questions 11– 16  • Allow about   2 hours and 45 minutes for this section  Multiple Choice   Q11   Q12   Q13   Q14   Q15   Q16   TOTAL Complex Numbers  1 /1 a, d /6 a /4 a /3 c /5   /19  Vectors   7, 9, 10 /3 b /3 c /5 c /3 b /8   /22  Proof   2, 4 /2 e /3 b, d /6 c /4 c /6   /21  Calculus   3, 6 /2 c /3 e /3 a /3 a /3 a /5   /19  Mechanics   5, 8 /2 b, d /6 b /7 b /4   /19  TOTAL   /10   /15   /15   /15   /15   /15   /15   /100  %  This paper MUST NOT be removed from the examination room",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Penrith%202026%20w.%20sol",
+   "at": "2026-12-15T15:06:04.062Z"
   },
   "https://thsconline.github.io/s/d/5348/PHCS%202016%20w.%20sol": {
    "state": "review",
@@ -22443,9 +22448,14 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Presbyterian%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "d34641053f5b7f3bd2ea3ca88cf2f4b8bf858e3d651bd25ab37f172b4954ec37",
+   "bytes": 777986,
+   "pages": 41,
+   "text": "Page 1 PLC Sydney Extension 2 Mathematics Trial HSC 2014  Student’s name   Student’s number   Teacher’s name  _________________________________   _______________   _____________________________  2014 TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  General Instructions     Reading time - 5 minutes     Working time - 3 hours     Write using blue or black pen Black is preferred     Board-approved calculators may be used     A table of standard integrals is provided at the back of this paper     All necessary working should be shown in every question  Total Marks   –   100 Section I: Pages 3-6 10 marks     Attempt questions 1-10, using the answer sheet on page 19.     Allow about 15 minutes for this section  Section II: Pages 7-16 90 marks     Attempt questions 11-16, using the booklets provided.     Allow about 2 hours 45 minutes for this section  Multiple Choice   11   12   13   14   15   16   Total  %",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Presbyterian%202014%20w.%20sol",
+   "at": "2026-12-15T15:06:15.659Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%201986": {
    "state": "review",
@@ -22483,9 +22493,14 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "cf7f8eb65ae3a4297dd59deee931620aa51842fad9489efb2ae4ea94df58cc8a",
+   "bytes": 1044521,
+   "pages": 25,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Pymble%202014%20w.%20sol",
+   "at": "2026-12-15T15:06:26.698Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%202016%20w.%20sol": {
    "state": "review",
@@ -22493,19 +22508,34 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%202022": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "73a4b77de5ba41aab93a9ab2b7fd561633babb2e535232d54c1b80c028ca397e",
+   "bytes": 418168,
+   "pages": 13,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2022  General  Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided with the Answer Booklet  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1 – 10 marks   (pages 1-4)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 5-11)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ……………………………  Teacher: …………………………",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Pymble%202022",
+   "at": "2026-12-15T15:06:29.972Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "b783f41f51f9feb0a43079dcf541baae9182f06d349ad50a469e77875f3ecd80",
+   "bytes": 2996824,
+   "pages": 42,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2024  General  Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1 – 10 marks   (pages 1-4)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 5-12)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ………………………………  Student  Number  Teacher: ……………………………  lOMoARcPSD|35984220",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Pymble%202024%20w.%20sol",
+   "at": "2026-12-15T15:06:32.090Z"
   },
   "https://thsconline.github.io/s/d/5348/Pymble%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "98a5c09ddbaea415cc03f7c8be93faa4a650d620308b4f345cf272cb749dcad7",
+   "bytes": 10041337,
+   "pages": 50,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2025  General  Instructions  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1   –   10 marks   (pages 1-5)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II   –   90 marks   (pages 7-13)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ………………………………  Student  Number  Teacher: ……………………………",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Pymble%202025%20w.%20sol",
+   "at": "2026-12-15T15:06:34.879Z"
   },
   "https://thsconline.github.io/s/d/5348/Ravenswood%201999%20w.%20sol": {
    "state": "review",
@@ -155626,6 +155656,66 @@
    "transport": "thsc-fragments",
    "at": "2026-12-14T09:05:22.611Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Penrith%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Penrith%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2f784b6ecdda0bd7451b071d895f8c4f17ae4003b36b06f98ab84fe8bfbf655f",
+   "bytes": 9212241,
+   "pages": 36,
+   "text": "–   0   –  Penrith Selective High School  2026   HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  M athematics   Extension 2  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   Reference sheets are provided with this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I   –   10 marks   (pages 1 – 4)  •   Attempt Questions 1 – 10  •   Allow about 15 minutes for this section  Section II   –   90 marks   (pages 5 – 11)  • Attempt Questions 11– 16  • Allow about   2 hours and 45 minutes for this section  Multiple Choice   Q11   Q12   Q13   Q14   Q15   Q16   TOTAL Complex Numbers  1 /1 a, d /6 a /4 a /3 c /5   /19  Vectors   7, 9, 10 /3 b /3 c /5 c /3 b /8   /22  Proof   2, 4 /2 e /3 b, d /6 c /4 c /6   /21  Calculus   3, 6 /2 c /3 e /3 a /3 a /3 a /5   /19  Mechanics   5, 8 /2 b, d /6 b /7 b /4   /19  TOTAL   /10   /15   /15   /15   /15   /15   /15   /100  %  This paper MUST NOT be removed from the examination room",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:04.062Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Penrith%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Presbyterian%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "d34641053f5b7f3bd2ea3ca88cf2f4b8bf858e3d651bd25ab37f172b4954ec37",
+   "bytes": 777986,
+   "pages": 41,
+   "text": "Page 1 PLC Sydney Extension 2 Mathematics Trial HSC 2014  Student’s name   Student’s number   Teacher’s name  _________________________________   _______________   _____________________________  2014 TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  General Instructions     Reading time - 5 minutes     Working time - 3 hours     Write using blue or black pen Black is preferred     Board-approved calculators may be used     A table of standard integrals is provided at the back of this paper     All necessary working should be shown in every question  Total Marks   –   100 Section I: Pages 3-6 10 marks     Attempt questions 1-10, using the answer sheet on page 19.     Allow about 15 minutes for this section  Section II: Pages 7-16 90 marks     Attempt questions 11-16, using the booklets provided.     Allow about 2 hours 45 minutes for this section  Multiple Choice   11   12   13   14   15   16   Total  %",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:15.659Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Presbyterian%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Pymble%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "cf7f8eb65ae3a4297dd59deee931620aa51842fad9489efb2ae4ea94df58cc8a",
+   "bytes": 1044521,
+   "pages": 25,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:26.698Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Pymble%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Pymble%202022": {
+   "state": "verified",
+   "sha256": "73a4b77de5ba41aab93a9ab2b7fd561633babb2e535232d54c1b80c028ca397e",
+   "bytes": 418168,
+   "pages": 13,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2022  General  Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided with the Answer Booklet  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1 – 10 marks   (pages 1-4)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 5-11)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ……………………………  Teacher: …………………………",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:29.972Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Pymble%202022"
+  },
+  "https://www.thsconline.net/s/v/5348/Pymble%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "b783f41f51f9feb0a43079dcf541baae9182f06d349ad50a469e77875f3ecd80",
+   "bytes": 2996824,
+   "pages": 42,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2024  General  Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1 – 10 marks   (pages 1-4)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 5-12)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ………………………………  Student  Number  Teacher: ……………………………  lOMoARcPSD|35984220",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:32.090Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Pymble%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Pymble%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "98a5c09ddbaea415cc03f7c8be93faa4a650d620308b4f345cf272cb749dcad7",
+   "bytes": 10041337,
+   "pages": 50,
+   "text": "Mathematics Extension 2  HSC Trial Examination  Term 3 2025  General  Instructions  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical  reasoning or calculations  Total marks  100  Section 1   –   10 marks   (pages 1-5)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II   –   90 marks   (pages 7-13)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  •   Answer each question in the appropriate space in the Answer Booklet. Extra writing pages are included at the end of each question.  Name: ………………………………  Student  Number  Teacher: ……………………………",
+   "transport": "thsc-fragments",
+   "at": "2026-12-15T15:06:34.879Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Pymble%202025%20w.%20sol"
   }
  },
  "releaseRefresh": {
