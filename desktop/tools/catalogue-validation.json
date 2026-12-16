@@ -22593,9 +22593,14 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Riverview%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "842ec070f9501f04462535b1f0d0804b9324e2604a75a8dc7d2394117c3c42e9",
+   "bytes": 2079131,
+   "pages": 35,
+   "text": "Student Name :________________________   Teacher Name : ______________________  Sain t Ignatius’ College , Riverview  Mathematics Assessment Task  2025  Year 12  Extension 2 Mathematics  Task 4  Trial Higher School Certificate Examination  Date: 27 th   August 2025, 1:00 pm  General Instructions:  •   Reading time:   10 mins  •   Time Allowed:   3 hours  •   Write using blue or black pen only  •   Board approved calculators may be used  •   Attempt all questions in the space provided on the paper  •   Write   your name   and your teachers initial  on the cover of each booklet  •   Marks may not be awarded for missing or carelessly arranged working  •   A reference sheet is provided as a separate booklet.  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Teachers:  •   Mr R Maxwell   REM  •   Mr D Reidy   DPR  Section 1   10 Marks  Multiple Choice  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section 2   90 Marks  Extended Response  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  Total   100 Marks",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Riverview%202025%20w.%20sol",
+   "at": "2026-12-16T09:17:13.564Z"
   },
   "https://thsconline.github.io/s/d/5348/Roseville%202015%20w.%20sol": {
    "state": "review",
@@ -155716,6 +155721,16 @@
    "transport": "thsc-fragments",
    "at": "2026-12-15T15:06:34.879Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Pymble%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Riverview%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "842ec070f9501f04462535b1f0d0804b9324e2604a75a8dc7d2394117c3c42e9",
+   "bytes": 2079131,
+   "pages": 35,
+   "text": "Student Name :________________________   Teacher Name : ______________________  Sain t Ignatius’ College , Riverview  Mathematics Assessment Task  2025  Year 12  Extension 2 Mathematics  Task 4  Trial Higher School Certificate Examination  Date: 27 th   August 2025, 1:00 pm  General Instructions:  •   Reading time:   10 mins  •   Time Allowed:   3 hours  •   Write using blue or black pen only  •   Board approved calculators may be used  •   Attempt all questions in the space provided on the paper  •   Write   your name   and your teachers initial  on the cover of each booklet  •   Marks may not be awarded for missing or carelessly arranged working  •   A reference sheet is provided as a separate booklet.  •   For questions in Section II, show relevant mathematical reasoning and/ or calculations  Teachers:  •   Mr R Maxwell   REM  •   Mr D Reidy   DPR  Section 1   10 Marks  Multiple Choice  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section 2   90 Marks  Extended Response  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  Total   100 Marks",
+   "transport": "thsc-fragments",
+   "at": "2026-12-16T09:17:13.564Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Riverview%202025%20w.%20sol"
   }
  },
  "releaseRefresh": {
