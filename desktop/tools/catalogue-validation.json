@@ -22688,9 +22688,14 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Scots%202021": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "8b2ab55adb5365f68af0f59ebe34c71626cf2af070a5ebae6768f7a5a70dd454",
+   "bytes": 1620669,
+   "pages": 11,
+   "text": "Number: ____________________  Teacher:____________________  The Scots College  HSC Year 12 Assessment Task 4  Mathematics Extension 2 TRIAL EXAMINATION  General Instructions Total marks: 100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this document  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I – 10 marks   (pages 3-6)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 7-11)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  2021",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Scots%202021",
+   "at": "2026-12-17T01:20:16.953Z"
   },
   "https://thsconline.github.io/s/d/5348/Shore%201986": {
    "state": "review",
@@ -22728,44 +22733,84 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/Shore%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "95dcd82585d1ec7143eac12e6e2f2e382779d09d948d36137a18caf4d36da45d",
+   "bytes": 1780465,
+   "pages": 25,
+   "text": "-1-  Year 12  Mathematics Extension 2  HSC Trial Examination  2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black or blue pen  •   Draw diagrams using pencil  •   Board approved calculators may be used  •   Answer Questions 1 - 10 on the Multiple Choice answer sheet provided  •   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  •   Start each of Questions 11 – 16 in a new writing booklet  •   Write your examination number on the front cover of each booklet to be handed in  •   A NESA reference sheet is provided.  •   If you do not attempt a question, submit a blank booklet marked with your examination number and “N/A”  Total marks – 100  Pages 2 - 5  10 marks  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section  Pages 6 - 14  90 marks  •   Attempt Questions 11 – 16  •   Allow about 2 hours 45 minutes for this section.  Note:   Any time you have remaining should be spent revising your answers.  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I  Section II  Exam Number:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Shore%202022%20w.%20sol",
+   "at": "2026-12-17T01:20:28.392Z"
   },
   "https://thsconline.github.io/s/d/5348/Shore%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "81b97118ba787b4b53ac8ea240f6c9e3c99038937718d55826fdc8ba6eb7fa5e",
+   "bytes": 724417,
+   "pages": 50,
+   "text": "Examination Number:  2023   YEAR 12 ASSESSMENT TASK 4  Mathematics Extension 2  General Instructions    Reading Time - 10 minutes  Working time - 3 hours  Write using black pen  Calculators approved by NESA may be used  A reference sheet is provided at the back of this paper  For Questions in Section 2, show relevant mathematical reasoning and/or calculations Total marks 100   Section I - 10 marks (pages 1 - 6)  Attempt Questions 1 - 10  Allow about 15 minutes for this section Section II - 90 marks (pages 7 - 13 )  Attempt Questions 11 - 16  Allow about 2 hours 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Shore%202023%20w.%20sol",
+   "at": "2026-12-17T01:20:30.111Z"
   },
   "https://thsconline.github.io/s/d/5348/Shore%202024": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "9e5e8c6de5f6e9dd81fcd30e35151b13f6aa7e44f3b48d82f2e0a5c9ff586214",
+   "bytes": 1303967,
+   "pages": 14,
+   "text": "-1-  Year 12 Mathematics Extension 2 HSC Trial Examination  \u0015\u0013\u0015\u0017  G General l Instructions  x   Reading time – 10 minutes  x   Working time – 3 hours  x   Write using black or blue pen  x   Draw diagrams using pencil  x   Board approved calculators may be used  x   Answer Questions 1 - 10 on the Multiple Choice answer sheet provided  x   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  x   Start each of Questions 11 – 16 in a new writing booklet  x   Write your examination number on the front cover of each booklet to be handed in  x   A NESA reference sheet is provided.  x   If you do not attempt a question, submit a blank booklet marked with your examination number and “N/A”  Total marks – 100  Pages 2 - 5  10 marks  x   Attempt Questions 1 - 10  x   Allow about 15 minutes for this section Pages 6 - 14  90 marks  x   Attempt Questions 11 – 16  x   Allow about 2 hours 45 minutes for this section.  Note:   Any time you have remaining should be spent revising your answers.  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I  P Section II  Exam Number:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Shore%202024",
+   "at": "2026-12-17T01:20:32.443Z"
   },
   "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "1c4a5cdd69c298359dd5c740e5efe6c4a23937cf35a3969ad5714c65db00ec9d",
+   "bytes": 3093035,
+   "pages": 21,
+   "text": "Section I  5 marks  Attempt Questions 1-5  Allow about 5 minutes for this section  Use the multiple choice answer sheet for questions 1-5  ___________________________________________________________________________  1.   Which of the following points lies on the line described by the vector equation  𝑟  ∼   = ( 1 2 −1 ) + 𝜆 ( −2 3 1 )  (A)   (  −3 9 1 )  (B)   (  −3 −8 −3 )  (C)   (  3 −1 −2 )  (D)   (  3 −5 2 )  2.   If the vectors   𝑢  ∼   = 𝜆𝑖  ∼   + 𝜆𝑗  ∼  + 2𝑘  ∼   and   𝑣  ∼   = 𝜆 𝑖  ∼   − 2𝑗  ∼  − 4𝑘  ∼   are perpendicular, then:  (A)   𝜆 = −2 𝑜𝑟 𝜆 = 4  (B)   𝜆 = −2 𝑜𝑟 𝜆 = −4  (C)   𝜆 = 2 𝑜𝑟 𝜆 = −4  (D)   𝜆 = 2 𝑜𝑟 𝜆 = 4",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202021%20w.%20sol",
+   "at": "2026-12-17T01:20:34.448Z"
   },
   "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "3c7094cfdd5fd166b3274f2fe5d424c94a8a6c30e2d62c6580b7477a7076c6a0",
+   "bytes": 3084913,
+   "pages": 24,
+   "text": "0  STUDENT NAME / BOS NUMBER:_________________________  TEACHER:_________________________  Year 12 2022  HSC Mathematics Extension 2  Assessment Task 4  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes   Total Marks   –   100  •   Working time –   3   hours   Section I   Questions 1 – 10   10 marks  •   Write using blue or black pen   Allow about 15 minutes for this section  •   NESA-approved Calculators may   Section II   Questions 11 – 16   90 marks  be used   Allow about 2 hour and 45 minutes for  •   A reference sheet is provided.   this section  •   In Questions 11 – 16 show  relevant mathematical reasoning  and/or calculations  This paper MUST NOT be removed from the exam room  I undertake this assessment with the knowledge that I am not hindered or impaired by illness/misadventure.  Signature: ____________________________",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202022%20w.%20sol",
+   "at": "2026-12-17T01:20:36.609Z"
   },
   "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "00bc6b474cf5b8d7964c74fab119676d16eac4e302ccbbb2110304bfcf8d4b96",
+   "bytes": 8445824,
+   "pages": 43,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for questions 1-10  ___________________________________________________________________________  1.   The point   ( − 1,   𝑎𝑎 )   lies on the line described by the vector equation  𝑟𝑟 ∼   =   �   2  − 2 �   +   𝜆𝜆 � − 3 4   �  Which of the following is the correct value for   a ?  (A)   −  2 3  (B)   2 3  (C)   5 4  (D)   2  2.   The vectors   𝑢𝑢 ∼   = 3 𝑖𝑖 ∼  −   4 𝑗𝑗 ∼  +   𝑘𝑘 ∼   and   𝑣𝑣 ∼   = 2 𝑖𝑖 ∼   +   𝑝𝑝𝑗𝑗 ∼ −   3 𝑘𝑘 ∼   are perpendicular.  What is the value of   p ?  (A)   – 1  (B)   −  3 4  (C)   3 4  (D)   1",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202023%20w.%20sol",
+   "at": "2026-12-17T01:20:38.571Z"
   },
   "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "2076809f7c8fa0bcc9f37ad6cd5ef7c6368ed1987c9f38d37f21a783a35c16dc",
+   "bytes": 8100547,
+   "pages": 48,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for Questions 1-10  ___________________________________________________________________________  1.   A particle is moving in Simple Harmonic Motion in a straight line. In one minute of  its motion it completes 15 oscillations and travels 120 metres. What is the amplitude of the motion?  (A)   2 metres  (B)   4 metres  (C)   8 metres  (D)   16 metres  2.   If   𝑧 =   1+2𝑖 3+4𝑖   , what is the modulus of   𝑧 ?  (A)   √ 13 √7  (B)   √ 13 5  (C)   √ 5 5  (D)   5 √5",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202024%20w.%20sol",
+   "at": "2026-12-17T01:20:40.903Z"
   },
   "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "0c892c6dd59ea21a8510c4e04b31c44da29d868acecce9dbc3604e7bd53e6b11",
+   "bytes": 11190031,
+   "pages": 55,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for questions 1-10  ___________________________________________________________________________  1   Consider the statement:  If an animal can fly, then it is a bird.  Which of the following is the contrapositive of this statement?  A.   If an animal is not a bird, then it cannot fly.  B.   If an animal is a bird, then it can fly.  C.   If an animal can fly, then it is not a bird.  D.   If an animal cannot fly, then it is not a bird.  2   What is the equation of the line which passes through   𝐴(4, 6, 5)   and   𝐵(−2, 3, −1) ?  A.   𝑟  ∼   = ( 4 6  5  ) − 𝜆 ( −2 3  −1  )  B.   𝑟  ∼   = ( 4 6  5  ) − 𝜆 ( 2 9  4  )  C.   𝑟  ∼   = ( 4 6  5  ) + 𝜆 ( 2 9  4  )  D.   𝑟  ∼   = ( 4 6  5  ) + 𝜆 ( −6 −3  −6  )",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202025%20w.%20sol",
+   "at": "2026-12-17T01:20:43.532Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20Catherines%201997%20w.%20sol": {
    "state": "review",
@@ -155731,6 +155776,96 @@
    "transport": "thsc-fragments",
    "at": "2026-12-16T09:17:13.564Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Riverview%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Scots%202021": {
+   "state": "verified",
+   "sha256": "8b2ab55adb5365f68af0f59ebe34c71626cf2af070a5ebae6768f7a5a70dd454",
+   "bytes": 1620669,
+   "pages": 11,
+   "text": "Number: ____________________  Teacher:____________________  The Scots College  HSC Year 12 Assessment Task 4  Mathematics Extension 2 TRIAL EXAMINATION  General Instructions Total marks: 100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this document  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I – 10 marks   (pages 3-6)  •   Attempt Questions 1-10  •   Allow about 15 minutes for this section  Section II – 90 marks   (pages 7-11)  •   Attempt Questions 11-16  •   Allow about 2 hours and 45 minutes for this section  2021",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:16.953Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Scots%202021"
+  },
+  "https://www.thsconline.net/s/v/5348/Shore%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "95dcd82585d1ec7143eac12e6e2f2e382779d09d948d36137a18caf4d36da45d",
+   "bytes": 1780465,
+   "pages": 25,
+   "text": "-1-  Year 12  Mathematics Extension 2  HSC Trial Examination  2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black or blue pen  •   Draw diagrams using pencil  •   Board approved calculators may be used  •   Answer Questions 1 - 10 on the Multiple Choice answer sheet provided  •   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  •   Start each of Questions 11 – 16 in a new writing booklet  •   Write your examination number on the front cover of each booklet to be handed in  •   A NESA reference sheet is provided.  •   If you do not attempt a question, submit a blank booklet marked with your examination number and “N/A”  Total marks – 100  Pages 2 - 5  10 marks  •   Attempt Questions 1 - 10  •   Allow about 15 minutes for this section  Pages 6 - 14  90 marks  •   Attempt Questions 11 – 16  •   Allow about 2 hours 45 minutes for this section.  Note:   Any time you have remaining should be spent revising your answers.  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I  Section II  Exam Number:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:28.392Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Shore%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Shore%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "81b97118ba787b4b53ac8ea240f6c9e3c99038937718d55826fdc8ba6eb7fa5e",
+   "bytes": 724417,
+   "pages": 50,
+   "text": "Examination Number:  2023   YEAR 12 ASSESSMENT TASK 4  Mathematics Extension 2  General Instructions    Reading Time - 10 minutes  Working time - 3 hours  Write using black pen  Calculators approved by NESA may be used  A reference sheet is provided at the back of this paper  For Questions in Section 2, show relevant mathematical reasoning and/or calculations Total marks 100   Section I - 10 marks (pages 1 - 6)  Attempt Questions 1 - 10  Allow about 15 minutes for this section Section II - 90 marks (pages 7 - 13 )  Attempt Questions 11 - 16  Allow about 2 hours 45 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:30.111Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Shore%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Shore%202024": {
+   "state": "verified",
+   "sha256": "9e5e8c6de5f6e9dd81fcd30e35151b13f6aa7e44f3b48d82f2e0a5c9ff586214",
+   "bytes": 1303967,
+   "pages": 14,
+   "text": "-1-  Year 12 Mathematics Extension 2 HSC Trial Examination  \u0015\u0013\u0015\u0017  G General l Instructions  x   Reading time – 10 minutes  x   Working time – 3 hours  x   Write using black or blue pen  x   Draw diagrams using pencil  x   Board approved calculators may be used  x   Answer Questions 1 - 10 on the Multiple Choice answer sheet provided  x   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  x   Start each of Questions 11 – 16 in a new writing booklet  x   Write your examination number on the front cover of each booklet to be handed in  x   A NESA reference sheet is provided.  x   If you do not attempt a question, submit a blank booklet marked with your examination number and “N/A”  Total marks – 100  Pages 2 - 5  10 marks  x   Attempt Questions 1 - 10  x   Allow about 15 minutes for this section Pages 6 - 14  90 marks  x   Attempt Questions 11 – 16  x   Allow about 2 hours 45 minutes for this section.  Note:   Any time you have remaining should be spent revising your answers.  DO NOT REMOVE THIS PAPER FROM THE EXAMINATION ROOM  Section I  P Section II  Exam Number:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:32.443Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Shore%202024"
+  },
+  "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "1c4a5cdd69c298359dd5c740e5efe6c4a23937cf35a3969ad5714c65db00ec9d",
+   "bytes": 3093035,
+   "pages": 21,
+   "text": "Section I  5 marks  Attempt Questions 1-5  Allow about 5 minutes for this section  Use the multiple choice answer sheet for questions 1-5  ___________________________________________________________________________  1.   Which of the following points lies on the line described by the vector equation  𝑟  ∼   = ( 1 2 −1 ) + 𝜆 ( −2 3 1 )  (A)   (  −3 9 1 )  (B)   (  −3 −8 −3 )  (C)   (  3 −1 −2 )  (D)   (  3 −5 2 )  2.   If the vectors   𝑢  ∼   = 𝜆𝑖  ∼   + 𝜆𝑗  ∼  + 2𝑘  ∼   and   𝑣  ∼   = 𝜆 𝑖  ∼   − 2𝑗  ∼  − 4𝑘  ∼   are perpendicular, then:  (A)   𝜆 = −2 𝑜𝑟 𝜆 = 4  (B)   𝜆 = −2 𝑜𝑟 𝜆 = −4  (C)   𝜆 = 2 𝑜𝑟 𝜆 = −4  (D)   𝜆 = 2 𝑜𝑟 𝜆 = 4",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:34.448Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "3c7094cfdd5fd166b3274f2fe5d424c94a8a6c30e2d62c6580b7477a7076c6a0",
+   "bytes": 3084913,
+   "pages": 24,
+   "text": "0  STUDENT NAME / BOS NUMBER:_________________________  TEACHER:_________________________  Year 12 2022  HSC Mathematics Extension 2  Assessment Task 4  Mathematics Extension 2  General Instructions  •   Reading time – 10 minutes   Total Marks   –   100  •   Working time –   3   hours   Section I   Questions 1 – 10   10 marks  •   Write using blue or black pen   Allow about 15 minutes for this section  •   NESA-approved Calculators may   Section II   Questions 11 – 16   90 marks  be used   Allow about 2 hour and 45 minutes for  •   A reference sheet is provided.   this section  •   In Questions 11 – 16 show  relevant mathematical reasoning  and/or calculations  This paper MUST NOT be removed from the exam room  I undertake this assessment with the knowledge that I am not hindered or impaired by illness/misadventure.  Signature: ____________________________",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:36.609Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "00bc6b474cf5b8d7964c74fab119676d16eac4e302ccbbb2110304bfcf8d4b96",
+   "bytes": 8445824,
+   "pages": 43,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for questions 1-10  ___________________________________________________________________________  1.   The point   ( − 1,   𝑎𝑎 )   lies on the line described by the vector equation  𝑟𝑟 ∼   =   �   2  − 2 �   +   𝜆𝜆 � − 3 4   �  Which of the following is the correct value for   a ?  (A)   −  2 3  (B)   2 3  (C)   5 4  (D)   2  2.   The vectors   𝑢𝑢 ∼   = 3 𝑖𝑖 ∼  −   4 𝑗𝑗 ∼  +   𝑘𝑘 ∼   and   𝑣𝑣 ∼   = 2 𝑖𝑖 ∼   +   𝑝𝑝𝑗𝑗 ∼ −   3 𝑘𝑘 ∼   are perpendicular.  What is the value of   p ?  (A)   – 1  (B)   −  3 4  (C)   3 4  (D)   1",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:38.571Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2076809f7c8fa0bcc9f37ad6cd5ef7c6368ed1987c9f38d37f21a783a35c16dc",
+   "bytes": 8100547,
+   "pages": 48,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for Questions 1-10  ___________________________________________________________________________  1.   A particle is moving in Simple Harmonic Motion in a straight line. In one minute of  its motion it completes 15 oscillations and travels 120 metres. What is the amplitude of the motion?  (A)   2 metres  (B)   4 metres  (C)   8 metres  (D)   16 metres  2.   If   𝑧 =   1+2𝑖 3+4𝑖   , what is the modulus of   𝑧 ?  (A)   √ 13 √7  (B)   √ 13 5  (C)   √ 5 5  (D)   5 √5",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:40.903Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/Smiths%20Hill%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0c892c6dd59ea21a8510c4e04b31c44da29d868acecce9dbc3604e7bd53e6b11",
+   "bytes": 11190031,
+   "pages": 55,
+   "text": "Section I  10 marks  Attempt Questions 1-10  Allow about 15 minutes for this section  Use the multiple choice answer sheet for questions 1-10  ___________________________________________________________________________  1   Consider the statement:  If an animal can fly, then it is a bird.  Which of the following is the contrapositive of this statement?  A.   If an animal is not a bird, then it cannot fly.  B.   If an animal is a bird, then it can fly.  C.   If an animal can fly, then it is not a bird.  D.   If an animal cannot fly, then it is not a bird.  2   What is the equation of the line which passes through   𝐴(4, 6, 5)   and   𝐵(−2, 3, −1) ?  A.   𝑟  ∼   = ( 4 6  5  ) − 𝜆 ( −2 3  −1  )  B.   𝑟  ∼   = ( 4 6  5  ) − 𝜆 ( 2 9  4  )  C.   𝑟  ∼   = ( 4 6  5  ) + 𝜆 ( 2 9  4  )  D.   𝑟  ∼   = ( 4 6  5  ) + 𝜆 ( −6 −3  −6  )",
+   "transport": "thsc-fragments",
+   "at": "2026-12-17T01:20:43.532Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202025%20w.%20sol"
   }
  },
  "releaseRefresh": {
