@@ -22908,14 +22908,24 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202013%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "f70fdd94ce1945b757a9ec6b86a2221f0c7c5994e2bfa72cbca2451f260dfa59",
+   "bytes": 1005513,
+   "pages": 41,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202013%20w.%20sol",
+   "at": "2026-12-18T23:22:55.933Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202014%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "107b2fb3bc04bee27bc41cec9de465cb989c3fb0dfe15c6848c898cd345ecb85",
+   "bytes": 722610,
+   "pages": 36,
+   "text": "",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202014%20w.%20sol",
+   "at": "2026-12-18T23:22:58.048Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202015%20w.%20sol": {
    "state": "review",
@@ -22928,54 +22938,104 @@
    "at": "2026-10-11T14:15:26.276Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202017%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "e7aa704083da997ba6286b112580c5980fddfe8554b42e457dd5c8d204c1b1ea",
+   "bytes": 1402567,
+   "pages": 32,
+   "text": "Student Number:   ___________________  St George Girls High School Trial Higher School Certificate Examination 2017  Mathematics Extension 2 General Instructions  x   Reading time – 5 minutes  x   Working time – 3 hours  x   Write using black pen  x   Board-approved calculators may be used  x   A reference sheet is provided  x   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15 Question 12   /15 Question 13   /15 Question 14   /15 Question 15   /15 Question 16   /15  Total   /100 Total Marks – 100  Pages 2 – 6  10 marks  x   Attempt Questions 1 – 10  x   Allow about 15 minutes for this section  x   Answer on the multiple choice answer sheet provided at the back of this paper Pages 7 – 12  90 marks  x   Attempt Questions 11 – 16  x   Allow about 2 hours and 45 minutes for this section  x   Begin each question in a new writing booklet  Section I Section II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202017%20w.%20sol",
+   "at": "2026-12-18T23:23:02.565Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202018%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "ea0eb1f5f1d2c8d006e04fc6a5720c390c25003a3876336de9200a2701b2205c",
+   "bytes": 1512173,
+   "pages": 45,
+   "text": "Student Number:   ___________________  St George Girls High School  Trial Higher School Certificate Examination  2018  Mathematics Extension 2  General Instructions     Reading time – 5 minutes     Working time – 3 hours     Write using black pen     Board-approved calculators may be used     A reference sheet is provided     In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15  Question 12   /15  Question 13   /15  Question 14   /15  Question 15   /15  Question 16   /15  Total   /100  Total Marks – 100  Pages 2 – 6  10 marks     Attempt Questions 1 – 10     Allow about 15 minutes for this section     Answer on the multiple choice answer sheet provided at the back of this paper  Pages 7 – 16  90 marks     Attempt Questions 11 – 16     Allow about 2 hours and 45 minutes for this section     Begin each question in a new writing booklet  Section I  Section II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202018%20w.%20sol",
+   "at": "2026-12-18T23:23:04.821Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "349a0e3680eaad2ba6e602da3e79d4f630e784b05ccd5dfa6561fc0781bfb94a",
+   "bytes": 1694533,
+   "pages": 24,
+   "text": "Student Number:   ___________________  St George Girls High School  Trial Higher School Certificate Examination  2019  Mathematics Extension 2  General Instructions     Reading time – 5 minutes     Working time – 3 hours     Write using black pen     Board-approved calculators may be used     A reference sheet is provided     In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15  Question 12   /15  Question 13   /15  Question 14   /15  Question 15   /15  Question 16   /15  Total   /100  Total Marks – 100  Pages 2 – 5  10 marks     Attempt Questions 1 – 10     Allow about 15 minutes for this section     Answer on the multiple choice answer sheet provided at the back of this paper  Pages 6 – 11  90 marks     Attempt Questions 11 – 16     Allow about 2 hours and 45 minutes for this section     Begin each question in a new writing booklet  Section I  Section II",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202019%20w.%20sol",
+   "at": "2026-12-18T23:23:06.929Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "188dda3a74ab169ad9c00bb35e6974289cb3448342821c3b2c64542a219f283d",
+   "bytes": 2496979,
+   "pages": 43,
+   "text": "I   Student Number:  I   Teacher: St George Girls High School  Mathematics Extension 2  2 0 2 0 Trial HSC Examination General   ·   Reading time - 10 minutes  Instructions   Working Time - 3 hours •   Write using black pen Calculators approved by NESA may be used •   A reference sheet is provided •   For questions in   Section I,   use the multiple-choice answer sheet provided  Total marks: 100  •   For questions in   Section II:  o   Start each question in a new writing booklet o   Show relevant mathematical reasoning and/or calculations o   Extra writing booklets are provided if needed o   Marks may not be awarded for incomplete or poorly presented solutions  Section   I -   10 marks   (pages 3 - 6) Attempt Questions 1 - 10 Allow about 15 minutes for this section  Section   II -   90 marks   (pages 7 - 12) Attempt Questions 11 - 16 •   Allow about 2 hours and 45 minutes for this section Q1-Q10 Q11 Q12 Q13 Q14 Q15 Q16 /10 /15 /15 /15 /15 /15 /15  Total   /100  %",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202020%20w.%20sol",
+   "at": "2026-12-18T23:23:08.464Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "f4e04f970f42688f7bd67672d79316ff5e1bf845a03576b806ae0e7210cc4c5e",
+   "bytes": 3815441,
+   "pages": 26,
+   "text": "St George Girls High School  TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  General Instructions  • Reading time – 10 minutes • Working time – 3 hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 10 marks   (pages 2–5) • Attempt Questions 1–10 • Allow about 15 minutes for this section  Section II – 90 marks   (pages 6–13) • Attempt Questions 11–16 • Allow about 2 hours and 45 minutes for this section  2021",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202021%20w.%20sol",
+   "at": "2026-12-18T23:23:10.046Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "a0a801d1abacbb9297971b1c8ddeffd464423d7f9f04f3c27c5bab400f579bc3",
+   "bytes": 5602486,
+   "pages": 42,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I – 10 marks (pages 3 – 6)  •   Attempt Questions 1– 10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 7 –12)  •   Attempt Questions 11–16  •   Allow about 2 hour and 45 minutes  for this section  2022  Q1-10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  %  Student Number:  Teacher:  D",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202022%20w.%20sol",
+   "at": "2026-12-18T23:23:12.262Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "304dfae5f518fb3badc455c8fd3863b2768bc84b16439d005965990d961d862a",
+   "bytes": 8492525,
+   "pages": 54,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks (pages 3   –   6)  •   Attempt Questions 1 –   10  •   Allow about 15 minutes for this section  Section II   –   90 marks (pages 7   – 12)  •   Attempt Questions 11 – 16  •   Allow about 2 hour and 45 minutes  for this section  2023  Q1-10   /10  Q11   /15  Q12   /16  Q13   /15  Q14   /15  Q15   /15  Q16   /14  TOTAL   /100  %  Student Number :  Teacher:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202023%20w.%20sol",
+   "at": "2026-12-18T23:23:14.172Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "4110ceb443f4610f8e156ab8803d6fee494d1ca89b8b21dc1356f1457487183a",
+   "bytes": 5309728,
+   "pages": 58,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks (pages 3   –   7)  •   Attempt Questions 1 –   10  •   Allow about 15 minutes for this section  Section II   –   90 marks (pages 8   – 13)  •   Attempt Questions 11 – 16  •   Allow about 2 hour and 45 minutes  for this section  2024  Q1-10   /10  Q11   /16  Q12   /16  Q13   /15  Q14   /16  Q15   /14  Q16   /13  TOTAL   /100  %  Student Number :  Teacher:  D",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202024%20w.%20sol",
+   "at": "2026-12-18T23:23:16.339Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "bfe1bf39d28328ed2783998af27779427363d3ec157ca48d9ace22a667c5bb33",
+   "bytes": 8098562,
+   "pages": 53,
+   "text": "St George Girls High School  Mathematics Extension 2  2025 HSC Trial Examination  General Instructions  Total marks :  100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  For questions in   Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I – 10 marks   (pages 3 – 7)  •   Attempt Questions 1– 10.  •   Allow about 15 minutes for this section.  Section II – 90 marks   (pages 8 – 12)  •   Attempt Questions 11 – 16.  •   Allow about 2 hours and 45 minutes  for this section.  Q1 - 10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  Student Number:  Teacher:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202025%20w.%20sol",
+   "at": "2026-12-18T23:23:18.682Z"
   },
   "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "176b6f0c5e0e5c6dc9dbf2f9017a995402ca4132cd12f78a6006708628f9e38c",
+   "bytes": 10719725,
+   "pages": 56,
+   "text": "St George Girls High School  Mathematics Extension 2  2026 Trial HSC Examination  General Instructions  Total marks :  100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  For questions in   Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks   (pages 3   –   6)  •   Attempt Questions 1 –   10.  •   Allow about 15 minutes for this section.  Section II   –   90 marks   (pages 7   –   13)  •   Attempt Questions 11   –   16.  •   Allow about 2 hours and 45 minutes  for this section.  Q1 - 10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  Student Number:  Teacher:",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202026%20w.%20sol",
+   "at": "2026-12-18T23:23:21.772Z"
   },
   "https://thsconline.github.io/s/d/5348/Stella%20Maris%202005": {
    "state": "review",
@@ -155866,6 +155926,126 @@
    "transport": "thsc-fragments",
    "at": "2026-12-17T23:31:12.638Z",
    "proofSource": "https://thsconline.github.io/s/d/5348/Smiths%20Hill%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202013%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f70fdd94ce1945b757a9ec6b86a2221f0c7c5994e2bfa72cbca2451f260dfa59",
+   "bytes": 1005513,
+   "pages": 41,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:22:55.933Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202013%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202014%20w.%20sol": {
+   "state": "verified",
+   "sha256": "107b2fb3bc04bee27bc41cec9de465cb989c3fb0dfe15c6848c898cd345ecb85",
+   "bytes": 722610,
+   "pages": 36,
+   "text": "",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:22:58.048Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202014%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202017%20w.%20sol": {
+   "state": "verified",
+   "sha256": "e7aa704083da997ba6286b112580c5980fddfe8554b42e457dd5c8d204c1b1ea",
+   "bytes": 1402567,
+   "pages": 32,
+   "text": "Student Number:   ___________________  St George Girls High School Trial Higher School Certificate Examination 2017  Mathematics Extension 2 General Instructions  x   Reading time – 5 minutes  x   Working time – 3 hours  x   Write using black pen  x   Board-approved calculators may be used  x   A reference sheet is provided  x   In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15 Question 12   /15 Question 13   /15 Question 14   /15 Question 15   /15 Question 16   /15  Total   /100 Total Marks – 100  Pages 2 – 6  10 marks  x   Attempt Questions 1 – 10  x   Allow about 15 minutes for this section  x   Answer on the multiple choice answer sheet provided at the back of this paper Pages 7 – 12  90 marks  x   Attempt Questions 11 – 16  x   Allow about 2 hours and 45 minutes for this section  x   Begin each question in a new writing booklet  Section I Section II",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:02.565Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202017%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202018%20w.%20sol": {
+   "state": "verified",
+   "sha256": "ea0eb1f5f1d2c8d006e04fc6a5720c390c25003a3876336de9200a2701b2205c",
+   "bytes": 1512173,
+   "pages": 45,
+   "text": "Student Number:   ___________________  St George Girls High School  Trial Higher School Certificate Examination  2018  Mathematics Extension 2  General Instructions     Reading time – 5 minutes     Working time – 3 hours     Write using black pen     Board-approved calculators may be used     A reference sheet is provided     In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15  Question 12   /15  Question 13   /15  Question 14   /15  Question 15   /15  Question 16   /15  Total   /100  Total Marks – 100  Pages 2 – 6  10 marks     Attempt Questions 1 – 10     Allow about 15 minutes for this section     Answer on the multiple choice answer sheet provided at the back of this paper  Pages 7 – 16  90 marks     Attempt Questions 11 – 16     Allow about 2 hours and 45 minutes for this section     Begin each question in a new writing booklet  Section I  Section II",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:04.821Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202018%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "349a0e3680eaad2ba6e602da3e79d4f630e784b05ccd5dfa6561fc0781bfb94a",
+   "bytes": 1694533,
+   "pages": 24,
+   "text": "Student Number:   ___________________  St George Girls High School  Trial Higher School Certificate Examination  2019  Mathematics Extension 2  General Instructions     Reading time – 5 minutes     Working time – 3 hours     Write using black pen     Board-approved calculators may be used     A reference sheet is provided     In Questions 11 – 16, show relevant mathematical reasoning and/or calculations  Section I   / 10  Section II  Question 11   /15  Question 12   /15  Question 13   /15  Question 14   /15  Question 15   /15  Question 16   /15  Total   /100  Total Marks – 100  Pages 2 – 5  10 marks     Attempt Questions 1 – 10     Allow about 15 minutes for this section     Answer on the multiple choice answer sheet provided at the back of this paper  Pages 6 – 11  90 marks     Attempt Questions 11 – 16     Allow about 2 hours and 45 minutes for this section     Begin each question in a new writing booklet  Section I  Section II",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:06.929Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "188dda3a74ab169ad9c00bb35e6974289cb3448342821c3b2c64542a219f283d",
+   "bytes": 2496979,
+   "pages": 43,
+   "text": "I   Student Number:  I   Teacher: St George Girls High School  Mathematics Extension 2  2 0 2 0 Trial HSC Examination General   ·   Reading time - 10 minutes  Instructions   Working Time - 3 hours •   Write using black pen Calculators approved by NESA may be used •   A reference sheet is provided •   For questions in   Section I,   use the multiple-choice answer sheet provided  Total marks: 100  •   For questions in   Section II:  o   Start each question in a new writing booklet o   Show relevant mathematical reasoning and/or calculations o   Extra writing booklets are provided if needed o   Marks may not be awarded for incomplete or poorly presented solutions  Section   I -   10 marks   (pages 3 - 6) Attempt Questions 1 - 10 Allow about 15 minutes for this section  Section   II -   90 marks   (pages 7 - 12) Attempt Questions 11 - 16 •   Allow about 2 hours and 45 minutes for this section Q1-Q10 Q11 Q12 Q13 Q14 Q15 Q16 /10 /15 /15 /15 /15 /15 /15  Total   /100  %",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:08.464Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f4e04f970f42688f7bd67672d79316ff5e1bf845a03576b806ae0e7210cc4c5e",
+   "bytes": 3815441,
+   "pages": 26,
+   "text": "St George Girls High School  TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Extension 2  General Instructions  • Reading time – 10 minutes • Working time – 3 hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 10 marks   (pages 2–5) • Attempt Questions 1–10 • Allow about 15 minutes for this section  Section II – 90 marks   (pages 6–13) • Attempt Questions 11–16 • Allow about 2 hours and 45 minutes for this section  2021",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:10.046Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "a0a801d1abacbb9297971b1c8ddeffd464423d7f9f04f3c27c5bab400f579bc3",
+   "bytes": 5602486,
+   "pages": 42,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I – 10 marks (pages 3 – 6)  •   Attempt Questions 1– 10  •   Allow about 15 minutes for this section  Section II – 90 marks (pages 7 –12)  •   Attempt Questions 11–16  •   Allow about 2 hour and 45 minutes  for this section  2022  Q1-10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  %  Student Number:  Teacher:  D",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:12.262Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "304dfae5f518fb3badc455c8fd3863b2768bc84b16439d005965990d961d862a",
+   "bytes": 8492525,
+   "pages": 54,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks (pages 3   –   6)  •   Attempt Questions 1 –   10  •   Allow about 15 minutes for this section  Section II   –   90 marks (pages 7   – 12)  •   Attempt Questions 11 – 16  •   Allow about 2 hour and 45 minutes  for this section  2023  Q1-10   /10  Q11   /15  Q12   /16  Q13   /15  Q14   /15  Q15   /15  Q16   /14  TOTAL   /100  %  Student Number :  Teacher:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:14.172Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "4110ceb443f4610f8e156ab8803d6fee494d1ca89b8b21dc1356f1457487183a",
+   "bytes": 5309728,
+   "pages": 58,
+   "text": "St George Girls High School  Mathematics Extension 2  Trial HSC Examination  General Instructions  Total marks: 100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section I, use the Multiple-Choice answer sheet provided  For questions in Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new writing booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks (pages 3   –   7)  •   Attempt Questions 1 –   10  •   Allow about 15 minutes for this section  Section II   –   90 marks (pages 8   – 13)  •   Attempt Questions 11 – 16  •   Allow about 2 hour and 45 minutes  for this section  2024  Q1-10   /10  Q11   /16  Q12   /16  Q13   /15  Q14   /16  Q15   /14  Q16   /13  TOTAL   /100  %  Student Number :  Teacher:  D",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:16.339Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "bfe1bf39d28328ed2783998af27779427363d3ec157ca48d9ace22a667c5bb33",
+   "bytes": 8098562,
+   "pages": 53,
+   "text": "St George Girls High School  Mathematics Extension 2  2025 HSC Trial Examination  General Instructions  Total marks :  100  •   Reading time – 10 minutes  •   Working time – 3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  For questions in   Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I – 10 marks   (pages 3 – 7)  •   Attempt Questions 1– 10.  •   Allow about 15 minutes for this section.  Section II – 90 marks   (pages 8 – 12)  •   Attempt Questions 11 – 16.  •   Allow about 2 hours and 45 minutes  for this section.  Q1 - 10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  Student Number:  Teacher:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:18.682Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5348/St%20George%20Girls%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "176b6f0c5e0e5c6dc9dbf2f9017a995402ca4132cd12f78a6006708628f9e38c",
+   "bytes": 10719725,
+   "pages": 56,
+   "text": "St George Girls High School  Mathematics Extension 2  2026 Trial HSC Examination  General Instructions  Total marks :  100  •   Reading time   –   10 minutes  •   Working time   –   3 hours  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in   Section I , use the multiple-choice answer sheet provided  For questions in   Section II:  o   Answer the questions in the booklets provided  o   Start each question in a new booklet  o   Show relevant mathematical reasoning and/or calculations  o   Marks may not be awarded for incomplete or poorly presented solutions, or where multiple solutions are provided  Section I   –   10 marks   (pages 3   –   6)  •   Attempt Questions 1 –   10.  •   Allow about 15 minutes for this section.  Section II   –   90 marks   (pages 7   –   13)  •   Attempt Questions 11   –   16.  •   Allow about 2 hours and 45 minutes  for this section.  Q1 - 10   /10  Q11   /15  Q12   /15  Q13   /15  Q14   /15  Q15   /15  Q16   /15  TOTAL   /100  Student Number:  Teacher:",
+   "transport": "thsc-fragments",
+   "at": "2026-12-18T23:23:21.772Z",
+   "proofSource": "https://thsconline.github.io/s/d/5348/St%20George%20Girls%202026%20w.%20sol"
   }
  },
  "releaseRefresh": {
