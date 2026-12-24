@@ -23963,129 +23963,254 @@
    "at": "2026-12-23T00:21:18.915Z"
   },
   "https://thsconline.github.io/s/d/5318/Hurlstone%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "eb37340691a5fa57017e60281f8d597f848760f6c878538e702567283056934d",
+   "bytes": 9659088,
+   "pages": 72,
+   "text": "Page 1  STUDENT NAME:   _______________________ TEACHER:   _______________________  HURLSTONE AGRICULTURAL HIGH SCHOOL  2022   Year 12  HSC Task 4 Trial HSC Examination  Mathematics Standard 2  Examiner   Mr. D. Potaczala  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks (pages 2 – 8)     Attempt Questions 1-15     Allow about 25 minutes for this section     Answer these questions on the separate Multiple Choice Answer sheet at the end of the question booklet. You may detach it from the paper.  Section II – 85 marks (pages 10 – 30)     Attempt all questions (i.e. Questions 16 – 43) in Section II     Allow about 2 hours and 5 minutes for this section     Extra writing paper is provided at the end of the paper  Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2022 HSC Mathematics Standard 2 Examination. This examination paper is not to be removed from the examination centre.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Hurlstone%202022%20w.%20sol",
+   "at": "2026-12-24T00:08:00.379Z"
   },
   "https://thsconline.github.io/s/d/5318/Hurlstone%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "d4260fe0c1cc427455997dda6735fa1da3ad45936a2664f48046158c4af2bb88",
+   "bytes": 3657555,
+   "pages": 54,
+   "text": "Name: ___________________________________________________  2023  Hurlstone Agricultural High School  Year 12  Trial HSC Examination  HSC Assessment Task 4  Mathematics Standard 2  General  Instructions     Working time   –   2 hours 30 minutes.     Reading time   –   10 minutes.     Write using black or blue pen.     NESA approved calculators may be used.     A reference sheet is provided at the back of this paper.     For questions in Section II, show relevant mathematical reasoning  and/or calculations.  Total marks:  100  Section I   –   15 marks   (pages 2 – 9)     Attempt Questions 1   –   15.     Allow about 25 minutes for this section.  Section II   –   85 marks   (pages 11 – 32)     Attempt Questions 16   –   36.     Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Hurlstone%202023%20w.%20sol",
+   "at": "2026-12-24T00:08:02.608Z"
   },
   "https://thsconline.github.io/s/d/5318/Hurlstone%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "b1599f37671d173dd7455c739726865d9cfad2d9a011620e8399baf07fa7917e",
+   "bytes": 2755279,
+   "pages": 53,
+   "text": "Name:  2024  Hurlstone Agricultural High School Year 12  Trial HSC Examination HSC Assessment Task 4  Mathematics Standard 2  Examiner:  General Instructions     Working time   –   2 hours 30 minutes.     Reading time   –   10 minutes.     Write using black or blue pen.     NESA approved calculators may be used.     A reference sheet is provided at the back of this paper.     For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total marks: 100  Section I   –   15 marks   (pages 2 – 9)     Attempt Questions 1   –   15.     Allow about 25 minutes for this section.  Section II   –   85 marks   (pages 11 – 39)     Attempt Questions 16   –   38.     Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Hurlstone%202024%20w.%20sol",
+   "at": "2026-12-24T00:08:04.401Z"
   },
   "https://thsconline.github.io/s/d/5318/Hurlstone%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "213c5d1f20d080373b45d1123fa7652ea9760be9dc92a49c90d8dabb57656f98",
+   "bytes": 2671023,
+   "pages": 61,
+   "text": "HAHS 2025 HSC Trial Examination Mathematics Standard 2  Page 1 of 34  Examiner: Mrs. D. Crancher  General  Instructions  •   Reading time –10 minutes  •   Working time – 2 hours 30 minutes  •   Write using a black pen  •   NESA approved calculators may be used  •   A reference sheet has been provided  •   For Section I, multiple choice answers must be written on  multiple choice answer sheet provided  •   For questions in Section II,   all relevant mathematical  reasoning and/or calculations must be shown  Total marks:  100 marks  Section I: (Multiple Choice) 15 marks  •   Attempt all questions  •   Allow about 20 minutes for this section  Sections II: (Extended Response) 85 marks  •   Attempt all questions  •   Allow about 2 hours 10 minutes for this section  This examination paper is not to be removed from the Examination Centre  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2025 HSC Mathematics Standard 2 Examination.  STUDENT’S NAME: ______________________________  TEACHER’S NAME: ______________________________  2025  HURLSTONE AGRICULTURAL HIGH SCHOOL  HSC ASSESSMENT TASK 4  Mathematics Standard 2",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Hurlstone%202025%20w.%20sol",
+   "at": "2026-12-24T00:08:07.061Z"
   },
   "https://thsconline.github.io/s/d/5318/Hurlstone%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "c6606bca91f14a3f69c96646c212c5238a5e649f48742f9cee258c0b6fb3b27e",
+   "bytes": 1799865,
+   "pages": 80,
+   "text": "2026 HAHS Year 12 Mathematics Standard 2 Trial Examination Assessment Task 4   Page 1 of 41  This examination paper is not to be removed from the Examination Centre  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2026 HSC Mathematics Standard 2 Examination.  Student name:__________________  Teachers name:_________________  General  Instructions  Total marks:  100  2026   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Assessment Task 4  Mathematics Standard 2  •   Reading time - 10 minutes  •   Working time - 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I - 15 marks  •   Attempt Questions 1-15  •   Allow about 25 minutes for this section  Section II - 85 marks  •   Attempt Questions 16-41  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Hurlstone%202026%20w.%20sol",
+   "at": "2026-12-24T00:08:09.242Z"
   },
   "https://thsconline.github.io/s/d/5318/Kambala%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "2379ecc8a1f6c7227da6df721c54bece32106df2abf0ad75aed0f22ae7908a2a",
+   "bytes": 175218,
+   "pages": 39,
+   "text": "Student Number:  2019   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2   1 2   hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • In Questions 16–36, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–24) • Attempt Questions 16–36 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Kambala%202019%20w.%20sol",
+   "at": "2026-12-24T00:08:11.656Z"
   },
   "https://thsconline.github.io/s/d/5318/Kambala%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "7b5d55127bd59ce1346c452510c8add6dcd9bc307ab89b5110c9909853a4e594",
+   "bytes": 262664,
+   "pages": 40,
+   "text": "Student Number:  2020   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2   1 2   hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • In Questions 16–38, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–24) • Attempt Questions 16–38 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Kambala%202020%20w.%20sol",
+   "at": "2026-12-24T00:08:13.460Z"
   },
   "https://thsconline.github.io/s/d/5318/Kambala%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "c57e9a5b1031722293d9d35d7e484f5bc35acc0e784aee4b3c3b6de03ef59e3a",
+   "bytes": 3610769,
+   "pages": 37,
+   "text": "Student Number: _______________________________  2021   HSC TRIAL  Year 12 Mathematics Standard 2  General  Instructions  •   Reading time – 10 minutes  •   Working time –   2 ! \"   hours  •   Write using black pen  •   Start each section on a new page  •   Write on one side only of A4 lined paper  •   NESA approved calculators may be used  •   A reference sheet will be provided with this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks:  100  Section I – 15 marks (pages 2–7)  •   Attempt Questions 1–15  •   Allow about 25 minutes for this section  Section II – 85 marks (pages 8–18)  •   Attempt Questions 16–39  •   Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Kambala%202021%20w.%20sol",
+   "at": "2026-12-24T00:08:15.700Z"
   },
   "https://thsconline.github.io/s/d/5318/Kambala%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "617f94a542f72a42799a8284f8c02b1e372c6a1462c815562db9319c44272d66",
+   "bytes": 209822,
+   "pages": 33,
+   "text": "Student Number:  2022   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2  1 2  hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–22) • Attempt Questions 16–37 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Kambala%202022%20w.%20sol",
+   "at": "2026-12-24T00:08:17.644Z"
   },
   "https://thsconline.github.io/s/d/5318/Kambala%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "f6a8079cab074a2988e6704a4475917a36c6dc7b57f21c9bb2d47daf43584d3d",
+   "bytes": 215073,
+   "pages": 35,
+   "text": "Student Number:  2023   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2  1 2  hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–4) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 5–21) • Attempt Questions 16–38 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Kambala%202023%20w.%20sol",
+   "at": "2026-12-24T00:08:19.430Z"
   },
   "https://thsconline.github.io/s/d/5318/Killara%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "fd21fa00ce6e3eae34fc6cf62372d0b69e0460ea8713ed14ce79f78e65d5878d",
+   "bytes": 1820895,
+   "pages": 57,
+   "text": "Student Number  2022   Year 12 Trial Examination  Mathematics Standard 2  08/08/2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3–10)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11–44)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Killara%202022%20w.%20sol",
+   "at": "2026-12-24T00:08:21.686Z"
   },
   "https://thsconline.github.io/s/d/5318/Killara%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "975934ba98826c1597a982b82af3eb8702f7717eb1e60a9a6d06a672946d14ce",
+   "bytes": 3824546,
+   "pages": 63,
+   "text": "- 1 -  Student Number  Teacher’s Name  2023   Year 12 Trial Examination  Mathematics Standard 2  07/08/2023  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3 – 10)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11 – 48)  •   Attempt Questions 16 – 38  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room  This assessment task constitutes 40% of the course.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Killara%202023%20w.%20sol",
+   "at": "2026-12-24T00:08:23.865Z"
   },
   "https://thsconline.github.io/s/d/5318/Killara%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "5e959909e76452db150c9a549905e8281f4dd4b20a56ab4139d6a826e5d3ea15",
+   "bytes": 3693431,
+   "pages": 65,
+   "text": "Student Number  2024   Year 12 Trial Examination  Mathematics Standard 2  12/08/2024  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 2–10)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11–45)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Killara%202024%20w.%20sol",
+   "at": "2026-12-24T00:08:25.777Z"
   },
   "https://thsconline.github.io/s/d/5318/Killara%202025%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "85cac30e93460f04e114642ad135e74eb2aa167138321d7eb45df500c6062cff",
+   "bytes": 3196133,
+   "pages": 57,
+   "text": "Student Number  2025   Year 12 Trial Examination  Mathematics Standard  11/08/2025  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3 – 9)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 13 – 43)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Killara%202025%20w.%20sol",
+   "at": "2026-12-24T00:08:27.583Z"
   },
   "https://thsconline.github.io/s/d/5318/Killara%202026%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "35f49b4a7f8729d051c824dd077606fd844cf2186162e9a28a08526ea85d847d",
+   "bytes": 2228281,
+   "pages": 40,
+   "text": "Student Number  2026   Year 12 Examination  Mathematics Standard 2  Task 4   –   Trial Examination  Date: As per Trial Timetable  General Instructions  ●   Reading time   –   10 minutes  ●   Working time   –   2 hours and 30 minutes  ●   Write using blue or black pen  ●   Calculators approved by NESA may be used  ●   A reference sheet is provided  ●   Show relevant mathematical reasoning  and/or calculations  ●   No white-out may be used  Total Marks:  100  Section I - 15 marks  ●   Allow about 25 minutes for this section  Section II - 85 marks  ●   Allow about 2 hours and 5 minutes for this  section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Killara%202026%20w.%20sol",
+   "at": "2026-12-24T00:08:29.630Z"
   },
   "https://thsconline.github.io/s/d/5318/Knox%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "1b0563e73faa477e7231059a2c354ec6532a03363bb5f053918359e3b1537d98",
+   "bytes": 11178219,
+   "pages": 59,
+   "text": "HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  Mathematics Standard 2  ________________  General  Instructions:  •   Reading Time – 10 mins  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided as on a separate document  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  ________________ ___  Total marks: 100   Section I – 15 marks (pages 2–9)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks (pages 10–28)  •   Attempt Questions 16 – 40  •   Allow about 2 hours and 5 minutes for this section  This paper is issued in accordance with CSSA Terms and Conditions.  Questions   Mark   Out of  Q1-15   /15  Q16-21   /16  Q22-25   /15  Q26-30   /15  Q31-35   /15  Q36-39   /15  Q40-41   /9  Total   /100  2022",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Knox%202022%20w.%20sol",
+   "at": "2026-12-24T00:08:32.269Z"
   },
   "https://thsconline.github.io/s/d/5318/Knox%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "57edc266224fda3ffd3c59e0b40104a65668f53aa4e3575a2011dc3874240edc",
+   "bytes": 11993436,
+   "pages": 63,
+   "text": "Student Number: ______________ Teacher Name: ______________  HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  General Instructions:   •   Reading time – 10 minutes.  •   Working time – 2 hours and 30 minutes.  •   Write using blue or black pen.  •   NESA approved calculators may be used.  •   Use Multiple-Choice Answer Sheet provided for Section I.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total Marks:  100   Section I – 15 marks   (pages 3 – 9)  •   Attempt Questions 1 – 15.  •   Allow approximately 25 minutes for this section.  Section II – 85 marks   (pages 10 – 29)  •   Attempt Questions 16 – 39.  •   Allow approximately 2 hours and 5 minutes for this section.  Questions   Mark   Out of  Q1-15   /15 Q16-20   /12 Q21-24   /14 Q25-28   /15 Q29-31   /12 Q32-34   /11 Q35-37   /11 Q38-39   /10  Total   /100  This paper is in accordance with CSSA Terms and Conditions.  2023  Mathematics Standard 2",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Knox%202023%20w.%20sol",
+   "at": "2026-12-24T00:08:35.282Z"
   },
   "https://thsconline.github.io/s/d/5318/Knox%202024": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "ea8e7fae912a11eff49564ad9e965a546204421f1c61586cb9381741569746ef",
+   "bytes": 911549,
+   "pages": 27,
+   "text": "Mathematics Standard 2024 Trial Examination 1 | P a g e  KNOX GRAMMAR SCHOOL 2024 TRIAL HIGHER SCHOOL CERTIFICATE   EXAMINATION  Mathematics Standard 2 General Instructions  •   Reading Time   –   10 minutes  •   Working time   –   2 hours and 30 minutes  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks   Section I   –   15 marks   (pages 3 - 11)  •   Attempt Questions 1   –   15  •   Allow about 25 minutes for this section  Section II   –   85 marks   (pages 8   –   25)  •   Attempt questions 16   –   41  •   Allow about 2 hours and 5 minutes for this section Please   circle   your teacher’s name :  D-Line   E-Line Ms Rodrigues   Ms Coughlan Mr Singh   Ms Rodrigues Ms Padayachee   Mrs Knight/Dr Melville Ms McFarlane   Mr Afeaki Mr Naidoo  Student Name: ____________________________  lOMoARcPSD|16147278",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Knox%202024",
+   "at": "2026-12-24T00:08:37.463Z"
   },
   "https://thsconline.github.io/s/d/5318/Manly%202019%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "1bed896a0e41b00affb59e6c18ae5a6b7c00cb6007d4cb60e927ed86d057e73b",
+   "bytes": 2324351,
+   "pages": 42,
+   "text": "Student Number  2019  TRIAL  EXAMINATION  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 9 )  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 12 - 32)  • Attempt Questions 16–33  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Manly%202019%20w.%20sol",
+   "at": "2026-12-24T00:08:39.830Z"
   },
   "https://thsconline.github.io/s/d/5318/Manly%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "0da8772efe7e6deb756ca8a1b28d8b494dc9458e356de7c6e88d76dc5171fe50",
+   "bytes": 1759720,
+   "pages": 41,
+   "text": "Student Number  2020  TRIAL  EXAMINATION  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 9)  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 10 - 29)  • Attempt Questions 16–39  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Manly%202020%20w.%20sol",
+   "at": "2026-12-24T00:08:41.837Z"
   },
   "https://thsconline.github.io/s/d/5318/Manly%202022%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "c44f2f9cd932b75cab81a236742b80c04e1654e71d96475ac5d907870d7a293e",
+   "bytes": 1690828,
+   "pages": 44,
+   "text": "Student Number  2022 Trial Examination  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 8)  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 11 - 36)  • Attempt Questions 16 – 42  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Manly%202022%20w.%20sol",
+   "at": "2026-12-24T00:08:43.641Z"
   },
   "https://thsconline.github.io/s/d/5318/Manly%202023%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "efeb6a9223ea8923b2687166e0d0f74272e9feaf2b6efb33fe75aad9e9dfc353",
+   "bytes": 2305270,
+   "pages": 65,
+   "text": "Northern Beaches Secondary College  Manly Campus  2023  Higher School Certificate Trial Examination  Mathematics Standard  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using non-erasable black pen.  • NESA approved calculators may be used.  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total Marks: 100  Section I – 15 marks   (pages 2 - 10)  • Attempt Questions 1–15  • Allow about 25 minutes for this section.  Section II – 85 marks   (pages 12 - 36)  • Attempt Questions 16 – 42  • Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Manly%202023%20w.%20sol",
+   "at": "2026-12-24T00:08:45.749Z"
   },
   "https://thsconline.github.io/s/d/5318/Manly%202024%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "6da7d31325520be9ae2da19fe2eb2033ad198097ee96a250369ee5233c82265f",
+   "bytes": 1187430,
+   "pages": 49,
+   "text": "1  2024 Higher School Certificate  Trial Examination  Mathematics Standard 2  General  Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Write your student number on the examination and multiple- choice answer sheet  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks:  100  Section I – 15 marks   (pages 2-6)  •   Attempt Questions 1–15  •   Write your answers on the answer sheet  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 7-24)  •   Attempt Questions 16–40  •   Allow about 2 hours and 5 minutes for this section  Student Number:………………………………",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Manly%202024%20w.%20sol",
+   "at": "2026-12-24T00:08:47.895Z"
   },
   "https://thsconline.github.io/s/d/5318/Merewether%202020%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "db34434b8d85c6d2cc8be8456d692e91665db478a49fa334bd905838f7da77c7",
+   "bytes": 4316847,
+   "pages": 62,
+   "text": "-1-  MEREWETHER  HIGH SCHOOL  2020   YEAR 12 TRIAL HSC  Mathematics Standard 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks : 100  Section I – 15 marks   (pages 2 – 8)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 9 – 30)  •   Attempt Questions 16 – 46  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Merewether%202020%20w.%20sol",
+   "at": "2026-12-24T00:08:50.007Z"
   },
   "https://thsconline.github.io/s/d/5318/Merewether%202021%20w.%20sol": {
-   "state": "review",
-   "reason": "Unverified legacy fallback retained as provenance, not an actionable source",
-   "at": "2026-10-11T14:15:26.276Z"
+   "state": "verified",
+   "sha256": "280ca3c7f5e222497eb747e164d99d0e0f84a1ac0ade344427e6dc06966cf30f",
+   "bytes": 1349270,
+   "pages": 67,
+   "text": "-1-  Name: ______________________  MEREWETHER  HIGH SCHOOL  2021   YEAR 12 TRIAL HSC  Mathematics Standard 2  General Instructions:  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks : 100  Section I – 15 marks   (pages 2 – 8)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 9 – 32)  •   Attempt Questions 16 – 44  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "migratedUrl": "https://www.thsconline.net/s/v/5318/Merewether%202021%20w.%20sol",
+   "at": "2026-12-24T00:08:52.003Z"
   },
   "https://thsconline.github.io/s/d/5318/Merewether%202022%20w.%20sol": {
    "state": "review",
@@ -156916,6 +157041,256 @@
    "transport": "thsc-fragments",
    "at": "2026-12-23T00:21:18.915Z",
    "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Hurlstone%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "eb37340691a5fa57017e60281f8d597f848760f6c878538e702567283056934d",
+   "bytes": 9659088,
+   "pages": 72,
+   "text": "Page 1  STUDENT NAME:   _______________________ TEACHER:   _______________________  HURLSTONE AGRICULTURAL HIGH SCHOOL  2022   Year 12  HSC Task 4 Trial HSC Examination  Mathematics Standard 2  Examiner   Mr. D. Potaczala  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks (pages 2 – 8)     Attempt Questions 1-15     Allow about 25 minutes for this section     Answer these questions on the separate Multiple Choice Answer sheet at the end of the question booklet. You may detach it from the paper.  Section II – 85 marks (pages 10 – 30)     Attempt all questions (i.e. Questions 16 – 43) in Section II     Allow about 2 hours and 5 minutes for this section     Extra writing paper is provided at the end of the paper  Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2022 HSC Mathematics Standard 2 Examination. This examination paper is not to be removed from the examination centre.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:00.379Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Hurlstone%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "d4260fe0c1cc427455997dda6735fa1da3ad45936a2664f48046158c4af2bb88",
+   "bytes": 3657555,
+   "pages": 54,
+   "text": "Name: ___________________________________________________  2023  Hurlstone Agricultural High School  Year 12  Trial HSC Examination  HSC Assessment Task 4  Mathematics Standard 2  General  Instructions     Working time   –   2 hours 30 minutes.     Reading time   –   10 minutes.     Write using black or blue pen.     NESA approved calculators may be used.     A reference sheet is provided at the back of this paper.     For questions in Section II, show relevant mathematical reasoning  and/or calculations.  Total marks:  100  Section I   –   15 marks   (pages 2 – 9)     Attempt Questions 1   –   15.     Allow about 25 minutes for this section.  Section II   –   85 marks   (pages 11 – 32)     Attempt Questions 16   –   36.     Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:02.608Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Hurlstone%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "b1599f37671d173dd7455c739726865d9cfad2d9a011620e8399baf07fa7917e",
+   "bytes": 2755279,
+   "pages": 53,
+   "text": "Name:  2024  Hurlstone Agricultural High School Year 12  Trial HSC Examination HSC Assessment Task 4  Mathematics Standard 2  Examiner:  General Instructions     Working time   –   2 hours 30 minutes.     Reading time   –   10 minutes.     Write using black or blue pen.     NESA approved calculators may be used.     A reference sheet is provided at the back of this paper.     For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total marks: 100  Section I   –   15 marks   (pages 2 – 9)     Attempt Questions 1   –   15.     Allow about 25 minutes for this section.  Section II   –   85 marks   (pages 11 – 39)     Attempt Questions 16   –   38.     Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:04.401Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Hurlstone%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "213c5d1f20d080373b45d1123fa7652ea9760be9dc92a49c90d8dabb57656f98",
+   "bytes": 2671023,
+   "pages": 61,
+   "text": "HAHS 2025 HSC Trial Examination Mathematics Standard 2  Page 1 of 34  Examiner: Mrs. D. Crancher  General  Instructions  •   Reading time –10 minutes  •   Working time – 2 hours 30 minutes  •   Write using a black pen  •   NESA approved calculators may be used  •   A reference sheet has been provided  •   For Section I, multiple choice answers must be written on  multiple choice answer sheet provided  •   For questions in Section II,   all relevant mathematical  reasoning and/or calculations must be shown  Total marks:  100 marks  Section I: (Multiple Choice) 15 marks  •   Attempt all questions  •   Allow about 20 minutes for this section  Sections II: (Extended Response) 85 marks  •   Attempt all questions  •   Allow about 2 hours 10 minutes for this section  This examination paper is not to be removed from the Examination Centre  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2025 HSC Mathematics Standard 2 Examination.  STUDENT’S NAME: ______________________________  TEACHER’S NAME: ______________________________  2025  HURLSTONE AGRICULTURAL HIGH SCHOOL  HSC ASSESSMENT TASK 4  Mathematics Standard 2",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:07.061Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Hurlstone%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "c6606bca91f14a3f69c96646c212c5238a5e649f48742f9cee258c0b6fb3b27e",
+   "bytes": 1799865,
+   "pages": 80,
+   "text": "2026 HAHS Year 12 Mathematics Standard 2 Trial Examination Assessment Task 4   Page 1 of 41  This examination paper is not to be removed from the Examination Centre  Disclaimer:   Students are advised that this is a trial examination only and cannot in any way guarantee the content or the format of the 2026 HSC Mathematics Standard 2 Examination.  Student name:__________________  Teachers name:_________________  General  Instructions  Total marks:  100  2026   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Assessment Task 4  Mathematics Standard 2  •   Reading time - 10 minutes  •   Working time - 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Section I - 15 marks  •   Attempt Questions 1-15  •   Allow about 25 minutes for this section  Section II - 85 marks  •   Attempt Questions 16-41  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:09.242Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Hurlstone%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Kambala%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "2379ecc8a1f6c7227da6df721c54bece32106df2abf0ad75aed0f22ae7908a2a",
+   "bytes": 175218,
+   "pages": 39,
+   "text": "Student Number:  2019   TRIAL HIGHER SCHOOL CERTIFICATE EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2   1 2   hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • In Questions 16–36, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–24) • Attempt Questions 16–36 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:11.656Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Kambala%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Kambala%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "7b5d55127bd59ce1346c452510c8add6dcd9bc307ab89b5110c9909853a4e594",
+   "bytes": 262664,
+   "pages": 40,
+   "text": "Student Number:  2020   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2   1 2   hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • In Questions 16–38, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–24) • Attempt Questions 16–38 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:13.460Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Kambala%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Kambala%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "c57e9a5b1031722293d9d35d7e484f5bc35acc0e784aee4b3c3b6de03ef59e3a",
+   "bytes": 3610769,
+   "pages": 37,
+   "text": "Student Number: _______________________________  2021   HSC TRIAL  Year 12 Mathematics Standard 2  General  Instructions  •   Reading time – 10 minutes  •   Working time –   2 ! \"   hours  •   Write using black pen  •   Start each section on a new page  •   Write on one side only of A4 lined paper  •   NESA approved calculators may be used  •   A reference sheet will be provided with this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks:  100  Section I – 15 marks (pages 2–7)  •   Attempt Questions 1–15  •   Allow about 25 minutes for this section  Section II – 85 marks (pages 8–18)  •   Attempt Questions 16–39  •   Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:15.700Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Kambala%202021%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Kambala%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "617f94a542f72a42799a8284f8c02b1e372c6a1462c815562db9319c44272d66",
+   "bytes": 209822,
+   "pages": 33,
+   "text": "Student Number:  2022   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2  1 2  hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–5) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 6–22) • Attempt Questions 16–37 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:17.644Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Kambala%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Kambala%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "f6a8079cab074a2988e6704a4475917a36c6dc7b57f21c9bb2d47daf43584d3d",
+   "bytes": 215073,
+   "pages": 35,
+   "text": "Student Number:  2023   TRIAL HSC EXAMINATION  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes • Working time – 2  1 2  hours • Write using black pen • Calculators approved by NESA may be used • A reference sheet is provided at the back of this paper • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks: 100 Section I – 15 marks   (pages 2–4) • Attempt Questions 1–15 • Allow about 25 minutes for this section  Section II – 85 marks   (pages 5–21) • Attempt Questions 16–38 • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:19.430Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Kambala%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Killara%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "fd21fa00ce6e3eae34fc6cf62372d0b69e0460ea8713ed14ce79f78e65d5878d",
+   "bytes": 1820895,
+   "pages": 57,
+   "text": "Student Number  2022   Year 12 Trial Examination  Mathematics Standard 2  08/08/2022  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3–10)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11–44)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:21.686Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Killara%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Killara%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "975934ba98826c1597a982b82af3eb8702f7717eb1e60a9a6d06a672946d14ce",
+   "bytes": 3824546,
+   "pages": 63,
+   "text": "- 1 -  Student Number  Teacher’s Name  2023   Year 12 Trial Examination  Mathematics Standard 2  07/08/2023  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3 – 10)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11 – 48)  •   Attempt Questions 16 – 38  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room  This assessment task constitutes 40% of the course.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:23.865Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Killara%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Killara%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "5e959909e76452db150c9a549905e8281f4dd4b20a56ab4139d6a826e5d3ea15",
+   "bytes": 3693431,
+   "pages": 65,
+   "text": "Student Number  2024   Year 12 Trial Examination  Mathematics Standard 2  12/08/2024  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 2–10)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 11–45)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:25.777Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Killara%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Killara%202025%20w.%20sol": {
+   "state": "verified",
+   "sha256": "85cac30e93460f04e114642ad135e74eb2aa167138321d7eb45df500c6062cff",
+   "bytes": 3196133,
+   "pages": 57,
+   "text": "Student Number  2025   Year 12 Trial Examination  Mathematics Standard  11/08/2025  General Instructions  •   Reading time   –   10 minutes  •   Working time   –   2 hours and 30 minutes  •   Write using blue or black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  •   No white-out may be used  Total Marks:  100  Section I - 15 marks   (pages 3 – 9)  •   Allow about 25 minutes for this section  Section II - 85 marks   (pages 13 – 43)  •   Allow about 2 hours and 5 minutes for this section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:27.583Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Killara%202025%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Killara%202026%20w.%20sol": {
+   "state": "verified",
+   "sha256": "35f49b4a7f8729d051c824dd077606fd844cf2186162e9a28a08526ea85d847d",
+   "bytes": 2228281,
+   "pages": 40,
+   "text": "Student Number  2026   Year 12 Examination  Mathematics Standard 2  Task 4   –   Trial Examination  Date: As per Trial Timetable  General Instructions  ●   Reading time   –   10 minutes  ●   Working time   –   2 hours and 30 minutes  ●   Write using blue or black pen  ●   Calculators approved by NESA may be used  ●   A reference sheet is provided  ●   Show relevant mathematical reasoning  and/or calculations  ●   No white-out may be used  Total Marks:  100  Section I - 15 marks  ●   Allow about 25 minutes for this section  Section II - 85 marks  ●   Allow about 2 hours and 5 minutes for this  section  This question paper must not be removed from the examination room.  This assessment task constitutes 30% of the course.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:29.630Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Killara%202026%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Knox%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "1b0563e73faa477e7231059a2c354ec6532a03363bb5f053918359e3b1537d98",
+   "bytes": 11178219,
+   "pages": 59,
+   "text": "HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  Mathematics Standard 2  ________________  General  Instructions:  •   Reading Time – 10 mins  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided as on a separate document  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  ________________ ___  Total marks: 100   Section I – 15 marks (pages 2–9)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks (pages 10–28)  •   Attempt Questions 16 – 40  •   Allow about 2 hours and 5 minutes for this section  This paper is issued in accordance with CSSA Terms and Conditions.  Questions   Mark   Out of  Q1-15   /15  Q16-21   /16  Q22-25   /15  Q26-30   /15  Q31-35   /15  Q36-39   /15  Q40-41   /9  Total   /100  2022",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:32.269Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Knox%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Knox%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "57edc266224fda3ffd3c59e0b40104a65668f53aa4e3575a2011dc3874240edc",
+   "bytes": 11993436,
+   "pages": 63,
+   "text": "Student Number: ______________ Teacher Name: ______________  HIGHER SCHOOL CERTIFICATE TRIAL EXAMINATION  General Instructions:   •   Reading time – 10 minutes.  •   Working time – 2 hours and 30 minutes.  •   Write using blue or black pen.  •   NESA approved calculators may be used.  •   Use Multiple-Choice Answer Sheet provided for Section I.  •   For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total Marks:  100   Section I – 15 marks   (pages 3 – 9)  •   Attempt Questions 1 – 15.  •   Allow approximately 25 minutes for this section.  Section II – 85 marks   (pages 10 – 29)  •   Attempt Questions 16 – 39.  •   Allow approximately 2 hours and 5 minutes for this section.  Questions   Mark   Out of  Q1-15   /15 Q16-20   /12 Q21-24   /14 Q25-28   /15 Q29-31   /12 Q32-34   /11 Q35-37   /11 Q38-39   /10  Total   /100  This paper is in accordance with CSSA Terms and Conditions.  2023  Mathematics Standard 2",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:35.282Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Knox%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Knox%202024": {
+   "state": "verified",
+   "sha256": "ea8e7fae912a11eff49564ad9e965a546204421f1c61586cb9381741569746ef",
+   "bytes": 911549,
+   "pages": 27,
+   "text": "Mathematics Standard 2024 Trial Examination 1 | P a g e  KNOX GRAMMAR SCHOOL 2024 TRIAL HIGHER SCHOOL CERTIFICATE   EXAMINATION  Mathematics Standard 2 General Instructions  •   Reading Time   –   10 minutes  •   Working time   –   2 hours and 30 minutes  •   Write using black pen  •   NESA approved calculators may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks   Section I   –   15 marks   (pages 3 - 11)  •   Attempt Questions 1   –   15  •   Allow about 25 minutes for this section  Section II   –   85 marks   (pages 8   –   25)  •   Attempt questions 16   –   41  •   Allow about 2 hours and 5 minutes for this section Please   circle   your teacher’s name :  D-Line   E-Line Ms Rodrigues   Ms Coughlan Mr Singh   Ms Rodrigues Ms Padayachee   Mrs Knight/Dr Melville Ms McFarlane   Mr Afeaki Mr Naidoo  Student Name: ____________________________  lOMoARcPSD|16147278",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:37.463Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Knox%202024"
+  },
+  "https://www.thsconline.net/s/v/5318/Manly%202019%20w.%20sol": {
+   "state": "verified",
+   "sha256": "1bed896a0e41b00affb59e6c18ae5a6b7c00cb6007d4cb60e927ed86d057e73b",
+   "bytes": 2324351,
+   "pages": 42,
+   "text": "Student Number  2019  TRIAL  EXAMINATION  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 9 )  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 12 - 32)  • Attempt Questions 16–33  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:39.830Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Manly%202019%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Manly%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "0da8772efe7e6deb756ca8a1b28d8b494dc9458e356de7c6e88d76dc5171fe50",
+   "bytes": 1759720,
+   "pages": 41,
+   "text": "Student Number  2020  TRIAL  EXAMINATION  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 9)  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 10 - 29)  • Attempt Questions 16–39  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:41.837Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Manly%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Manly%202022%20w.%20sol": {
+   "state": "verified",
+   "sha256": "c44f2f9cd932b75cab81a236742b80c04e1654e71d96475ac5d907870d7a293e",
+   "bytes": 1690828,
+   "pages": 44,
+   "text": "Student Number  2022 Trial Examination  Manly Campus -  Northern Beaches Secondary College  Mathematics Standard 2  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using black pen  • NESA approved calculators may be used  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations  Total Marks: 100  Section I – 15 marks   (pages 2 - 8)  • Attempt Questions 1–15  • Allow about 25 minutes for this section  Section II – 85 marks   (pages 11 - 36)  • Attempt Questions 16 – 42  • Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:43.641Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Manly%202022%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Manly%202023%20w.%20sol": {
+   "state": "verified",
+   "sha256": "efeb6a9223ea8923b2687166e0d0f74272e9feaf2b6efb33fe75aad9e9dfc353",
+   "bytes": 2305270,
+   "pages": 65,
+   "text": "Northern Beaches Secondary College  Manly Campus  2023  Higher School Certificate Trial Examination  Mathematics Standard  General Instructions  • Reading time – 10 minutes  • Working time – 2 hours and 30 minutes  • Write using non-erasable black pen.  • NESA approved calculators may be used.  • A reference sheet is provided.  • For questions in Section II, show relevant mathematical reasoning and/or calculations.  Total Marks: 100  Section I – 15 marks   (pages 2 - 10)  • Attempt Questions 1–15  • Allow about 25 minutes for this section.  Section II – 85 marks   (pages 12 - 36)  • Attempt Questions 16 – 42  • Allow about 2 hours and 5 minutes for this section.",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:45.749Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Manly%202023%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Manly%202024%20w.%20sol": {
+   "state": "verified",
+   "sha256": "6da7d31325520be9ae2da19fe2eb2033ad198097ee96a250369ee5233c82265f",
+   "bytes": 1187430,
+   "pages": 49,
+   "text": "1  2024 Higher School Certificate  Trial Examination  Mathematics Standard 2  General  Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Write your student number on the examination and multiple- choice answer sheet  •   Calculators approved by NESA may be used  •   A reference sheet is provided at the back of this paper  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks:  100  Section I – 15 marks   (pages 2-6)  •   Attempt Questions 1–15  •   Write your answers on the answer sheet  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 7-24)  •   Attempt Questions 16–40  •   Allow about 2 hours and 5 minutes for this section  Student Number:………………………………",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:47.895Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Manly%202024%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Merewether%202020%20w.%20sol": {
+   "state": "verified",
+   "sha256": "db34434b8d85c6d2cc8be8456d692e91665db478a49fa334bd905838f7da77c7",
+   "bytes": 4316847,
+   "pages": 62,
+   "text": "-1-  MEREWETHER  HIGH SCHOOL  2020   YEAR 12 TRIAL HSC  Mathematics Standard 2  General Instructions  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks : 100  Section I – 15 marks   (pages 2 – 8)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 9 – 30)  •   Attempt Questions 16 – 46  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:50.007Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Merewether%202020%20w.%20sol"
+  },
+  "https://www.thsconline.net/s/v/5318/Merewether%202021%20w.%20sol": {
+   "state": "verified",
+   "sha256": "280ca3c7f5e222497eb747e164d99d0e0f84a1ac0ade344427e6dc06966cf30f",
+   "bytes": 1349270,
+   "pages": 67,
+   "text": "-1-  Name: ______________________  MEREWETHER  HIGH SCHOOL  2021   YEAR 12 TRIAL HSC  Mathematics Standard 2  General Instructions:  •   Reading time – 10 minutes  •   Working time – 2 hours and 30 minutes  •   Write using black pen  •   Calculators approved by NESA may be used  •   A reference sheet is provided  •   For questions in Section II, show relevant mathematical reasoning and/or calculations  Total marks : 100  Section I – 15 marks   (pages 2 – 8)  •   Attempt Questions 1 – 15  •   Allow about 25 minutes for this section  Section II – 85 marks   (pages 9 – 32)  •   Attempt Questions 16 – 44  •   Allow about 2 hours and 5 minutes for this section",
+   "transport": "thsc-fragments",
+   "at": "2026-12-24T00:08:52.003Z",
+   "proofSource": "https://thsconline.github.io/s/d/5318/Merewether%202021%20w.%20sol"
   }
  },
  "releaseRefresh": {
